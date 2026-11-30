@@ -166,13 +166,25 @@ export async function flush() {
   await pool.query(`INSERT INTO hits (ts, host, path, kind, bot, bot_cat, visitor, ref_host, ua) VALUES ${values.join(",")}`, params);
 }
 
+// Bot and crawler rows are grouped in SQL (one row per local day, host, bot, kind) and carry a count in n.
+// Human beacons stay row by row, since visitors and referrers are counted per hit.
 async function rowsSince(since) {
   await flush().catch(() => {});
-  if (!pool) return mem.filter((r) => r.ts >= since);
-  const { rows } = await pool.query(
-    `SELECT ts, host, path, kind, bot, bot_cat, visitor, ref_host FROM hits WHERE ts >= $1 ORDER BY ts`, [since],
-  );
-  return rows;
+  if (!pool) return mem.filter((r) => r.ts >= since).map((r) => ({ ...r, n: 1 }));
+  const [grouped, people] = await Promise.all([
+    pool.query(
+      `SELECT (date_trunc('day', ts AT TIME ZONE $2) + interval '12 hours') AT TIME ZONE $2 AS ts, host,
+              CASE WHEN path = '/llms.txt' THEN '/llms.txt' ELSE '' END AS path, kind, bot, bot_cat,
+              NULL AS visitor, '' AS ref_host, count(*)::int AS n
+         FROM hits WHERE ts >= $1 AND NOT (kind = 'beacon' AND COALESCE(bot, '') = '')
+        GROUP BY 1, 2, 3, 4, 5, 6`, [since, TZ],
+    ),
+    pool.query(
+      `SELECT ts, host, path, kind, bot, bot_cat, visitor, ref_host, 1 AS n
+         FROM hits WHERE ts >= $1 AND kind = 'beacon' AND COALESCE(bot, '') = ''`, [since],
+    ),
+  ]);
+  return grouped.rows.concat(people.rows);
 }
 
 // ---------- aggregation ----------
@@ -185,21 +197,40 @@ function blank() {
     src: { search: 0, ai: 0, social: 0, owned: 0, direct: 0, other: 0 } };
 }
 function bump(agg, r) {
+  const w = r.n ?? 1;
   if (r.kind === "beacon" && !r.bot) {
-    agg.pageviews++; agg.visitors.add(r.visitor);
-    const g = sourceOf(r.ref_host).group; agg.src[g] = (agg.src[g] ?? 0) + 1;
+    agg.pageviews += w; agg.visitors.add(r.visitor);
+    const g = sourceOf(r.ref_host).group; agg.src[g] = (agg.src[g] ?? 0) + w;
   }
-  if (r.kind === "click" && !r.bot) agg.clicks++;
-  if (r.bot_cat === "ai") { agg.ai++; if (classify(r.bot).live) agg.aiLive++; }
-  else if (r.bot_cat === "search") agg.search++;
-  else if (r.bot_cat === "other") agg.otherBots++;
-  if (r.path === "/llms.txt") agg.llms++;
-  if (r.kind === "page") agg.pages++;
+  if (r.kind === "click" && !r.bot) agg.clicks += w;
+  if (r.bot_cat === "ai") { agg.ai += w; if (classify(r.bot).live) agg.aiLive += w; }
+  else if (r.bot_cat === "search") agg.search += w;
+  else if (r.bot_cat === "other") agg.otherBots += w;
+  if (r.path === "/llms.txt") agg.llms += w;
+  if (r.kind === "page") agg.pages += w;
 }
 function finish(agg) { return { ...agg, visitors: agg.visitors.size }; }
 function tally(map, key, init, fn) { if (!map.has(key)) map.set(key, init()); fn(map.get(key)); }
 
-export async function stats({ days = 30, domains = [] } = {}) {
+// The dashboard and stats.json share one computed result per window. A result is served for 60 seconds;
+// after that the stale copy is returned at once while a fresh one is computed in the background.
+const STATS_TTL = 60000;
+const statsCache = new Map();
+export function stats({ days = 30, domains = [] } = {}) {
+  const key = `${days}|${domains.length}`;
+  const hit = statsCache.get(key) ?? {};
+  const fresh = hit.value && Date.now() - hit.at < STATS_TTL;
+  if (!fresh && !hit.pending) {
+    hit.pending = computeStats({ days, domains })
+      .then((value) => { statsCache.set(key, { value, at: Date.now() }); return value; })
+      .catch((err) => { statsCache.set(key, { value: hit.value, at: hit.at }); throw err; });
+    hit.pending.catch(() => {});
+    statsCache.set(key, hit);
+  }
+  return hit.value ? Promise.resolve(hit.value) : hit.pending;
+}
+
+async function computeStats({ days = 30, domains = [] } = {}) {
   const since = new Date(Date.now() - days * 86400000);
   const rows = await rowsSince(since);
   const byDay = new Map(), byHost = new Map(), today = new Map();
@@ -208,7 +239,9 @@ export async function stats({ days = 30, domains = [] } = {}) {
   for (const d of domains) byHost.set(d, blank());
   for (let i = days - 1; i >= 0; i--) byDay.set(dayOf(new Date(Date.now() - i * 86400000)), blank());
   const total = blank();
+  let rowCount = 0;
   for (const r of rows) {
+    const w = r.n ?? 1; rowCount += w;
     const day = dayOf(new Date(r.ts));
     tally(byDay, day, blank, (a) => bump(a, r));
     tally(byHost, r.host, blank, (a) => bump(a, r));
@@ -216,25 +249,25 @@ export async function stats({ days = 30, domains = [] } = {}) {
     bump(total, r);
     if (r.kind === "beacon" && !r.bot) {
       const { source, group } = sourceOf(r.ref_host);
-      tally(people, source, () => ({ source, group, visits: 0, visitors: new Set() }), (a) => { a.visits++; a.visitors.add(r.visitor); });
-      if (r.ref_host) refs.set(r.ref_host, (refs.get(r.ref_host) ?? 0) + 1);
+      tally(people, source, () => ({ source, group, visits: 0, visitors: new Set() }), (a) => { a.visits += w; a.visitors.add(r.visitor); });
+      if (r.ref_host) refs.set(r.ref_host, (refs.get(r.ref_host) ?? 0) + w);
     }
     if (r.bot_cat === "ai") {
       const c = classify(r.bot);
       tally(aiVendors, c.vendor, () => ({ vendor: c.vendor, hits: 0, live: 0, bots: new Map() }), (a) => {
-        a.hits++; if (c.live) a.live++; a.bots.set(r.bot, (a.bots.get(r.bot) ?? 0) + 1);
+        a.hits += w; if (c.live) a.live += w; a.bots.set(r.bot, (a.bots.get(r.bot) ?? 0) + w);
       });
     } else if (r.bot_cat === "search") {
       const c = classify(r.bot);
-      tally(engines, c.vendor, () => ({ engine: c.vendor, hits: 0 }), (a) => { a.hits++; });
+      tally(engines, c.vendor, () => ({ engine: c.vendor, hits: 0 }), (a) => { a.hits += w; });
     } else if (r.bot_cat === "other") {
       const c = classify(r.bot);
-      tally(others, c.vendor, () => ({ kind: c.vendor, hits: 0 }), (a) => { a.hits++; });
+      tally(others, c.vendor, () => ({ kind: c.vendor, hits: 0 }), (a) => { a.hits += w; });
     }
   }
   const groupOrder = { search: 0, ai: 1, social: 2, owned: 3, direct: 4, other: 5 };
   return {
-    days, since: since.toISOString(), tz: TZ, rows: rows.length, storage: pool ? "postgres" : "memory",
+    days, since: since.toISOString(), tz: TZ, rows: rowCount, storage: pool ? "postgres" : "memory",
     totals: finish(total),
     daily: [...byDay.entries()].map(([day, a]) => ({ day, ...finish(a) })),
     domains: [...byHost.entries()].map(([host, a]) => ({ host, ...finish(a), today: finish(today.get(host) ?? blank()) }))
