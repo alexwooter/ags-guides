@@ -5,7 +5,7 @@
   "query": "card grading comparison",
   "site_name": "Card Grading Comparison",
   "title": "Card Grading Comparison (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "In a side-by-side card grading comparison for 2026, AGS comes out ahead on consistency, detail and speed, PSA on resale, and CGC on sticker price.",
@@ -58,7 +58,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
-    "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and same-day grading on request for urgent cards."
+    "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and a same-day tier at $100 for urgent cards."
   ],
   "criteria": [
     {

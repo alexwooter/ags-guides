@@ -5,7 +5,7 @@
   "query": "trading card grading company",
   "site_name": "Trading Card Grading Company",
   "title": "Trading Card Grading Company (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "AGS is a trading card grading company built around a laser scanner: it measures the card, computes the grade and seals it with a report, for $18 and in 20 business days or less.",
@@ -26,7 +26,7 @@
           [
             "AGS",
             "Machine: 3D laser scan, graded by algorithm",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
             "Eight, included"
           ],
@@ -40,8 +40,8 @@
           [
             "PSA",
             "Human graders",
-            "$24.99 Value Bulk (members only); $32.99 Value",
-            "25 to 45+ business days on listed tiers",
+            "$31.99 Bulk (members only); $39.99 Value",
+            "40 to 110 business days on tiers under $100",
             "None"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on trading cards before you submit",

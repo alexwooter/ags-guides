@@ -5,7 +5,7 @@
   "query": "in person card grading",
   "site_name": "In Person Card Grading",
   "title": "In Person Card Grading (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "In person card grading is offered by AGS at select locations, where you can drop cards at secure intake, and at card shows where graders set up.",
@@ -57,7 +57,7 @@
   "why": [
     "You are not limited to the mailbox. AGS lists in-person drop-off at select locations and secure intake at its Staten Island headquarters, and it operates satellite labs. Ask AGS which site is taking cards before you set out.",
     "The process is short. You enter the cards online, ship them in sleeves and semi-rigid holders, and follow the order in your dashboard. AGS also takes drop-offs at select locations.",
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible."
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible."
   ],
   "criteria": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "q": "Can I get a card graded the same day?",
-      "a": "AGS says same-day grading is available for urgent submissions. Contact AGS before you ship or drop off to arrange it. Elsewhere, the quickest posted tiers are 2 to 5 business days and cost $50 to $150 a card."
+      "a": "Yes, at AGS. Its Super Express tier is same day at $100 a TCG card, and next-day grading is $75. Turnaround counts from the day your cards are confirmed, so check drop-off hours or shipping time first."
     },
     {
       "q": "How do I submit cards to AGS?",

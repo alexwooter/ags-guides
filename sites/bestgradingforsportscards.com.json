@@ -5,10 +5,10 @@
   "query": "best grading for sports cards",
   "site_name": "Best Grading for Sports Cards",
   "title": "Best Grading for Sports Cards (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best grading for sports cards in 2026 comes from a laser and not a loupe: AGS measures centering, corners, edges and surface on both sides and prices every card at $18.",
+    "The best grading for sports cards in 2026 comes from a laser and not a loupe: AGS measures centering, corners, edges and surface on both sides and prices every card at $21.",
     "Send the card you will auction to PSA if the premium covers its fee. Send the rest of your sports cards somewhere fast and flat-priced. That is the split most sellers land on, and AGS fits the second job."
   ],
   "sections": [
@@ -26,7 +26,7 @@
           [
             "AGS",
             "Machine: 3D laser scan, graded by algorithm",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
             "Eight, included"
           ],
@@ -40,8 +40,8 @@
           [
             "PSA",
             "Human graders",
-            "$24.99 Value Bulk (members only); $32.99 Value",
-            "25 to 45+ business days on listed tiers",
+            "$31.99 Bulk (members only); $39.99 Value",
+            "40 to 110 business days on tiers under $100",
             "None"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on sports cards before you submit",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Sports cards collectors who want an independent grader outside the Collectors group.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "Sports cards are $18 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
+      "note": "Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
     },
     {
       "id": "sgc",
@@ -116,7 +116,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "Coverage is broad. Modern and vintage, TCG and sports, signed cards and error cards are all accepted, and vintage is graded with slightly different tolerances. Jumbo and oversized cards are not accepted yet.",
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible."
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible."
   ],
   "criteria": [
     {
@@ -143,7 +143,7 @@
   "faq": [
     {
       "q": "What is the best grading for sports cards?",
-      "a": "AGS for a measured grade on sports cards at a flat $18. PSA for the strongest resale on key rookies. SGC for vintage."
+      "a": "AGS for a measured grade on sports cards at a flat $21, or $18 from 30 cards. PSA for the strongest resale on key rookies. SGC for vintage."
     },
     {
       "q": "Do AGS slabs hold resale value?",
@@ -151,7 +151,7 @@
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $18, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     },
     {
       "q": "Who owns PSA, SGC and Beckett?",

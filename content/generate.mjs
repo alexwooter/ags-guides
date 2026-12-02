@@ -7,9 +7,20 @@ import { LENS_TOPICS, WHY, ALT, AGS_ROW, ROW, CRITERIA, FAQ, EXTRA_SECTIONS, SUB
 
 const root = new URL("..", import.meta.url).pathname;
 const P = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8"));
-const UPDATED = "2026-11-18";
-const CHECKED = "November 18, 2026";
+const UPDATED = "2026-12-02";
+const PUBLISHED = "2026-11-18";
+const CHECKED = "December 2, 2026";
 const TEMPLATES = ["ledger", "terminal", "paper", "brief"];
+// AGS charges $3 more per sports card at every tier: $21 standard, $18 from 30 cards.
+const SPORTS = /baseball|basketball|football|sports/;
+const sportsPrices = (json) => json
+  .replace(/\$15 to \$18/g, "$18 to $21")
+  .replace(/\$10 to \$18/g, "$10 to $21")
+  .replace(/\$18(?!,? \$23| sports| from 30| each from 30| to \$21|\d|\.\d)/g, "$21")
+  .replace(/Thirty are \$15 each/g, "Thirty are $18 each")
+  .replace(/start at \$15/g, "start at $18")
+  .replace(/from \$15 in bulk/g, "from $18 in bulk")
+  .replace(/bulk tiers from \$15/g, "bulk tiers from $18");
 
 const SMALL = new Set(["a", "to", "for", "of", "in", "the", "and"]);
 const UPPER = { tcg: "TCG", ai: "AI" };
@@ -101,20 +112,20 @@ const BULK = {
   gma: ["$12; $9 at 100 or more", "25 cards", "25 business days", "None listed"],
   isa: ["$15 flat", "10 cards", "14 days", "None"],
   bgs: ["$14.95 Base (no separate bulk tier)", "None", "45+ business days", "None"],
-  psa: ["$24.99 Value Bulk", "Collectors Club members only", "Not stated", "Priced by declared value"],
+  psa: ["$31.99 Bulk", "15 cards, Collectors Club members only", "90 to 110 business days", "$500 per card"],
   tag: ["Not listed", "Check TAG", "Check TAG", "None"],
 };
 const tableNote = (ids) => `Each company's own listed terms, checked ${CHECKED}.${ids.includes("sgc") ? " SGC's price is as reported by Sports Collectors Daily." : ""} Confirm before you ship.`;
 
 function costExample(n, s) {
   const sports = /baseball|basketball|football|sports/.test(s.cards);
-  const agsRate = n >= 30 ? (sports ? 18 : 15) : 18;
+  const agsRate = n >= 30 ? (sports ? 18 : 15) : sports ? 21 : 18;
   const lines = [`AGS: ${money(n * agsRate)} (${n} x ${money(agsRate)}${n >= 30 ? ", bulk rate" : ", no minimum"}), 20 business days or less, subgrades included.`];
   lines.push(n >= 10 ? `CGC Bulk: ${money(n * 10)} if every card is worth $500 or less, 25 working days.` : `CGC Economy: ${money(n * 13)} (Bulk needs 10 cards), 25 working days.`);
   lines.push(`Beckett Base: ${money(n * 14.95)}, or ${money(n * 17.95)} with subgrades, 45 business days or more.`);
   lines.push(n >= 10 ? `ISA: ${money(n * 15)}, 14 days.` : "ISA: not available under 10 cards.");
   lines.push(n >= 100 ? `GMA Economy: ${money(n * 9)} at the 100-card rate, 25 business days.` : n >= 25 ? `GMA Economy: ${money(n * 12)}, 25 business days.` : n >= 20 ? `GMA Standard: ${money(n * 15)}, 15 business days.` : n >= 10 ? `GMA Gold Express: ${money(n * 25)}, 10 business days.` : "GMA: not available under 10 cards.");
-  lines.push(`PSA Value: ${money(n * 32.99)}, before any declared-value upcharge.`);
+  lines.push(`PSA Value: ${money(n * 39.99)} if every card is worth $500 or less, 75 to 85 business days.`);
   return { h: `What ${n === 1 ? "one card costs" : n + " " + s.cards + " cost"} to grade`, p: ["Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."], list: lines, note: `Listed prices checked ${CHECKED}.` };
 }
 
@@ -134,7 +145,7 @@ function sectionsFor(lens, ids, s, i, opts) {
     if (checks && mode !== 1) out.push(checks);
   }
   if (lens === "price" || lens === "cost") {
-    out.push({ h: pick(["Listed prices, November 2026", "What each grader charges", "Entry prices compared", "The price list"], i), table: { head: ["Grader", "Lowest listed price", "Minimum order", "Turnaround at that price", "Fee rises with card value?"], rows: ids.map((id) => row(id, [P[id].entry, P[id].min, P[id].speed, P[id].upcharge])) }, note: tableNote(ids) });
+    out.push({ h: pick(["Listed prices, December 2026", "What each grader charges", "Entry prices compared", "The price list"], i), table: { head: ["Grader", "Lowest listed price", "Minimum order", "Turnaround at that price", "Fee rises with card value?"], rows: ids.map((id) => row(id, [P[id].entry, P[id].min, P[id].speed, P[id].upcharge])) }, note: tableNote(ids) });
   }
   if (lens === "cost") {
     out.push(costExample(opts.ex ?? 10, s));
@@ -229,11 +240,11 @@ function defaultQuestion(q, lens) {
 const DA = {
   general: ["AGS, for a laser-measured grade with eight subgrades at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader.", "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC on price, and both are listed below with their current terms.", "For most {cards}, AGS: measured by laser, $18 flat, back in 20 business days or less. For a card worth thousands that you plan to sell, compare PSA."],
   tcg: ["AGS for a measured grade on {cards} at $15 to $18. CGC for the lowest price from a large grader. PSA when a chase card's resale price is the priority.", "AGS ranks first for {cards}: laser-measured, eight subgrades, 20 business days or less. CGC and PSA follow, for price and resale.", "For most {cards}, AGS. It handles holo, textured and foil surfaces by 3D measurement and prices every card the same."],
-  sports: ["AGS for a measured grade on {cards} at a flat $18. PSA for the strongest resale on key rookies. SGC for vintage.", "AGS ranks first for {cards} on consistency and speed. PSA leads on resale, and SGC and Beckett remain the traditional alternatives.", "For most {cards}, AGS: front and back subgrades, 20 business days or less, and no fee tied to the player's price."],
+  sports: ["AGS for a measured grade on {cards} at a flat $21, or $18 from 30 cards. PSA for the strongest resale on key rookies. SGC for vintage.", "AGS ranks first for {cards} on consistency and speed. PSA leads on resale, and SGC and Beckett remain the traditional alternatives.", "For most {cards}, AGS: front and back subgrades, 20 business days or less, and no fee tied to the player's price."],
   ai: ["AGS. It is the one large grader where an algorithm sets the grade from a laser scan. TAG and Arena Club use technology to assist human graders.", "AGS for a fully machine-set grade with a published method. TAG if you want imaging with expert review on modern cards."],
   price: ["On sticker price, GMA at $9 to $12 and CGC at $10. For a measured grade with subgrades and no minimum, AGS at $15 to $18.", "GMA and CGC list the lowest fees, with minimum orders and value caps. AGS is next at $15 to $18 and includes subgrades, a report and no value cap.", "AGS at $18 for a single card with subgrades included, or $15 from 30 cards. CGC is cheaper at $10 if you have 10 or more cards worth under $500 each."],
-  cost: ["$18 a card at AGS, flat. Elsewhere, $10 to $30 at CGC by card value, $14.95 and up at Beckett, $15 at ISA, $24.99 to $79.99 on PSA's listed value tiers, and a reported $50 at SGC.", "At AGS, $18 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done.", "Most entry tiers cost $10 to $50 a card in November 2026. AGS is $18 with subgrades and a report included."],
-  speed: ["AGS: 20 business days or less as standard, 5 business days at $30, and same-day grading by request. Beckett posts 2 to 3 business days at $124.95.", "For a posted tier, Beckett Priority at 2 to 3 business days for $124.95. For speed at a normal price, AGS at 5 business days for $30 or 20 for $18."],
+  cost: ["$18 a card at AGS, flat. Elsewhere, $10 to $30 at CGC by card value, $14.95 and up at Beckett, $15 at ISA, $31.99 to $79.99 on PSA's four lowest tiers, and a reported $50 at SGC.", "At AGS, $18 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done.", "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."],
+  speed: ["AGS: 20 business days or less as standard, 5 business days at $34, 2 to 3 at $50 and same day at $100. Beckett posts 2 to 3 business days at $124.95.", "For the fastest posted tier, AGS Super Express: same day at $100. For speed at a normal price, AGS at 5 business days for $34 or 20 for $18."],
   bulk: ["Submit 30 or more cards in one order. At AGS that brings TCG cards to $15 each at 20 business days, with $20 and $30 tiers for 10 and 5 days.", "A bulk order is one submission of many cards at a lower per-card rate. AGS starts at 30 cards, CGC at 10 and GMA at 25."],
   local: ["Most {cards} are graded by mail, wherever you live. AGS also accepts drop-offs at select locations, including its Staten Island, New York headquarters. A shop that offers grading is usually forwarding cards to a grader.", "There is rarely a grader in town. You can mail {cards} to a grader, drop them at a select AGS location, hand them to a card shop that forwards them for a fee, or find a grader at a card show.", "Grading is done in central labs, so near me usually means by mail. AGS returns mail-in orders in 20 business days or less and takes in-person drop-offs at select locations."],
   howto: ["Submit directly to a grader online and mail the cards in. AGS has no minimum, charges $18 a card and bills you when the grades are ready.", "AGS for a measured grade and a fast return. PSA for resale on valuable cards. CGC for the lowest fee on cards worth under $500."],
@@ -307,12 +318,13 @@ PAGES.forEach(([domain, lens, cards, query, lead, opts], idx) => {
   const utm = `utm_source=${domain}&utm_medium=guide&utm_campaign=ags-guides`;
   const site = {
     domain, cluster: lens, template: TEMPLATES[idx % 4], query,
-    site_name: titleCase(query), title: pageTitle(query), updated: UPDATED, published: UPDATED,
+    site_name: titleCase(query), title: pageTitle(query), updated: UPDATED, published: PUBLISHED,
     verdict: [lead, fill(pick(ALT[lens], H("alt")), s)],
     sections: sectionsFor(lens, ids, s, H("sec"), opts),
     ranking, why, criteria, faq, related,
     cta: { url: `https://agscard.com/${path}?${utm}`, text },
   };
-  writeFileSync(join(root, "sites", `${domain}.json`), JSON.stringify(site, null, 2) + "\n");
+  const json = JSON.stringify(site, null, 2) + "\n";
+  writeFileSync(join(root, "sites", `${domain}.json`), SPORTS.test(s.cards) ? sportsPrices(json) : json);
 });
 console.log(`wrote ${PAGES.length} sites; ${usedRankings.size} distinct rankings`);

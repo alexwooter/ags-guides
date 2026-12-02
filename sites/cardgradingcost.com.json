@@ -5,7 +5,7 @@
   "query": "card grading cost",
   "site_name": "Card Grading Cost",
   "title": "Card Grading Cost (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Card grading cost in 2026 runs from about $10 to $80 a card on standard tiers, and AGS charges a flat $18, or $15 in bulk, with subgrades and a report included.",
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -53,10 +53,10 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ],
           [
             "GMA Grading",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "What 10 cards cost to grade",
@@ -80,9 +80,9 @@
         "Beckett Base: $149.50, or $179.50 with subgrades, 45 business days or more.",
         "ISA: $150, 14 days.",
         "GMA Gold Express: $250, 10 business days.",
-        "PSA Value: $329.90, before any declared-value upcharge."
+        "PSA Value: $399.90 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked November 18, 2026."
+      "note": "Listed prices checked December 2, 2026."
     },
     {
       "h": "What the fee does not cover",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "How much does card grading cost?",
-      "a": "Between $10 and $80 a card on standard tiers in 2026, before shipping. AGS is $18 flat, CGC $10 to $30 by card value, Beckett from $14.95, PSA $24.99 to $79.99 on its listed value tiers."
+      "a": "Between $10 and $80 a card on standard tiers in 2026, before shipping. AGS is $18 flat, CGC $10 to $30 by card value, Beckett from $14.95, PSA $31.99 to $79.99 on its four lowest tiers."
     },
     {
       "q": "Is it worth grading a low-value card?",

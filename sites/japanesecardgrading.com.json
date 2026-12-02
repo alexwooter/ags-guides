@@ -5,7 +5,7 @@
   "query": "Japanese card grading",
   "site_name": "Japanese Card Grading",
   "title": "Japanese Card Grading (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Japanese card grading in 2026 is simplest at AGS, which grades Japanese cards the same way as English ones: a laser scan, eight subgrades and a report for a flat $18.",
@@ -108,7 +108,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Does AGS grade Japanese cards?",

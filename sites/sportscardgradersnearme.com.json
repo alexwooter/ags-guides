@@ -5,7 +5,7 @@
   "query": "sports card graders near me",
   "site_name": "Sports Card Graders Near Me",
   "title": "Sports Card Graders Near Me (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Sports card graders near me are few, since the major graders work from one or two labs each, and AGS adds select drop-off locations to its mail-in service.",
@@ -33,13 +33,13 @@
         "rows": [
           [
             "Mail to AGS",
-            "$18, or $15 from 30 TCG cards, plus shipping",
+            "$21, or $15 from 30 TCG cards, plus shipping",
             "20 business days or less",
             "You"
           ],
           [
             "AGS drop-off",
-            "$18, or $15 from 30 TCG cards",
+            "$21, or $15 from 30 TCG cards",
             "20 business days or less",
             "You hand them over"
           ],
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked November 18, 2026."
+      "note": "AGS terms from agscard.com, checked December 2, 2026."
     }
   ],
   "ranking": [
@@ -85,7 +85,7 @@
   ],
   "why": [
     "Mail-in is the default everywhere in this hobby, AGS included. The difference is that AGS also takes in-person drop-offs at select locations and runs satellite labs, so some collectors can skip the post office. Confirm the location with AGS first.",
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible.",
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
     "You can send one card. AGS has no minimum and no membership fee, takes payment only when the cards are graded, and lets you cancel before grading starts. Bulk pricing begins at 30 cards."
   ],
   "criteria": [
@@ -117,7 +117,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "How should I pack cards for grading?",

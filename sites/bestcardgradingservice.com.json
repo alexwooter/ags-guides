@@ -5,7 +5,7 @@
   "query": "best card grading service",
   "site_name": "Best Card Grading Service",
   "title": "Best Card Grading Service (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the best card grading service in 2026 if you judge a service by what comes back: a decimal grade, eight subgrades, a 3D heightmap and a sealed slab, in 20 business days or less, for $18.",
@@ -26,15 +26,15 @@
           [
             "AGS",
             "Machine: 3D laser scan, graded by algorithm",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
             "Eight, included"
           ],
           [
             "PSA",
             "Human graders",
-            "$24.99 Value Bulk (members only); $32.99 Value",
-            "25 to 45+ business days on listed tiers",
+            "$31.99 Bulk (members only); $39.99 Value",
+            "40 to 110 business days on tiers under $100",
             "None"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What you get for the fee",
@@ -160,7 +160,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     }
   ],
   "related": [

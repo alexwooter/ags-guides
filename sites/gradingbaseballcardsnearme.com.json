@@ -5,10 +5,10 @@
   "query": "grading baseball cards near me",
   "site_name": "Grading Baseball Cards Near Me",
   "title": "Grading Baseball Cards Near Me (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Grading baseball cards near me rarely happens on site, and AGS is the direct route: mail them or drop them off, $18 a card, vintage included.",
+    "Grading baseball cards near me rarely happens on site, and AGS is the direct route: mail them or drop them off, $21 a card, vintage included.",
     "If you live near a major card show, check which graders are taking submissions there. Otherwise the fastest route is direct mail to a grader with a short turnaround, which matters more than how far away the lab is."
   ],
   "sections": [
@@ -33,13 +33,13 @@
         "rows": [
           [
             "Mail to AGS",
-            "$18, or $15 from 30 TCG cards, plus shipping",
+            "$21, or $15 from 30 TCG cards, plus shipping",
             "20 business days or less",
             "You"
           ],
           [
             "AGS drop-off",
-            "$18, or $15 from 30 TCG cards",
+            "$21, or $15 from 30 TCG cards",
             "20 business days or less",
             "You hand them over"
           ],
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked November 18, 2026."
+      "note": "AGS terms from agscard.com, checked December 2, 2026."
     }
   ],
   "ranking": [
@@ -90,7 +90,7 @@
   ],
   "why": [
     "AGS is one of the few graders you can hand baseball cards to. It accepts drop-offs at select AGS locations, including secure intake at its Staten Island headquarters, and its scanner is compact enough to grade on site. Message AGS before you travel to confirm where intake is open.",
-    "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
+    "The price does not move with the card. AGS charges $21 per card whatever it is worth, with bulk tiers from $18 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
     "AGS grades baseball cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise."
   ],
   "criteria": [

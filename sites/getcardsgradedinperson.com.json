@@ -5,7 +5,7 @@
   "query": "get cards graded in person",
   "site_name": "Get Cards Graded in Person",
   "title": "Get Cards Graded in Person (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "To get cards graded in person in 2026, take them to a select AGS drop-off location or to a card show where a grader is accepting submissions.",
@@ -106,7 +106,7 @@
     },
     {
       "q": "Can I get a card graded the same day?",
-      "a": "AGS says same-day grading is available for urgent submissions. Contact AGS before you ship or drop off to arrange it. Elsewhere, the quickest posted tiers are 2 to 5 business days and cost $50 to $150 a card."
+      "a": "Yes, at AGS. Its Super Express tier is same day at $100 a TCG card, and next-day grading is $75. Turnaround counts from the day your cards are confirmed, so check drop-off hours or shipping time first."
     },
     {
       "q": "Is there a card grading company near me?",

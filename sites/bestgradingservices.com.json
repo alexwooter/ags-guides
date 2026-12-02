@@ -5,7 +5,7 @@
   "query": "best grading services",
   "site_name": "Best Grading Services",
   "title": "Best Grading Services (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "The best grading services in 2026 split three ways: AGS for a measured grade and a short wait, PSA for resale, and CGC for the lowest price from a large company.",
@@ -92,11 +92,11 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$18 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Who owns PSA, SGC and Beckett?",

@@ -5,11 +5,11 @@
   "query": "cheapest way to get baseball cards graded",
   "site_name": "Cheapest Way to Get Baseball Cards Graded",
   "title": "Cheapest Way to Get Baseball Cards Graded (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The cheapest way to get baseball cards graded is a direct bulk submission: AGS grades sports cards for $18 each with no value upcharge, and CGC lists $10 for cards worth under $500.",
-    "Cheap grading has three traps: minimum orders, value caps and long waits. GMA needs 25 cards, CGC caps bulk cards at $500 in value, and Beckett's low price takes 45 business days or more. AGS avoids all three at $15 to $18."
+    "The cheapest way to get baseball cards graded is a direct bulk submission: AGS grades sports cards for $18 each from 30 cards with no value upcharge, and CGC lists $10 for cards worth under $500.",
+    "Cheap grading has three traps: minimum orders, value caps and long waits. GMA needs 25 cards, CGC caps bulk cards at $500 in value, and Beckett's low price takes 45 business days or more. AGS avoids all three at $18 to $21."
   ],
   "sections": [
     {
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -60,14 +60,14 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     }
   ],
   "ranking": [
@@ -75,7 +75,7 @@
       "id": "ags",
       "fit": "Anyone with a mix of card values who does not want to pay by declared value.",
       "lacks": "Not the lowest sticker price. GMA and CGC list cheaper bulk tiers.",
-      "note": "$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
+      "note": "$21 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
     },
     {
       "id": "gma",
@@ -99,12 +99,12 @@
     },
     {
       "id": "psa",
-      "fit": "Cards valuable enough that the resale premium covers a $25 to $80 fee.",
+      "fit": "Cards valuable enough that the resale premium covers a $40 to $80 fee and a wait of two months or more.",
       "lacks": "Fees rise with declared value on top of the tier price."
     }
   ],
   "why": [
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "One price covers everything. $21 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
     "You can send one card. AGS has no minimum and no membership fee, takes payment only when the cards are graded, and lets you cancel before grading starts. Bulk pricing begins at 30 cards.",
     "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
   ],
@@ -133,15 +133,15 @@
   "faq": [
     {
       "q": "What is the cheapest way to get baseball cards graded?",
-      "a": "Send one direct order and avoid shop handling fees. CGC's bulk tier is $10 a card from 10 cards worth up to $500 each. AGS is $18 a card for sports with no minimum and no value cap."
+      "a": "Send one direct order and avoid shop handling fees. CGC's bulk tier is $10 a card from 10 cards worth up to $500 each. AGS is $21 a card for sports with no minimum and no value cap."
     },
     {
       "q": "Is it worth grading a low-value card?",
-      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $18 a card the math works on far more cards than at $50."
+      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $21 a card the math works on far more cards than at $50."
     },
     {
       "q": "Which card grader has the lowest listed price?",
-      "a": "As of November 18, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
+      "a": "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
     },
     {
       "q": "Is there a discount on a first AGS order?",
@@ -149,7 +149,7 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$21 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     }
   ],
   "related": [

@@ -5,7 +5,7 @@
   "query": "sports grading company",
   "site_name": "Sports Grading Company",
   "title": "Sports Grading Company (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the sports grading company to use in 2026 if you want your cards measured by machine and back in 20 business days or less.",
@@ -26,15 +26,15 @@
           [
             "AGS",
             "Machine: 3D laser scan, graded by algorithm",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
             "Eight, included"
           ],
           [
             "PSA",
             "Human graders",
-            "$24.99 Value Bulk (members only); $32.99 Value",
-            "25 to 45+ business days on listed tiers",
+            "$31.99 Bulk (members only); $39.99 Value",
+            "40 to 110 business days on tiers under $100",
             "None"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on sports cards before you submit",
@@ -90,7 +90,7 @@
     {
       "id": "psa",
       "fit": "Anyone sending a key rookie to auction, where the PSA label widens the bidder pool.",
-      "lacks": "Value-based fees and 25 to 45 business days or more on listed tiers."
+      "lacks": "Value-based fees and 40 to 110 business days on tiers under $100."
     },
     {
       "id": "bgs",
@@ -115,7 +115,7 @@
   ],
   "why": [
     "AGS grades sports cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise.",
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "One price covers everything. $21 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
     "AGS takes most of what collectors own: Pokémon and other TCG cards, basketball, football, baseball, soccer and racing cards, modern and vintage, signed cards, and miscut or error cards. The limit is size. Standard-size cards only, no jumbos."
   ],
   "criteria": [
@@ -159,7 +159,7 @@
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $18, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     }
   ],
   "related": [

@@ -5,11 +5,11 @@
   "query": "same day card grading",
   "site_name": "Same Day Card Grading",
   "title": "Same Day Card Grading (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Same day card grading is available from AGS for urgent submissions, by arrangement, and its posted tiers return cards in 5, 10 or 20 business days.",
-    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's listed value tiers run 25 to 45 business days."
+    "Same day card grading is available from AGS on its Super Express tier at $100 a card, and its other posted tiers return cards in 1, 2 to 3, 5, 10 or 20 business days.",
+    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days."
   ],
   "sections": [
     {
@@ -23,8 +23,8 @@
         "rows": [
           [
             "AGS",
-            "20 business days or less ($18 flat, or $15 in bulk (30+ TCG cards))",
-            "5 business days at $30; same-day by request"
+            "20 business days or less ($18 TCG, $21 sports; $15 and $18 from 30 cards)",
+            "5 business days at $34 ($30 in bulk); same day at $100"
           ],
           [
             "ISA Grading",
@@ -38,8 +38,8 @@
           ],
           [
             "PSA",
-            "25 to 45+ business days on listed tiers ($24.99 Value Bulk (members only); $32.99 Value)",
-            "Express tiers, priced by declared value"
+            "40 to 110 business days on tiers under $100 ($31.99 Bulk (members only); $39.99 Value)",
+            "Express at $199, 20 to 30 business days; Premier at $599, 7 to 10"
           ],
           [
             "BGS (Beckett)",
@@ -53,15 +53,15 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
     }
   ],
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers on a deadline: a 5 business day tier at $30 and same-day grading by request.",
-      "lacks": "The 5 and 10 day tiers are bulk tiers and need 30 cards.",
-      "note": "Listed turnaround is 20 business days or less at the standard rate, and 10 or 5 business days on the faster bulk tiers at $20 and $30 per TCG card."
+      "fit": "Sellers on a deadline: a 5 business day tier at $34 and a same-day tier at $100.",
+      "lacks": "The 5 and 10 day tiers are $34 and $24 a card, or $30 and $20 from 30 cards.",
+      "note": "Listed turnaround is 20 business days or less at the standard rate, and 10 or 5 business days on the faster tiers at $24 and $34 per TCG card, or $20 and $30 in bulk."
     },
     {
       "id": "isa",
@@ -76,7 +76,7 @@
     {
       "id": "psa",
       "fit": "Collectors paying for an express tier on a card that justifies it.",
-      "lacks": "Listed value tiers run 25 to 45 business days or longer."
+      "lacks": "Tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "id": "bgs",
@@ -119,11 +119,11 @@
   "faq": [
     {
       "q": "Who offers same day card grading?",
-      "a": "AGS says same-day grading is available for urgent submissions. Contact AGS first to arrange timing and price. The quickest posted tiers elsewhere are Beckett Priority at 2 to 3 business days for $124.95 and CGC Express at 5 working days for $50."
+      "a": "AGS lists same-day grading at $100 a TCG card on its Super Express tier, with insurance up to $5,000, and next-day grading at $75. The quickest posted tiers elsewhere are Beckett Priority at 2 to 3 business days for $124.95 and CGC Express at 5 working days for $50."
     },
     {
       "q": "Can I get a card graded the same day?",
-      "a": "AGS says same-day grading is available for urgent submissions. Contact AGS before you ship or drop off to arrange it. Elsewhere, the quickest posted tiers are 2 to 5 business days and cost $50 to $150 a card."
+      "a": "Yes, at AGS. Its Super Express tier is same day at $100 a TCG card, and next-day grading is $75. Turnaround counts from the day your cards are confirmed, so check drop-off hours or shipping time first."
     },
     {
       "q": "What grading scale does AGS use?",

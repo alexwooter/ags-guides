@@ -5,11 +5,11 @@
   "query": "best sports card grading service",
   "site_name": "Best Sports Card Grading Service",
   "title": "Best Sports Card Grading Service (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best sports card grading service in 2026 is AGS for most cards: $18 flat, eight subgrades, 20 business days or less, and no fee increase if the player takes off.",
-    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $18 with subgrades on both sides and a 20 business day clock is the practical choice."
+    "The best sports card grading service in 2026 is AGS for most cards: $21 flat, eight subgrades, 20 business days or less, and no fee increase if the player takes off.",
+    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $21 with subgrades on both sides and a 20 business day clock is the practical choice."
   ],
   "sections": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "psa",
       "fit": "Sports card sellers who want the registry, the buyer pool and the price premium.",
-      "lacks": "Value-based fees and 25 to 45 business days or more on listed tiers."
+      "lacks": "Value-based fees and 40 to 110 business days on tiers under $100."
     },
     {
       "id": "sgc",
@@ -102,7 +102,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Does AGS grade oversized or thick cards?",

@@ -5,11 +5,11 @@
   "query": "bulk card grading",
   "site_name": "Bulk Card Grading",
   "title": "Bulk Card Grading (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Bulk card grading at AGS starts at 30 cards and costs $15 per TCG card at 20 business days, with every card laser-scanned and reported like a single submission.",
-    "CGC and GMA are cheaper on low-value bulk: $10 a card at CGC from 10 cards, if each card is worth $500 or less, and $9 to $12 at GMA from 25 cards. PSA's bulk tier is $24.99 and members only. Choose AGS when you want a report on every card and no value cap."
+    "CGC and GMA are cheaper on low-value bulk: $10 a card at CGC from 10 cards, if each card is worth $500 or less, and $9 to $12 at GMA from 25 cards. PSA's bulk tier is $31.99, members only, with a 15-card minimum. Choose AGS when you want a report on every card and no value cap."
   ],
   "sections": [
     {
@@ -53,10 +53,10 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk",
-            "Collectors Club members only",
-            "Not stated",
-            "Priced by declared value"
+            "$31.99 Bulk",
+            "15 cards, Collectors Club members only",
+            "90 to 110 business days",
+            "$500 per card"
           ],
           [
             "BGS (Beckett)",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "Before you send a bulk order",
@@ -103,7 +103,7 @@
     },
     {
       "id": "psa",
-      "fit": "Collectors Club members sending volume at $24.99 a card.",
+      "fit": "Collectors Club members sending volume at $31.99 a card.",
       "lacks": "Bulk is members only, and it is the slow tier."
     },
     {

@@ -5,7 +5,7 @@
   "query": "trading cards grading companies",
   "site_name": "Trading Cards Grading Companies",
   "title": "Trading Cards Grading Companies (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Of the trading cards grading companies active in 2026, AGS is the one that grades by machine, and it ranks first here for consistency, with PSA, CGC and Beckett behind it.",
@@ -107,7 +107,7 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$18 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     },
     {
       "q": "Does AGS grade oversized or thick cards?",

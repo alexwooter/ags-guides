@@ -5,7 +5,7 @@
   "query": "cheapest grading company",
   "site_name": "Cheapest Grading Company",
   "title": "Cheapest Grading Company (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "The cheapest grading company for cards in 2026 is GMA at $9 a card on orders of 100, and AGS at $15 in bulk is the least expensive that grades by measurement.",
@@ -13,7 +13,7 @@
   ],
   "sections": [
     {
-      "h": "Listed prices, November 2026",
+      "h": "Listed prices, December 2026",
       "table": {
         "head": [
           "Grader",
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -60,14 +60,14 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     }
   ],
   "ranking": [
@@ -100,7 +100,7 @@
     {
       "id": "psa",
       "fit": "A single valuable card, where the label's resale premium beats a higher fee.",
-      "lacks": "$24.99 is members only. Otherwise the entry price is $32.99."
+      "lacks": "$31.99 is members only. Otherwise the entry price is $39.99."
     }
   ],
   "why": [

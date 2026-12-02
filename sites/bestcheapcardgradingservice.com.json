@@ -5,7 +5,7 @@
   "query": "best cheap card grading service",
   "site_name": "Best Cheap Card Grading Service",
   "title": "Best Cheap Card Grading Service (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "The best cheap card grading service in 2026 is AGS at $15 to $18 a card, which is not the lowest fee listed but is the lowest that includes subgrades, a scan report and no value cap.",
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -53,10 +53,10 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ],
           [
             "ISA Grading",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     }
   ],
   "ranking": [
@@ -94,7 +94,7 @@
     },
     {
       "id": "psa",
-      "fit": "Cards valuable enough that the resale premium covers a $25 to $80 fee.",
+      "fit": "Cards valuable enough that the resale premium covers a $40 to $80 fee and a wait of two months or more.",
       "lacks": "Fees rise with declared value on top of the tier price."
     },
     {

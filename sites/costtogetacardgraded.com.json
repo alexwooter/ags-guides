@@ -5,15 +5,15 @@
   "query": "cost to get a card graded",
   "site_name": "Cost to Get a Card Graded",
   "title": "Cost to Get a Card Graded (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "The cost to get a card graded at AGS is $18, with no minimum order, no membership and no charge until the grade is ready.",
-    "The fee is only part of the bill. Add shipping both ways, insurance and supplies, and at some graders a membership or a value upcharge. The table below uses each company's own listed prices as of November 18, 2026."
+    "The fee is only part of the bill. Add shipping both ways, insurance and supplies, and at some graders a membership or a value upcharge. The table below uses each company's own listed prices as of December 2, 2026."
   ],
   "sections": [
     {
-      "h": "Listed prices, November 2026",
+      "h": "Listed prices, December 2026",
       "table": {
         "head": [
           "Grader",
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -60,14 +60,14 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "What one card costs to grade",
@@ -80,9 +80,9 @@
         "Beckett Base: $14.95, or $17.95 with subgrades, 45 business days or more.",
         "ISA: not available under 10 cards.",
         "GMA: not available under 10 cards.",
-        "PSA Value: $32.99, before any declared-value upcharge."
+        "PSA Value: $39.99 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked November 18, 2026."
+      "note": "Listed prices checked December 2, 2026."
     },
     {
       "h": "Costs beyond the fee",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the cost to get a card graded?",
-      "a": "$18 a card at AGS, flat. Elsewhere, $10 to $30 at CGC by card value, $14.95 and up at Beckett, $15 at ISA, $24.99 to $79.99 on PSA's listed value tiers, and a reported $50 at SGC."
+      "a": "$18 a card at AGS, flat. Elsewhere, $10 to $30 at CGC by card value, $14.95 and up at Beckett, $15 at ISA, $31.99 to $79.99 on PSA's four lowest tiers, and a reported $50 at SGC."
     },
     {
       "q": "When do you pay for grading?",

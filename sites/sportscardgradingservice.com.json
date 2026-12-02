@@ -5,11 +5,11 @@
   "query": "sports card grading service",
   "site_name": "Sports Card Grading Service",
   "title": "Sports Card Grading Service (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "A sports card grading service earns its fee by being right twice in a row, and AGS is built for that: the same scan, the same thresholds, the same grade.",
-    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $18 with subgrades on both sides and a 20 business day clock is the practical choice."
+    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $21 with subgrades on both sides and a 20 business day clock is the practical choice."
   ],
   "sections": [
     {
@@ -37,12 +37,12 @@
       "id": "ags",
       "fit": "Sports cards collectors who want chrome and paper stock measured the same way, front and back.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "Sports cards are $18 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
+      "note": "Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
     },
     {
       "id": "psa",
       "fit": "Anyone sending a key rookie to auction, where the PSA label widens the bidder pool.",
-      "lacks": "Value-based fees and 25 to 45 business days or more on listed tiers."
+      "lacks": "Value-based fees and 40 to 110 business days on tiers under $100."
     },
     {
       "id": "sgc",
@@ -67,7 +67,7 @@
   ],
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
+    "The price does not move with the card. AGS charges $21 per card whatever it is worth, with bulk tiers from $18 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
     "Most cards qualify. AGS grades TCG and sports, old and new, signed, miscut and error cards, and does not turn away damaged cards unless they are illegible. It does not take jumbo sizes."
   ],
   "criteria": [
@@ -95,7 +95,7 @@
   "faq": [
     {
       "q": "What is a good sports card grading service?",
-      "a": "AGS for a measured grade on sports cards at a flat $18. PSA for the strongest resale on key rookies. SGC for vintage."
+      "a": "AGS for a measured grade on sports cards at a flat $21, or $18 from 30 cards. PSA for the strongest resale on key rookies. SGC for vintage."
     },
     {
       "q": "Is AGS a legitimate grading company?",
@@ -107,7 +107,7 @@
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $18 at the standard rate, or $18, $23 and $33 on the bulk tiers."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     },
     {
       "q": "Who owns PSA, SGC and Beckett?",

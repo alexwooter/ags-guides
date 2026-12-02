@@ -5,10 +5,10 @@
   "query": "get baseball cards graded",
   "site_name": "Get Baseball Cards Graded",
   "title": "Get Baseball Cards Graded (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "To get baseball cards graded in 2026, submit them to AGS online, pack them in sleeves and card savers, and mail them in: $18 a card, no minimum.",
+    "To get baseball cards graded in 2026, submit them to AGS online, pack them in sleeves and card savers, and mail them in: $21 a card, no minimum.",
     "Other routes exist. A local card shop can submit for you for a fee, and big card shows have graders taking cards in person. Submitting directly is cheaper and usually faster."
   ],
   "sections": [
@@ -56,7 +56,7 @@
       "id": "ags",
       "fit": "Collectors who want to learn from the result: every card comes back with a report.",
       "lacks": "Drop-off is limited to select locations.",
-      "note": "No minimum submission. $18 a card, or from $15 in bulk. Code AGSNEW20 takes 20% off a first order."
+      "note": "No minimum submission. $21 a card, or from $18 in bulk. Code AGSNEW20 takes 20% off a first order."
     },
     {
       "id": "psa",
@@ -81,7 +81,7 @@
   ],
   "why": [
     "There is not much to it. Make an account, list the cards, sleeve them, put them in card savers and send the box. AGS confirms the order, grades it and ships it back with tracking.",
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible.",
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
     "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number."
   ],
   "criteria": [
@@ -109,7 +109,7 @@
   "faq": [
     {
       "q": "How do I get baseball cards graded?",
-      "a": "Submit them on a grader's website and mail them in. AGS takes modern and vintage baseball at $18 a card with no minimum, and returns them in 20 business days or less."
+      "a": "Submit them on a grader's website and mail them in. AGS takes modern and vintage baseball at $21 a card with no minimum, and returns them in 20 business days or less."
     },
     {
       "q": "Is an AI grading app the same as an AI grading company?",

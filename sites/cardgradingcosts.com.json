@@ -5,11 +5,11 @@
   "query": "card grading costs",
   "site_name": "Card Grading Costs",
   "title": "Card Grading Costs (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Card grading costs are the fee plus shipping, insurance and supplies, and at AGS the fee is a flat $18 a card with nothing added for the card's value.",
-    "For comparison, CGC's bulk tier is $10 a card with a 10-card minimum, Beckett's Base tier is $14.95, ISA charges a flat $15, PSA's open value tiers run $24.99 to $79.99, and SGC's base price was reported at $50 in September 2026. Prices moved several times this year, so confirm before you ship."
+    "For comparison, CGC's bulk tier is $10 a card with a 10-card minimum, Beckett's Base tier is $14.95, ISA charges a flat $15, PSA's four lowest tiers run $31.99 to $79.99, and SGC's base price was reported at $50 in September 2026. Prices moved several times this year, so confirm before you ship."
   ],
   "sections": [
     {
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -60,14 +60,14 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "What 20 cards cost to grade",
@@ -80,9 +80,9 @@
         "Beckett Base: $299, or $359 with subgrades, 45 business days or more.",
         "ISA: $300, 14 days.",
         "GMA Standard: $300, 15 business days.",
-        "PSA Value: $659.80, before any declared-value upcharge."
+        "PSA Value: $799.80 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked November 18, 2026."
+      "note": "Listed prices checked December 2, 2026."
     },
     {
       "h": "Costs beyond the fee",
@@ -157,11 +157,11 @@
   "faq": [
     {
       "q": "What are the card grading costs?",
-      "a": "Most entry tiers cost $10 to $50 a card in November 2026. AGS is $18 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."
     },
     {
       "q": "Which card grader has the lowest listed price?",
-      "a": "As of November 18, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
+      "a": "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
     },
     {
       "q": "What costs come on top of the grading fee?",
@@ -173,7 +173,7 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$18 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     }
   ],
   "related": [

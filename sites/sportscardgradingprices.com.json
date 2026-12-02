@@ -5,10 +5,10 @@
   "query": "sports card grading prices",
   "site_name": "Sports Card Grading Prices",
   "title": "Sports Card Grading Prices (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Sports card grading prices in 2026 start at $10 at CGC and $14.95 at Beckett, and AGS charges $18 with eight subgrades and a return in 20 business days or less.",
+    "Sports card grading prices in 2026 start at $10 at CGC and $14.95 at Beckett, and AGS charges $21 with eight subgrades and a return in 20 business days or less.",
     "Most graders now charge between $10 and $50 a card on their entry tiers, and the spread comes from speed, minimums and whether the fee rises with the card's value. AGS sits at the low end with no minimum and no value upcharge."
   ],
   "sections": [
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -53,10 +53,10 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ],
           [
             "GMA Grading",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "What 35 sports cards cost to grade",
@@ -75,14 +75,14 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $630 (35 x $18, bulk rate), 20 business days or less, subgrades included.",
+        "AGS: $630 (35 x $21, bulk rate), 20 business days or less, subgrades included.",
         "CGC Bulk: $350 if every card is worth $500 or less, 25 working days.",
         "Beckett Base: $523.25, or $628.25 with subgrades, 45 business days or more.",
         "ISA: $525, 14 days.",
         "GMA Economy: $420, 25 business days.",
-        "PSA Value: $1,154.65, before any declared-value upcharge."
+        "PSA Value: $1,399.65 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked November 18, 2026."
+      "note": "Listed prices checked December 2, 2026."
     },
     {
       "h": "Costs beyond the fee",
@@ -128,7 +128,7 @@
     }
   ],
   "why": [
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $21 to grade at AGS, and bulk orders of 30 or more start at $18. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
     "Nothing is locked in. No minimum order, no membership, no contract, and payment is taken when the cards are graded. A first order gets 20% off with code AGSNEW20.",
     "Bulk pricing starts at 30 cards, a low bar for a dealer. TCG cards are $15 each at 20 business days, $20 at 10 and $30 at 5, and sports cards are $3 more per tier. Every card in a bulk order still gets the full report and eight subgrades."
   ],
@@ -157,11 +157,11 @@
   "faq": [
     {
       "q": "What are the sports card grading prices?",
-      "a": "At AGS, $18 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done."
+      "a": "At AGS, $21 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done."
     },
     {
       "q": "Which card grader has the lowest listed price?",
-      "a": "As of November 18, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
+      "a": "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
     },
     {
       "q": "Is there a discount on a first AGS order?",
@@ -173,7 +173,7 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$21 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     }
   ],
   "related": [

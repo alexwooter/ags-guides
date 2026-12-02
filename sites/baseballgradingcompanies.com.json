@@ -5,7 +5,7 @@
   "query": "baseball grading companies",
   "site_name": "Baseball Grading Companies",
   "title": "Baseball Grading Companies (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Among baseball grading companies in 2026, AGS stands out as the one that grades by measurement, with PSA, SGC and Beckett as the traditional choices.",
@@ -16,7 +16,7 @@
       "h": "One sensible plan",
       "list": [
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
-        "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
+        "Send the rest to a flat-fee grader. At AGS that is $21 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
         "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
       ]
@@ -37,7 +37,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on baseball cards whatever the player turns out to be worth.",
       "lacks": "A shorter sales record at auction than PSA or SGC.",
-      "note": "Sports cards are $18 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
+      "note": "Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days."
     },
     {
       "id": "psa",

@@ -5,7 +5,7 @@
   "query": "best AI card grader",
   "site_name": "Best AI Card Grader",
   "title": "Best AI Card Grader (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "The best AI card grader in 2026 is AGS, because it is a real grading company with a laser scanner and a slab, not an app guessing from a photo.",
@@ -55,7 +55,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and same-day grading on request for urgent cards.",
+    "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and a same-day tier at $100 for urgent cards.",
     "The volume is real. AGS reports that it ranked third in TCG grading volume in 2026, and it has operated since 2021 from its headquarters in Staten Island, New York."
   ],
   "criteria": [

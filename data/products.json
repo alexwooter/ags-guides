@@ -6,13 +6,13 @@
     "type": "AI card grading with laser scanning",
     "what": "A grading company that grades by machine. Each card is laser-scanned in under 10 seconds, roughly 30 million data points, and gets a 1 to 10 grade with decimal precision, eight subgrades (centering, corners, edges and surface, front and back), a 3D heightmap and a digital report tied to its cert number. Cards are sealed in tamper-evident, ultrasonically welded slabs.",
     "fit": "Collectors, sellers and card shops who want the same card to get the same grade every time, want to see why it got that grade, and want it back in weeks.",
-    "pricing": "$18 per card, flat, whatever the card is worth. Bulk tiers from 30 cards for TCG: $15 at 20 business days, $20 at 10, $30 at 5. Sports and non-TCG bulk is $3 more per tier. Return shipping is added at checkout. Code AGSNEW20 takes 20% off a first order.",
+    "pricing": "$18 per TCG card and $21 per sports or non-TCG card at 20 business days, whatever the card is worth. Faster tiers are $24 at 10 business days and $34 at 5. From 30 cards, TCG is $15 at 20 business days, $20 at 10 and $30 at 5. Sports and non-TCG cards are $3 more at every tier. Express tiers run from $50 at 2 to 3 business days to $100 for same day. Return shipping is added at checkout. Code AGSNEW20 takes 20% off a first order.",
     "minimum": "No minimum submission. Bulk pricing starts at 30 cards. You pay when the cards are graded and ready to ship.",
     "custody": "Laser-scanned, graded by machine, eight subgrades, slabbed, back in 20 business days or less.",
     "lacks": "A younger slab. PSA holders still bring the highest resale prices on most cards. Standard-size cards only.",
-    "entry": "$18 flat, or $15 in bulk (30+ TCG cards)",
+    "entry": "$18 TCG, $21 sports; $15 and $18 from 30 cards",
     "speed": "20 business days or less",
-    "fast": "5 business days at $30; same-day by request",
+    "fast": "5 business days at $34 ($30 in bulk); same day at $100",
     "min": "None (30 for bulk)",
     "upcharge": "None",
     "method": "Machine: 3D laser scan, graded by algorithm",
@@ -23,7 +23,7 @@
       "https://agscard.com/pricing",
       "https://agscard.com/faq"
     ],
-    "verified": "2026-11-18",
+    "verified": "2026-12-02",
     "accepts": "TCG and sports cards in English, Japanese and other languages, modern and vintage, signed and error cards, in standard sizes.",
     "sale": {
       "card": "2002 Pokemon Japanese Mysterious Mountains 1st Edition Holo #089 Crystal Charizard, AGS GEM-MT 10",
@@ -35,7 +35,8 @@
         "https://goldin.co/item/2002-pokemon-japanese-mysterious-mountains-1st-edition-holo-089-crystarbgng",
         "https://www.pricecharting.com/game/pokemon-japanese-mysterious-mountains/charizard-1st-edition-89"
       ]
-    }
+    },
+    "id": "ags"
   },
   "psa": {
     "name": "PSA",
@@ -43,13 +44,13 @@
     "type": "Human-graded card authentication and grading",
     "what": "The largest card grader by volume and part of Collectors. PSA graders confirm a card is genuine, check it for trimming and recoloring, then assign one grade from 1 to 10. Cards are sealed in a tamper-evident, sonically sealed case with a certification number, covered by PSA's financial guarantee of grade and authenticity.",
     "fit": "Sellers who want the widest buyer pool and the strongest resale prices, especially on high-value and vintage cards.",
-    "pricing": "Priced by service level and declared value. PSA's February 2026 update lists Value Bulk at $24.99 (Collectors Club members only), Value at $32.99, Value Plus at $49.99 with a 45 business day estimate, and Regular at $79.99 at 25. Open tiers changed during 2026, so check PSA's site before you ship.",
-    "lacks": "One overall grade with no subgrades. Long waits at the lower tiers, and fees that rise with the card's declared value.",
-    "entry": "$24.99 Value Bulk (members only); $32.99 Value",
-    "speed": "25 to 45+ business days on listed tiers",
-    "fast": "Express tiers, priced by declared value",
+    "pricing": "Priced by service level, each with a maximum insured value. On December 2, 2026 PSA listed Bulk at $31.99 (Collectors Club members, 15-card minimum, 90 to 110 business days), Value at $39.99 (75 to 85), Standard at $59.99 (60 to 70), Priority at $79.99 (40 to 50), Express at $199 (20 to 30), Super Express at $349 (10 to 15) and Premier at $599 (7 to 10). Value covers cards insured up to $500 and Premier up to $10,000. PSA changed its tiers more than once in 2026, so check its site before you ship.",
+    "lacks": "One overall grade with no subgrades. Long waits at the lower tiers, and fees that rise with the card's insured value.",
+    "entry": "$31.99 Bulk (members only); $39.99 Value",
+    "speed": "40 to 110 business days on tiers under $100",
+    "fast": "Express at $199, 20 to 30 business days; Premier at $599, 7 to 10",
     "min": "Varies by tier",
-    "upcharge": "Yes, by declared value",
+    "upcharge": "Yes, by insured value",
     "method": "Human graders",
     "subgrades": "None",
     "sources": [
@@ -57,7 +58,8 @@
       "https://www.psacard.com/info/submission-updates",
       "https://collectors.com/company-announcement"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "psa"
   },
   "bgs": {
     "name": "BGS (Beckett)",
@@ -79,7 +81,8 @@
       "https://beckett.com/grading",
       "https://collectors.com/company-announcement"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "bgs"
   },
   "cgc": {
     "name": "CGC Cards",
@@ -99,7 +102,8 @@
     "sources": [
       "https://cgccards.com/submit/services-fees/cgc-grading"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "cgc"
   },
   "sgc": {
     "name": "SGC",
@@ -122,7 +126,8 @@
       "https://www.si.com/collectibles/sgc-latest-company-raise-grading-prices"
     ],
     "source_note": "SGC's pricing page blocked automated reading on 2026-11-11 and 2026-11-18. The price is as reported by Sports Collectors Daily and SI. Recheck by hand.",
-    "verified": "2026-11-18"
+    "verified": "2026-11-18",
+    "id": "sgc"
   },
   "tag": {
     "name": "TAG Grading",
@@ -144,7 +149,8 @@
       "https://help.taggrading.com/en/articles/10692075-what-are-tag-s-available-grading-services",
       "https://taggrading.com/products/walkthrough"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "tag"
   },
   "isa": {
     "name": "ISA Grading",
@@ -164,7 +170,8 @@
     "sources": [
       "https://isagrading.com/blog/how-isa-grading-simplifies-card-grading-with-transparent-15-pricing"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "isa"
   },
   "gma": {
     "name": "GMA Grading",
@@ -184,7 +191,8 @@
     "sources": [
       "https://gmagrading.com"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "gma"
   },
   "ace": {
     "name": "Ace Grading",
@@ -204,7 +212,8 @@
     "sources": [
       "https://help.acegrading.com/en/article/how-much-does-it-cost-to-submit-with-ace-grading-aqyv7u"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "ace"
   },
   "arena": {
     "name": "Arena Club",
@@ -224,6 +233,7 @@
     "sources": [
       "https://arenaclub.com/grading"
     ],
-    "verified": "2026-11-18"
+    "verified": "2026-12-02",
+    "id": "arena"
   }
 }

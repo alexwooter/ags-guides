@@ -5,7 +5,7 @@
   "query": "getting cards graded cost",
   "site_name": "Getting Cards Graded Cost",
   "title": "Getting Cards Graded Cost (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Getting cards graded costs $15 to $18 a card at AGS, plus return shipping, and you are charged only when grading is finished.",
@@ -13,7 +13,7 @@
   ],
   "sections": [
     {
-      "h": "Listed prices, November 2026",
+      "h": "Listed prices, December 2026",
       "table": {
         "head": [
           "Grader",
@@ -25,7 +25,7 @@
         "rows": [
           [
             "AGS",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "None (30 for bulk)",
             "20 business days or less",
             "None"
@@ -46,10 +46,10 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk (members only); $32.99 Value",
+            "$31.99 Bulk (members only); $39.99 Value",
             "Varies by tier",
-            "25 to 45+ business days on listed tiers",
-            "Yes, by declared value"
+            "40 to 110 business days on tiers under $100",
+            "Yes, by insured value"
           ],
           [
             "GMA Grading",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "What 75 cards cost to grade",
@@ -80,9 +80,9 @@
         "Beckett Base: $1,121.25, or $1,346.25 with subgrades, 45 business days or more.",
         "ISA: $1,125, 14 days.",
         "GMA Economy: $900, 25 business days.",
-        "PSA Value: $2,474.25, before any declared-value upcharge."
+        "PSA Value: $2,999.25 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked November 18, 2026."
+      "note": "Listed prices checked December 2, 2026."
     },
     {
       "h": "What the fee does not cover",
@@ -161,7 +161,7 @@
     },
     {
       "q": "How much does AGS charge to grade a card?",
-      "a": "$18 per card at the standard rate, whatever the card is worth. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG bulk is $3 more per tier."
+      "a": "$18 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."
     },
     {
       "q": "What costs come on top of the grading fee?",

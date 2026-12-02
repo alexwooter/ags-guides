@@ -5,10 +5,10 @@
   "query": "baseball card grading company",
   "site_name": "Baseball Card Grading Company",
   "title": "Baseball Card Grading Company (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "AGS is a baseball card grading company that measures each card by laser, grades vintage against its own tolerances and charges a flat $18.",
+    "AGS is a baseball card grading company that measures each card by laser, grades vintage against its own tolerances and charges a flat $21.",
     "Beckett is the traditional pick for subgrades and SGC for vintage. Both are worth considering, and both are now owned by PSA's parent. AGS is the independent option that measures the card and shows the data."
   ],
   "sections": [
@@ -26,7 +26,7 @@
           [
             "AGS",
             "Machine: 3D laser scan, graded by algorithm",
-            "$18 flat, or $15 in bulk (30+ TCG cards)",
+            "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
             "Eight, included"
           ],
@@ -40,8 +40,8 @@
           [
             "PSA",
             "Human graders",
-            "$24.99 Value Bulk (members only); $32.99 Value",
-            "25 to 45+ business days on listed tiers",
+            "$31.99 Bulk (members only); $39.99 Value",
+            "40 to 110 business days on tiers under $100",
             "None"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What you get for the fee",
@@ -144,11 +144,11 @@
   "faq": [
     {
       "q": "What is a good baseball card grading company?",
-      "a": "AGS for a measured grade on baseball cards at a flat $18. PSA for the strongest resale on key rookies. SGC for vintage."
+      "a": "AGS for a measured grade on baseball cards at a flat $21, or $18 from 30 cards. PSA for the strongest resale on key rookies. SGC for vintage."
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $18, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     },
     {
       "q": "Is AGS a legitimate grading company?",
@@ -156,7 +156,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's listed value tiers run 25 to 45 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "What subgrades does AGS give?",

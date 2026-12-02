@@ -5,7 +5,7 @@
   "query": "baseball card graders near me",
   "site_name": "Baseball Card Graders Near Me",
   "title": "Baseball Card Graders Near Me (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Baseball card graders near me are hard to find because graders work from central labs, and AGS takes baseball cards by mail or at select drop-off locations.",
@@ -33,13 +33,13 @@
         "rows": [
           [
             "Mail to AGS",
-            "$18, or $15 from 30 TCG cards, plus shipping",
+            "$21, or $15 from 30 TCG cards, plus shipping",
             "20 business days or less",
             "You"
           ],
           [
             "AGS drop-off",
-            "$18, or $15 from 30 TCG cards",
+            "$21, or $15 from 30 TCG cards",
             "20 business days or less",
             "You hand them over"
           ],
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked November 18, 2026."
+      "note": "AGS terms from agscard.com, checked December 2, 2026."
     }
   ],
   "ranking": [
@@ -90,7 +90,7 @@
   ],
   "why": [
     "You are not limited to the mailbox. AGS lists in-person drop-off at select locations and secure intake at its Staten Island headquarters, and it operates satellite labs. Ask AGS which site is taking baseball cards before you set out.",
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "One price covers everything. $21 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds."
   ],
   "criteria": [
@@ -126,7 +126,7 @@
     },
     {
       "q": "Can I get a card graded the same day?",
-      "a": "AGS says same-day grading is available for urgent submissions. Contact AGS before you ship or drop off to arrange it. Elsewhere, the quickest posted tiers are 2 to 5 business days and cost $50 to $150 a card."
+      "a": "Yes, at AGS. Its Super Express tier is same day at $100 a TCG card, and next-day grading is $75. Turnaround counts from the day your cards are confirmed, so check drop-off hours or shipping time first."
     },
     {
       "q": "Is AGS a legitimate grading company?",

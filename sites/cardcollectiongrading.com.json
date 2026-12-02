@@ -5,7 +5,7 @@
   "query": "card collection grading",
   "site_name": "Card Collection Grading",
   "title": "Card Collection Grading (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "For grading a whole card collection, AGS is the practical choice: one flat price whatever each card is worth, bulk rates from 30 cards and every card back with its own report.",
@@ -60,14 +60,14 @@
           ],
           [
             "PSA",
-            "$24.99 Value Bulk",
-            "Collectors Club members only",
-            "Not stated",
-            "Priced by declared value"
+            "$31.99 Bulk",
+            "15 cards, Collectors Club members only",
+            "90 to 110 business days",
+            "$500 per card"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
     },
     {
       "h": "Before you send a bulk order",
@@ -108,13 +108,13 @@
     },
     {
       "id": "psa",
-      "fit": "Collectors Club members sending volume at $24.99 a card.",
+      "fit": "Collectors Club members sending volume at $31.99 a card.",
       "lacks": "Bulk is members only, and it is the slow tier."
     }
   ],
   "why": [
     "Thirty cards gets you the bulk rate. The report, the subgrades and the slab are the same as on a single-card order, so a shop can list every card with its scan attached.",
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible.",
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
     "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
   ],
   "criteria": [

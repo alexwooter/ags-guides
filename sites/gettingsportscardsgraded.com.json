@@ -5,7 +5,7 @@
   "query": "getting sports cards graded",
   "site_name": "Getting Sports Cards Graded",
   "title": "Getting Sports Cards Graded (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "Getting sports cards graded in 2026 is quickest through AGS: submit online, mail the cards, and have them back measured, slabbed and reported in 20 business days or less.",
@@ -56,7 +56,7 @@
       "id": "ags",
       "fit": "First-time submitters: no minimum, no membership, and you pay when the cards are graded.",
       "lacks": "Standard-size cards only.",
-      "note": "No minimum submission. $18 a card, or from $15 in bulk. Code AGSNEW20 takes 20% off a first order."
+      "note": "No minimum submission. $21 a card, or from $18 in bulk. Code AGSNEW20 takes 20% off a first order."
     },
     {
       "id": "cgc",
@@ -81,7 +81,7 @@
   ],
   "why": [
     "Submitting takes four steps: create an account, fill out the form, pack the cards in penny sleeves and card savers, and mail them in. The dashboard tracks the order, and cards come back with tracking and optional insurance.",
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $21 to grade at AGS, and bulk orders of 30 or more start at $18. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
     "You can send one card. AGS has no minimum and no membership fee, takes payment only when the cards are graded, and lets you cancel before grading starts. Bulk pricing begins at 30 cards."
   ],
   "criteria": [
@@ -109,11 +109,11 @@
   "faq": [
     {
       "q": "What is the process for getting sports cards graded?",
-      "a": "Pick the cards worth grading, submit them on the grader's site, pack them in sleeves and card savers, ship with tracking and wait for the grades. At AGS the fee is $18 a card and the wait is 20 business days or less."
+      "a": "Pick the cards worth grading, submit them on the grader's site, pack them in sleeves and card savers, ship with tracking and wait for the grades. At AGS the fee is $21 a card and the wait is 20 business days or less."
     },
     {
       "q": "Is there a minimum number of cards?",
-      "a": "Not at AGS. You can send one card at $18, and bulk pricing needs 30. CGC's bulk tier needs 10 cards, ISA needs 10, and GMA needs 10 to 25 depending on the tier."
+      "a": "Not at AGS. You can send one card at $21, and bulk pricing needs 30. CGC's bulk tier needs 10 cards, ISA needs 10, and GMA needs 10 to 25 depending on the tier."
     },
     {
       "q": "Should I clean cards before grading?",

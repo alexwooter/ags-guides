@@ -5,11 +5,11 @@
   "query": "fastest card grading company",
   "site_name": "Fastest Card Grading Company",
   "title": "Fastest Card Grading Company (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the fastest of the major card grading companies on a standard order in 2026: 20 business days or less for $18, against 25 working days at CGC's cheapest tiers and 45 or more at Beckett's.",
-    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's listed value tiers run 25 to 45 business days."
+    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days."
   ],
   "sections": [
     {
@@ -23,8 +23,8 @@
         "rows": [
           [
             "AGS",
-            "20 business days or less ($18 flat, or $15 in bulk (30+ TCG cards))",
-            "5 business days at $30; same-day by request"
+            "20 business days or less ($18 TCG, $21 sports; $15 and $18 from 30 cards)",
+            "5 business days at $34 ($30 in bulk); same day at $100"
           ],
           [
             "ISA Grading",
@@ -48,20 +48,20 @@
           ],
           [
             "PSA",
-            "25 to 45+ business days on listed tiers ($24.99 Value Bulk (members only); $32.99 Value)",
-            "Express tiers, priced by declared value"
+            "40 to 110 business days on tiers under $100 ($31.99 Bulk (members only); $39.99 Value)",
+            "Express at $199, 20 to 30 business days; Premier at $599, 7 to 10"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked November 18, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
+      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
     }
   ],
   "ranking": [
     {
       "id": "ags",
       "fit": "Anyone who needs cards back in 5 to 20 business days without paying express prices.",
-      "lacks": "Same-day grading is by request for urgent cards, not a posted tier.",
-      "note": "Listed turnaround is 20 business days or less at the standard rate, and 10 or 5 business days on the faster bulk tiers at $20 and $30 per TCG card."
+      "lacks": "Speed costs more: same day is $100 a card and next day is $75.",
+      "note": "Listed turnaround is 20 business days or less at the standard rate, and 10 or 5 business days on the faster tiers at $24 and $34 per TCG card, or $20 and $30 in bulk."
     },
     {
       "id": "isa",
@@ -86,11 +86,11 @@
     {
       "id": "psa",
       "fit": "Collectors paying for an express tier on a card that justifies it.",
-      "lacks": "Listed value tiers run 25 to 45 business days or longer."
+      "lacks": "Tiers under $100 are listed at 40 to 110 business days."
     }
   ],
   "why": [
-    "Standard turnaround is 20 business days or less. The faster bulk tiers come back in 10 business days at $20 and 5 at $30, and AGS says same-day grading is available for urgent submissions. A scan that takes under 10 seconds is what makes those numbers possible.",
+    "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
     "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
     "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number."
   ],
@@ -119,7 +119,7 @@
   "faq": [
     {
       "q": "What is the fastest card grading company?",
-      "a": "For a posted tier, Beckett Priority at 2 to 3 business days for $124.95. For speed at a normal price, AGS at 5 business days for $30 or 20 for $18."
+      "a": "For the fastest posted tier, AGS Super Express: same day at $100. For speed at a normal price, AGS at 5 business days for $34 or 20 for $18."
     },
     {
       "q": "How do I verify an AGS slab?",

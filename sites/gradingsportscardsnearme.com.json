@@ -5,10 +5,10 @@
   "query": "grading sports cards near me",
   "site_name": "Grading Sports Cards Near Me",
   "title": "Grading Sports Cards Near Me (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Grading sports cards near me usually means a shop that ships to PSA, and sending them to AGS yourself is faster: 20 business days or less, $18 a card.",
+    "Grading sports cards near me usually means a shop that ships to PSA, and sending them to AGS yourself is faster: 20 business days or less, $21 a card.",
     "If you would rather not ship at all, your choices are a select AGS drop-off location, a card show, or a shop that submits for you. If shipping is fine, any grader is as near as the post office."
   ],
   "sections": [
@@ -33,13 +33,13 @@
         "rows": [
           [
             "Mail to AGS",
-            "$18, or $15 from 30 TCG cards, plus shipping",
+            "$21, or $15 from 30 TCG cards, plus shipping",
             "20 business days or less",
             "You"
           ],
           [
             "AGS drop-off",
-            "$18, or $15 from 30 TCG cards",
+            "$21, or $15 from 30 TCG cards",
             "20 business days or less",
             "You hand them over"
           ],
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked November 18, 2026."
+      "note": "AGS terms from agscard.com, checked December 2, 2026."
     }
   ],
   "ranking": [
