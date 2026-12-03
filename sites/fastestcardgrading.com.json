@@ -91,7 +91,7 @@
   ],
   "why": [
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
-    "The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number.",
+    "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.",
     "AGS grades cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise."
   ],
   "criteria": [
@@ -123,7 +123,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     },
     {
       "q": "What grading scale does AGS use?",

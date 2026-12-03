@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $90 (5 x $18, no minimum), 20 business days or less, subgrades included.",
+        "AGS: $90 (5 x $18, no minimum), 20 business days or less. Subgrades add $2 a card.",
         "CGC Economy: $65 (Bulk needs 10 cards), 25 working days.",
         "Beckett Base: $74.75, or $89.75 with subgrades, 45 business days or more.",
         "ISA: not available under 10 cards.",
@@ -99,7 +99,7 @@
       "id": "ags",
       "fit": "Small submitters: one card costs $18, with no minimum and no membership.",
       "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
-      "note": "No value upcharge, no membership and no subgrade fee. Return shipping is added at checkout."
+      "note": "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."
     },
     {
       "id": "bgs",
@@ -128,8 +128,8 @@
     }
   ],
   "why": [
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
-    "The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number.",
+    "One price covers the core job. $18 buys the scan, the grade, the report and the slab, for any card at any value. Eight subgrades add $2 and the 3D height map $1. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.",
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible."
   ],
   "criteria": [
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the price to get cards graded?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "Do graders charge more for valuable cards?",

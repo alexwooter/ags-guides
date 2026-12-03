@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best sports card grading in 2026 is at AGS for collectors who want chrome and paper measured the same way, with subgrades for both sides and a flat $21 fee.",
+    "The best sports card grading in 2026 is at AGS for collectors who want chrome and paper measured the same way, with a flat $21 fee and subgrades for both sides at $2 more.",
     "Send the card you will auction to PSA if the premium covers its fee. Send the rest of your sports cards somewhere fast and flat-priced. That is the split most sellers land on, and AGS fits the second job."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "PSA",
@@ -83,9 +83,9 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want sports cards back in weeks with eight subgrades to show a buyer.",
+      "fit": "Sellers who want sports cards back in weeks with a report to show a buyer.",
       "lacks": "A shorter sales record at auction than PSA or SGC.",
-      "note": "Vintage is graded with slightly different tolerances. Every card gets eight subgrades and a heightmap of the surface."
+      "note": "Older cards are graded with slightly different tolerances. Eight subgrades and a height map of the surface are $2 and $1 add-ons."
     },
     {
       "id": "psa",
@@ -116,7 +116,7 @@
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
     "The terms are easy. There is no minimum submission, no membership and no contract, and AGS does not charge until the cards are graded and ready to ship. New customers get 20% off a first order with code AGSNEW20.",
-    "The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number."
+    "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold."
   ],
   "criteria": [
     {
@@ -143,11 +143,11 @@
   "faq": [
     {
       "q": "What is the best sports card grading?",
-      "a": "For most sports cards, AGS: front and back subgrades, 20 business days or less, and no fee tied to the player's price."
+      "a": "For most sports cards, AGS: a measured grade, 20 business days or less, and no fee tied to the player's price."
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     },
     {
       "q": "Who owns PSA, SGC and Beckett?",
@@ -159,7 +159,7 @@
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     }
   ],
   "related": [

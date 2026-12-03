@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best TCG grading service in 2026 is AGS at $15 a card in bulk or $18 for a single card, with subgrades and a full scan report included.",
+    "The best TCG grading service in 2026 is AGS at $15 a card in bulk or $18 for a single card, with a scan report included.",
     "If top resale on one chase card is the goal, PSA is the holder buyers pay most for. For everything else in a TCG collection, speed, price and a report you can show matter more, and that is where AGS leads."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "CGC Cards",
@@ -83,7 +83,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Pokémon and other TCG collectors who want speed, subgrades and a flat price.",
+      "fit": "Pokémon and other TCG collectors who want speed, a measured grade and a flat price.",
       "lacks": "A younger slab than PSA's or CGC's.",
       "note": "TCG bulk tiers are $15, $20 and $30 a card at 20, 10 and 5 business days, from 30 cards. AGS says it ranked third in TCG grading volume in 2026."
     },

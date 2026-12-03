@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "AGS is an AI card grading company: a 3D laser scans each card, an algorithm computes the grade, and the slab ships with eight subgrades and a heightmap.",
+    "AGS is an AI card grading company: a 3D laser scans each card, an algorithm computes the grade, and the slab ships with a digital report.",
     "There are degrees of AI here. AGS lets the algorithm set the grade. TAG and Arena Club use technology to assist people. The traditional graders use people alone. Phone apps that guess a grade from a photo are a different product and do not slab anything."
   ],
   "sections": [
@@ -55,7 +55,7 @@
   ],
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number.",
+    "Every slab comes with the evidence. The digital report holds the grade and high-resolution scans of both sides, and it stays on file against the cert number. For $2 a card the report adds eight subgrades, and for $1 a color-coded 3D height map of the surface, red on major flaws and green on clean areas. Both come free with AGS Gold.",
     "Authentication is part of the scan. AGS says its system flags trimmed cards, recolored edges, altered surfaces and outright fakes, and it stores a digital fingerprint of every card. Anyone can check a slab by entering the cert number on agscard.com."
   ],
   "criteria": [

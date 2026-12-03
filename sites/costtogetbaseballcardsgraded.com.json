@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $1,080 (60 x $21, bulk rate), 20 business days or less, subgrades included.",
+        "AGS: $1,080 (60 x $21, bulk rate), 20 business days or less. Subgrades add $2 a card.",
         "CGC Bulk: $600 if every card is worth $500 or less, 25 working days.",
         "Beckett Base: $897, or $1,077 with subgrades, 45 business days or more.",
         "ISA: $900, 14 days.",
@@ -97,9 +97,9 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Collectors who want a low flat price that already includes subgrades and a report.",
+      "fit": "Collectors who want a low flat price with a measured grade and a report.",
       "lacks": "Not the lowest sticker price. GMA and CGC list cheaper bulk tiers.",
-      "note": "No value upcharge, no membership and no subgrade fee. Return shipping is added at checkout."
+      "note": "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."
     },
     {
       "id": "cgc",

@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best card slabs in 2026 combine a tamper-evident seal with a record you can check, and AGS's welded PMMA slab links to a full scan report by cert number.",
+    "The best card slabs in 2026 combine a tamper-evident seal with a record you can check, and AGS's welded PMMA slab links to a scan report by cert number.",
     "If the slab is for a display shelf, pick the one you like looking at. If it is for resale, the brand on the label matters more than the plastic, and PSA leads there."
   ],
   "sections": [
@@ -24,7 +24,7 @@
           [
             "AGS",
             "Clear PMMA, tamper-evident ultrasonic seal",
-            "Cert number opens the grade and the full scan report"
+            "Cert number opens the grade and the scan report"
           ],
           [
             "TAG Grading",
@@ -101,7 +101,7 @@
   "why": [
     "Cards are sealed in clear PMMA slabs, welded ultrasonically so tampering shows. The label carries the grade and cert number. A damaged slab can be reholdered without losing the grade or the scan behind it.",
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number."
+    "Every slab comes with the evidence. The digital report holds the grade and high-resolution scans of both sides, and it stays on file against the cert number. For $2 a card the report adds eight subgrades, and for $1 a color-coded 3D height map of the surface, red on major flaws and green on clean areas. Both come free with AGS Gold."
   ],
   "criteria": [
     {
@@ -128,7 +128,7 @@
   "faq": [
     {
       "q": "What are the best card slabs?",
-      "a": "The ones that are sealed ultrasonically and tied to a public cert record. AGS adds a full scan report behind the cert number."
+      "a": "The ones that are sealed ultrasonically and tied to a public cert record. AGS adds a scan report behind the cert number."
     },
     {
       "q": "How should I clean a slab?",

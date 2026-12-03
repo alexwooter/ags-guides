@@ -113,9 +113,9 @@
     }
   ],
   "why": [
-    "Thirty cards gets you the bulk rate. The report, the subgrades and the slab are the same as on a single-card order, so a shop can list every card with its scan attached.",
+    "Thirty cards gets you the bulk rate. The scan, the report and the slab are the same as on a single-card order, so a shop can list every card with its report attached.",
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about."
   ],
   "criteria": [
     {
@@ -150,7 +150,7 @@
     },
     {
       "q": "Do bulk orders get the same grading?",
-      "a": "At AGS, yes. Every card in a bulk order is laser-scanned, gets eight subgrades and a report, and is slabbed the same way as a single-card order."
+      "a": "At AGS, yes. Every card in a bulk order is laser-scanned, graded, given a report and slabbed the same way as a single-card order."
     },
     {
       "q": "How fast is bulk grading?",

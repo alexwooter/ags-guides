@@ -16,8 +16,8 @@
       "h": "Inside an AGS order",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -44,8 +44,8 @@
   ],
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number.",
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier."
+    "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.",
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Eight subgrades are a $2 add-on, where Beckett charges $3 more for four subgrades at its Base tier."
   ],
   "criteria": [
     {

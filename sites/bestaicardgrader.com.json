@@ -28,7 +28,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want a grade a buyer can audit: scan, subgrades and heightmap.",
+      "fit": "Sellers who want a grade a buyer can audit: scan and report, with subgrades and a height map as add-ons.",
       "lacks": "Standard-size cards only.",
       "note": "The scanner uses 3D laser measurement, about 30 million data points per card in under 10 seconds. The algorithm, not a person, sets the grade."
     },

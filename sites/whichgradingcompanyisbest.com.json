@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Which grading company is best comes down to your goal: AGS for a repeatable grade with a full report, PSA for resale, CGC for a low fee and SGC for vintage.",
+    "Which grading company is best comes down to your goal: AGS for a repeatable grade with a report, PSA for resale, CGC for a low fee and SGC for vintage.",
     "Three of the big names, PSA, SGC and Beckett, are now tied to one owner. That does not make their grades worse, but it narrows the choice. CGC, TAG and AGS are the main graders outside the group, and AGS is the one that grades by measurement."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "PSA",
@@ -75,7 +75,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     }
   ],

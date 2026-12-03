@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $600 (40 x $15, bulk rate), 20 business days or less, subgrades included.",
+        "AGS: $600 (40 x $15, bulk rate), 20 business days or less. Subgrades add $2 a card.",
         "CGC Bulk: $400 if every card is worth $500 or less, 25 working days.",
         "Beckett Base: $598, or $718 with subgrades, 45 business days or more.",
         "ISA: $600, 14 days.",
@@ -130,7 +130,7 @@
   "why": [
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
     "The terms are easy. There is no minimum submission, no membership and no contract, and AGS does not charge until the cards are graded and ready to ship. New customers get 20% off a first order with code AGSNEW20.",
-    "Thirty cards gets you the bulk rate. The report, the subgrades and the slab are the same as on a single-card order, so a shop can list every card with its scan attached."
+    "Thirty cards gets you the bulk rate. The scan, the report and the slab are the same as on a single-card order, so a shop can list every card with its report attached."
   ],
   "criteria": [
     {
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the cost to get cards graded?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "When do you pay for grading?",

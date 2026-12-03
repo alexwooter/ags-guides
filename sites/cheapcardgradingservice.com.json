@@ -73,9 +73,9 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Collectors who want a low flat price that already includes subgrades and a report.",
+      "fit": "Collectors who want a low flat price with a measured grade and a report.",
       "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
-      "note": "No value upcharge, no membership and no subgrade fee. Return shipping is added at checkout."
+      "note": "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."
     },
     {
       "id": "cgc",
@@ -104,9 +104,9 @@
     }
   ],
   "why": [
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "One price covers the core job. $18 buys the scan, the grade, the report and the slab, for any card at any value. Eight subgrades add $2 and the 3D height map $1. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
     "Nothing is locked in. No minimum order, no membership, no contract, and payment is taken when the cards are graded. A first order gets 20% off with code AGSNEW20.",
-    "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number."
+    "Every slab comes with the evidence. The digital report holds the grade and high-resolution scans of both sides, and it stays on file against the cert number. For $2 a card the report adds eight subgrades, and for $1 a color-coded 3D height map of the surface, red on major flaws and green on clean areas. Both come free with AGS Gold."
   ],
   "criteria": [
     {
@@ -133,7 +133,7 @@
   "faq": [
     {
       "q": "Is a cheap card grading service any good?",
-      "a": "It can be. Price and quality are not the same axis in grading. Check what the fee includes, whether buyers accept the slab, and whether the grade comes with any evidence. AGS includes eight subgrades and a scan report at $15 to $18."
+      "a": "It can be. Price and quality are not the same axis in grading. Check what the fee includes, whether buyers accept the slab, and whether the grade comes with any evidence. AGS includes a scan report at $15 to $18 and adds eight subgrades for $2."
     },
     {
       "q": "How many cards count as a bulk order?",

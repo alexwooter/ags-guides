@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "CGC Cards",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Anyone who wants trading cards graded the same way every time and back in 20 business days or less.",
       "lacks": "Standard-size cards only, and a shorter auction record than PSA.",
-      "note": "Accepts TCG and sports cards in English and Japanese, modern and vintage, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "cgc",

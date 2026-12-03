@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "CGC Cards",
@@ -73,8 +73,8 @@
       "h": "What you get for the fee",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -144,7 +144,7 @@
   "faq": [
     {
       "q": "What is a good TCG grading company?",
-      "a": "AGS ranks first for TCG cards: laser-measured, eight subgrades, 20 business days or less. CGC and PSA follow, for price and resale."
+      "a": "AGS ranks first for TCG cards: laser-measured, 20 business days or less. CGC and PSA follow, for price and resale."
     },
     {
       "q": "Does AGS grade oversized or thick cards?",
@@ -160,7 +160,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     }
   ],
   "related": [

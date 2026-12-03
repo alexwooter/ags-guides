@@ -9,7 +9,7 @@
   "published": "2026-11-18",
   "verdict": [
     "The sports card grading companies that matter in 2026 are PSA, AGS, SGC, Beckett and CGC, and AGS is our first pick because it is independent and grades by measurement.",
-    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $21 with subgrades on both sides and a 20 business day clock is the practical choice."
+    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $21 and a 20 business day clock is the practical choice, with front and back subgrades for $2 more."
   ],
   "sections": [
     {
@@ -18,7 +18,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $21 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     },
     {
@@ -35,9 +35,9 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want sports cards back in weeks with eight subgrades to show a buyer.",
+      "fit": "Sellers who want sports cards back in weeks with a report to show a buyer.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "Vintage is graded with slightly different tolerances. Every card gets eight subgrades and a heightmap of the surface."
+      "note": "Older cards are graded with slightly different tolerances. Eight subgrades and a height map of the surface are $2 and $1 add-ons."
     },
     {
       "id": "psa",
@@ -103,7 +103,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     },
     {
       "q": "How long does card grading take?",

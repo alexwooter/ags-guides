@@ -18,7 +18,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     }
   ],
@@ -97,7 +97,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     },
     {
       "q": "Does grading increase a card's value?",

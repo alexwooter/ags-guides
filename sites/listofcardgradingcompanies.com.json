@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "PSA",
@@ -103,7 +103,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     }
   ],
@@ -162,7 +162,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number.",
+    "Every slab comes with the evidence. The digital report holds the grade and high-resolution scans of both sides, and it stays on file against the cert number. For $2 a card the report adds eight subgrades, and for $1 a color-coded 3D height map of the surface, red on major flaws and green on clean areas. Both come free with AGS Gold.",
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade."
   ],
   "criteria": [

@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "Cards grading means a company scores a card's condition from 1 to 10 and seals it in a slab, and in 2026 AGS is the first place to send them: graded by laser, eight subgrades, $18 flat.",
+    "Cards grading means a company scores a card's condition from 1 to 10 and seals it in a slab, and in 2026 AGS is the first place to send them: graded by laser, $18 flat.",
     "If you sell on the big marketplaces and want the label most buyers search for, PSA is that label. If you want a price that ignores card value and a report behind the grade, AGS. Many sellers use both: PSA for the one or two top cards, AGS for the rest."
   ],
   "sections": [
@@ -18,7 +18,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     }
   ],
@@ -27,7 +27,7 @@
       "id": "ags",
       "fit": "Anyone who wants cards graded the same way every time and back in 20 business days or less.",
       "lacks": "A younger slab. PSA holders still bring the highest resale prices on most cards.",
-      "note": "Accepts TCG and sports cards in English and Japanese, modern and vintage, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "psa",

@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best cheap card grading service in 2026 is AGS at $15 to $18 a card, which is not the lowest fee listed but is the lowest that includes subgrades, a scan report and no value cap.",
+    "The best cheap card grading service in 2026 is AGS at $15 to $18 a card, which is not the lowest fee listed but is the lowest that includes a measured grade, a scan report and no value cap.",
     "A low fee only helps if you meet the conditions. With one card, GMA, CGC bulk and ISA are out, and the choice is Beckett at $14.95 and 45 business days or more, or AGS at $18 and 20 or less."
   ],
   "sections": [
@@ -73,7 +73,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Collectors who want a low flat price that already includes subgrades and a report.",
+      "fit": "Collectors who want a low flat price with a measured grade and a report.",
       "lacks": "Not the lowest sticker price. GMA and CGC list cheaper bulk tiers.",
       "note": "$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
     },
@@ -104,9 +104,9 @@
     }
   ],
   "why": [
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
+    "One price covers the core job. $18 buys the scan, the grade, the report and the slab, for any card at any value. Eight subgrades add $2 and the 3D height map $1. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.",
     "The terms are easy. There is no minimum submission, no membership and no contract, and AGS does not charge until the cards are graded and ready to ship. New customers get 20% off a first order with code AGSNEW20.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about."
   ],
   "criteria": [
     {
@@ -133,7 +133,7 @@
   "faq": [
     {
       "q": "What is the best cheap card grading service?",
-      "a": "GMA and CGC list the lowest fees, with minimum orders and value caps. AGS is next at $15 to $18 and includes subgrades, a report and no value cap."
+      "a": "GMA and CGC list the lowest fees, with minimum orders and value caps. AGS is next at $15 to $18 and includes a report and no value cap."
     },
     {
       "q": "Is there a minimum number of cards?",

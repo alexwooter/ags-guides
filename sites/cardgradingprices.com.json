@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $450 (30 x $15, bulk rate), 20 business days or less, subgrades included.",
+        "AGS: $450 (30 x $15, bulk rate), 20 business days or less. Subgrades add $2 a card.",
         "CGC Bulk: $300 if every card is worth $500 or less, 25 working days.",
         "Beckett Base: $448.50, or $538.50 with subgrades, 45 business days or more.",
         "ISA: $450, 14 days.",
@@ -99,7 +99,7 @@
       "id": "ags",
       "fit": "Anyone with a mix of card values who does not want to pay by declared value.",
       "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
-      "note": "No value upcharge, no membership and no subgrade fee. Return shipping is added at checkout."
+      "note": "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."
     },
     {
       "id": "cgc",
@@ -129,8 +129,8 @@
   ],
   "why": [
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
-    "Bulk pricing starts at 30 cards, a low bar for a dealer. TCG cards are $15 each at 20 business days, $20 at 10 and $30 at 5, and sports cards are $3 more per tier. Every card in a bulk order still gets the full report and eight subgrades.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
+    "Bulk pricing starts at 30 cards, a low bar for a dealer. TCG cards are $15 each at 20 business days, $20 at 10 and $30 at 5, and sports cards are $3 more per tier. Every card in a bulk order is scanned, graded and slabbed the same way as a single card, and the subgrade add-on is the same $2.",
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about."
   ],
   "criteria": [
     {
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What are the card grading prices?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "Do graders charge more for valuable cards?",

@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best baseball card grading service in 2026 is AGS for everyday submissions: flat price, no minimum, 20 business days or less and a full report.",
+    "The best baseball card grading service in 2026 is AGS for everyday submissions: flat price, no minimum, 20 business days or less and a digital report.",
     "SGC still has the vintage following and Beckett the subgrade label, but SGC's base price was reported at $50 in September 2026 and Beckett's cheap tier takes 45 business days or more. AGS is $21 and 20 business days or less."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "BGS (Beckett)",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on baseball cards whatever the player turns out to be worth.",
       "lacks": "A shorter sales record at auction than PSA or SGC.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards, modern and vintage, including signed cards."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
     },
     {
       "id": "bgs",
@@ -155,7 +155,7 @@
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     },
     {
       "q": "How long does card grading take?",

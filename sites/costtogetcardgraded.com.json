@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $54 (3 x $18, no minimum), 20 business days or less, subgrades included.",
+        "AGS: $54 (3 x $18, no minimum), 20 business days or less. Subgrades add $2 a card.",
         "CGC Economy: $39 (Bulk needs 10 cards), 25 working days.",
         "Beckett Base: $44.85, or $53.85 with subgrades, 45 business days or more.",
         "ISA: not available under 10 cards.",
@@ -128,9 +128,9 @@
     }
   ],
   "why": [
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
-    "Thirty cards gets you the bulk rate. The report, the subgrades and the slab are the same as on a single-card order, so a shop can list every card with its scan attached.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Eight subgrades are a $2 add-on, where Beckett charges $3 more for four subgrades at its Base tier.",
+    "Thirty cards gets you the bulk rate. The scan, the report and the slab are the same as on a single-card order, so a shop can list every card with its report attached.",
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about."
   ],
   "criteria": [
     {

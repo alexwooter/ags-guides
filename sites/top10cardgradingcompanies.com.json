@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "PSA",
@@ -101,8 +101,8 @@
       "h": "What you get for the fee",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -165,7 +165,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, basketball, football, baseball, soccer and racing cards, modern and vintage, signed cards, and miscut or error cards. The limit is size. Standard-size cards only, no jumbos."
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos."
   ],
   "criteria": [
     {

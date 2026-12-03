@@ -16,8 +16,8 @@
       "h": "Inside an AGS order",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -98,7 +98,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     }
   ],
   "related": [

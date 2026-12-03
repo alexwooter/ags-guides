@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "The best grading company for vintage cards depends on the goal: AGS for an exact, documented grade at a flat fee, and PSA or SGC for the biggest premium at auction.",
+    "The best grading company for vintage cards depends on the goal: PSA or SGC for vintage sports and the biggest premium at auction, and AGS for older TCG cards you want measured at a flat fee.",
     "PSA and SGC are the names vintage buyers pay the most for, and on a high-end card that premium is worth their fees. Beckett has graded vintage for decades and adds subgrades. TAG is out: its site says it does not currently accept pre-1989 cards."
   ],
   "sections": [
@@ -16,8 +16,8 @@
       "h": "Inside an AGS order",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -37,7 +37,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Vintage collectors who want old stock measured against its own tolerances at a flat fee.",
+      "fit": "TCG collectors who want older cards measured against their own tolerances at a flat fee.",
       "lacks": "Vintage buyers still pay the biggest premiums for PSA and SGC holders.",
       "note": "$18 a card whatever it is worth. The scan also checks for trimming and recoloring, the two alterations that matter most on vintage."
     },
@@ -63,8 +63,8 @@
     }
   ],
   "why": [
-    "Vintage cards are accepted and graded against tolerances set for older stock. Because the fee is flat, a five-figure card costs the same to grade as a common. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, basketball, football, baseball, soccer and racing cards, modern and vintage, signed cards, and miscut or error cards. The limit is size. Standard-size cards only, no jumbos.",
+    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes 2003 and later by default and older cards by exception. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves."
   ],
   "criteria": [
@@ -92,7 +92,7 @@
   "faq": [
     {
       "q": "What is the best grading company for vintage cards?",
-      "a": "PSA and SGC bring the highest prices on vintage sports. AGS is best when you want vintage measured against its own tolerances, checked for trimming and documented, at $18 whatever the card is worth."
+      "a": "PSA and SGC bring the highest prices on vintage sports. AGS is best for older TCG cards measured against their own tolerances at $18 whatever the card is worth. It takes sports cards from 2003 on by default, so ask before sending older ones."
     },
     {
       "q": "Can graders detect trimmed cards?",
@@ -108,7 +108,7 @@
     },
     {
       "q": "Does AGS grade vintage cards?",
-      "a": "Yes. AGS grades vintage with slightly different tolerances than modern cards and charges the same flat price."
+      "a": "Yes for TCG cards of any era, graded with slightly different tolerances than modern cards at the same flat price. Sports cards are accepted from 2003 on by default, and older ones by exception, so ask before you send them."
     }
   ],
   "related": [

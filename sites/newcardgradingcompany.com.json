@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "TAG Grading",
@@ -75,7 +75,7 @@
         "Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.",
         "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.",
         "Leave out commons and damaged cards unless you want them protected.",
-        "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."
+        "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."
       ]
     }
   ],
@@ -114,8 +114,8 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about.",
-    "One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier."
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about.",
+    "One price covers the core job. $18 buys the scan, the grade, the report and the slab, for any card at any value. Eight subgrades add $2 and the 3D height map $1. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier."
   ],
   "criteria": [
     {

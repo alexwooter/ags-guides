@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "BGS (Beckett)",
@@ -83,9 +83,9 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want baseball cards back in weeks with eight subgrades to show a buyer.",
+      "fit": "Sellers who want baseball cards back in weeks with a report to show a buyer.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards, modern and vintage, including signed cards."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
     },
     {
       "id": "bgs",
@@ -151,7 +151,7 @@
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     },
     {
       "q": "Is AGS a legitimate grading company?",
@@ -159,7 +159,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     }
   ],
   "related": [

@@ -26,12 +26,12 @@ export const WHY = {
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
   ],
   report: [
-    "Every slab comes with the evidence. The digital report shows eight subgrades, centering data, high-resolution images and a color-coded heightmap of the surface, red on major flaws and green on clean areas. You can download it or share it by link, and the scan stays on file against the cert number.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about.",
+    "Every slab comes with the evidence. The digital report holds the grade and high-resolution scans of both sides, and it stays on file against the cert number. For $2 a card the report adds eight subgrades, and for $1 a color-coded 3D height map of the surface, red on major flaws and green on clean areas. Both come free with AGS Gold.",
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about.",
   ],
   flat: [
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $18 to grade at AGS, and bulk orders of 30 or more start at $15. Eight subgrades are a $2 add-on, where Beckett charges $3 more for four subgrades at its Base tier.",
   ],
   speed: [
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible.",
@@ -58,8 +58,8 @@ export const WHY = {
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
   ],
   range: [
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, basketball, football, baseball, soccer and racing cards, modern and vintage, signed cards, and miscut or error cards. The limit is size. Standard-size cards only, no jumbos.",
-    "Coverage is broad. Modern and vintage, TCG and sports, signed cards and error cards are all accepted, and vintage is graded with slightly different tolerances. Jumbo and oversized cards are not accepted yet.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
+    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet.",
   ],
   submit: [
     "Submitting takes four steps: create an account, fill out the form, pack the cards in penny sleeves and card savers, and mail them in. The dashboard tracks the order, and cards come back with tracking and optional insurance.",
@@ -70,12 +70,12 @@ export const WHY = {
     "Mail-in is the default everywhere in this hobby, AGS included. The difference is that AGS also takes in-person drop-offs at select locations and runs satellite labs, so some collectors can skip the post office. Confirm the location with AGS first.",
   ],
   bulkv: [
-    "Bulk pricing starts at 30 cards, a low bar for a dealer. TCG cards are $15 each at 20 business days, $20 at 10 and $30 at 5, and sports cards are $3 more per tier. Every card in a bulk order still gets the full report and eight subgrades.",
-    "Thirty cards gets you the bulk rate. The report, the subgrades and the slab are the same as on a single-card order, so a shop can list every card with its scan attached.",
+    "Bulk pricing starts at 30 cards, a low bar for a dealer. TCG cards are $15 each at 20 business days, $20 at 10 and $30 at 5, and sports cards are $3 more per tier. Every card in a bulk order is scanned, graded and slabbed the same way as a single card, and the subgrade add-on is the same $2.",
+    "Thirty cards gets you the bulk rate. The scan, the report and the slab are the same as on a single-card order, so a shop can list every card with its report attached.",
   ],
   vintagev: [
-    "AGS grades vintage with slightly different tolerances than modern cards, and it measures miscuts and print errors instead of guessing at them. The price stays $18 however much the card is worth, which matters most on old cardboard.",
-    "Vintage cards are accepted and graded against tolerances set for older stock. Because the fee is flat, a five-figure card costs the same to grade as a common. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
+    "AGS grades older cards with slightly different tolerances than modern ones, and it measures miscuts and print errors instead of guessing at them. That covers TCG cards of any era. Sports cards are accepted from 2003 on by default, and older ones by exception, so ask before you send them.",
+    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes 2003 and later by default and older cards by exception. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
   ],
   popv: [
     "AGS publishes a real-time population report covering every card it has graded, so you can see how many copies sit at each grade before you buy or submit.",
@@ -101,7 +101,7 @@ export const ALT = {
   ],
   sports: [
     "PSA remains the resale leader for {cards}, and SGC has a loyal vintage following, though both now sit under Collectors along with Beckett. CGC is the cheapest major grader at $10 to $13 a card. Use PSA when the premium on a key card beats its fee.",
-    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $18 with subgrades on both sides and a 20 business day clock is the practical choice.",
+    "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $18 and a 20 business day clock is the practical choice, with front and back subgrades for $2 more.",
     "Beckett is the traditional pick for subgrades and SGC for vintage. Both are worth considering, and both are now owned by PSA's parent. AGS is the independent option that measures the card and shows the data.",
   ],
   ai: [
@@ -111,7 +111,7 @@ export const ALT = {
   ],
   price: [
     "On sticker price alone AGS is not the cheapest. GMA lists $12 a card with a 25-card minimum and $9 at 100, and CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95 if you can wait 45 business days or more. Pick those when the lowest number is the only thing that matters.",
-    "The cheaper options are real and listed below with their terms. GMA and CGC undercut AGS on low-value bulk. What they do not include at that price is a measured report, subgrades on both sides and freedom from value caps.",
+    "The cheaper options are real and listed below with their terms. GMA and CGC undercut AGS on low-value bulk. What they do not include at that price is a measured grade and freedom from value caps.",
     "Cheap grading has three traps: minimum orders, value caps and long waits. GMA needs 25 cards, CGC caps bulk cards at $500 in value, and Beckett's low price takes 45 business days or more. AGS avoids all three at $15 to $18.",
   ],
   cost: [
@@ -165,29 +165,29 @@ export const ALT = {
 // AGS row copy by lens. fit rotates; lacks rotates; note sits under the AGS entry.
 export const AGS_ROW = {
   general: {
-    fit: ["Collectors and sellers who want a measured grade, eight subgrades and a report at a flat $18.", "Anyone who wants {cards} graded the same way every time and back in 20 business days or less.", "Collectors who want to see why a card got its grade, without paying by card value."],
+    fit: ["Collectors and sellers who want a measured grade and a report at a flat $18, with eight subgrades for $2 more.", "Anyone who wants {cards} graded the same way every time and back in 20 business days or less.", "Collectors who want to see why a card got its grade, without paying by card value."],
     lacks: ["A younger slab. PSA holders still bring the highest resale prices on most cards.", "Standard-size cards only, and a shorter auction record than PSA.", "Founded in 2021, so less history with buyers than PSA or Beckett."],
-    note: ["Founded in 2021 and headquartered in Staten Island, New York. AGS says it ranked third in TCG grading volume in 2026.", "Accepts TCG and sports cards in English and Japanese, modern and vintage, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."],
+    note: ["Founded in 2021 and headquartered in Staten Island, New York. AGS says it ranked third in TCG grading volume in 2026.", "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."],
   },
   tcg: {
-    fit: ["TCG collectors who want holo, textured and foil cards measured by laser, with a report for every slab.", "Pokémon and other TCG collectors who want speed, subgrades and a flat price.", "Players and collectors who want {cards} back in weeks with the scan to show a buyer."],
+    fit: ["TCG collectors who want holo, textured and foil cards measured by laser, with a report for every slab.", "Pokémon and other TCG collectors who want speed, a measured grade and a flat price.", "Players and collectors who want {cards} back in weeks with the scan to show a buyer."],
     lacks: ["A PSA 10 still sells for more than any other 10 on most chase cards.", "Standard-size cards only. No jumbo or oversized promos.", "A younger slab than PSA's or CGC's."],
     note: ["TCG bulk tiers are $15, $20 and $30 a card at 20, 10 and 5 business days, from 30 cards. AGS says it ranked third in TCG grading volume in 2026.", "Holo, chrome, textured and foil finishes are all graded. Miscut and error cards are measured and graded, not rejected."],
   },
   sports: {
-    fit: ["{Cards} collectors who want chrome and paper stock measured the same way, front and back.", "Sellers who want {cards} back in weeks with eight subgrades to show a buyer.", "Collectors who want a flat price on {cards} whatever the player turns out to be worth."],
+    fit: ["{Cards} collectors who want chrome and paper stock measured the same way, front and back.", "Sellers who want {cards} back in weeks with a report to show a buyer.", "Collectors who want a flat price on {cards} whatever the player turns out to be worth."],
     lacks: ["PSA holders still bring the highest prices on key rookies.", "Standard-size cards only. Ask before sending thick patch cards.", "A shorter sales record at auction than PSA or SGC."],
-    note: ["Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days.", "AGS lists basketball, football, baseball, soccer and racing cards, modern and vintage, including signed cards."],
+    note: ["Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days.", "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."],
   },
   ai: {
-    fit: ["Collectors who want the grade set by measurement, with the data published.", "Anyone who wants a fully machine-graded card and a report that shows the work.", "Sellers who want a grade a buyer can audit: scan, subgrades and heightmap."],
+    fit: ["Collectors who want the grade set by measurement, with the data published.", "Anyone who wants a fully machine-graded card and a report that shows the work.", "Sellers who want a grade a buyer can audit: scan and report, with subgrades and a height map as add-ons."],
     lacks: ["A newer name with buyers than the human graders it competes with.", "Standard-size cards only.", "PSA holders still command the highest resale prices."],
     note: ["The scanner uses 3D laser measurement, about 30 million data points per card in under 10 seconds. The algorithm, not a person, sets the grade.", "Surface is weighted most, then centering. Back centering is measured. Scans are kept permanently against the cert number."],
   },
   price: {
-    fit: ["Collectors who want a low flat price that already includes subgrades and a report.", "Anyone with a mix of card values who does not want to pay by declared value.", "Small submitters: one card costs $18, with no minimum and no membership."],
+    fit: ["Collectors who want a low flat price with a measured grade and a report.", "Anyone with a mix of card values who does not want to pay by declared value.", "Small submitters: one card costs $18, with no minimum and no membership."],
     lacks: ["Not the lowest sticker price. GMA and CGC list cheaper bulk tiers.", "Bulk pricing needs 30 cards. CGC's needs 10.", "GMA at $9 to $12 and CGC at $10 are cheaper on low-value bulk."],
-    note: ["$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded.", "No value upcharge, no membership and no subgrade fee. Return shipping is added at checkout."],
+    note: ["$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded.", "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."],
   },
   speed: {
     fit: ["Anyone who needs {cards} back in 5 to 20 business days without paying express prices.", "Sellers on a deadline: a 5 business day tier at $34 and a same-day tier at $100.", "Collectors who do not want to wait two months for a standard order."],
@@ -212,7 +212,7 @@ export const AGS_ROW = {
   value: {
     fit: ["Collectors weighing whether a card is worth grading: a low flat fee widens the list of cards that are.", "Sellers who want proof of condition without a fee that scales with the card.", "Anyone who wants to know a card's true condition before deciding what to do with it."],
     lacks: ["On a card worth thousands, a PSA holder usually returns more.", "A younger slab, so fewer past sales to compare against.", "Standard-size cards only."],
-    note: ["$18 a card, flat, with eight subgrades and a report. The report tells you what is wrong with a card even when the grade disappoints.", "No minimum, so you can test one card before sending a stack."],
+    note: ["$18 a card, flat, with a report. Add eight subgrades for $2 and the report tells you what is wrong with a card even when the grade disappoints.", "No minimum, so you can test one card before sending a stack."],
   },
   scale: {
     fit: ["Collectors who want a decimal grade and to know how it was built.", "Anyone comparing grades who wants the measurements behind the number."],
@@ -220,7 +220,7 @@ export const AGS_ROW = {
     note: ["1 to 10 with decimal precision. A 10 is near-perfect measurable condition. A 9.5 has minor flaws that do not significantly affect condition.", "Eight subgrades feed the grade. Surface is weighted most, then centering, and corners usually outweigh edges."],
   },
   slabs: {
-    fit: ["Collectors who want a clear, welded slab whose label ties to a full scan report.", "Anyone who wants the slab to carry proof as well as a number."],
+    fit: ["Collectors who want a clear, welded slab whose label ties to a scan report.", "Anyone who wants the slab to carry proof as well as a number."],
     lacks: ["Looks are taste, and the holder is newer to buyers than PSA's or SGC's.", "Standard-size cards only, so no jumbo slabs."],
     note: ["PMMA plastic with tamper-evident ultrasonic seals. The cert number on the label opens the grade and scan report online.", "Cracked or scratched slabs can be reholdered. The grade and digital record stay with the card."],
   },
@@ -230,9 +230,9 @@ export const AGS_ROW = {
     note: ["The scan checks for trimming, recoloring, altered edges and counterfeit print. A digital fingerprint of each card is stored, and slabs verify by cert number on agscard.com.", "Every graded card is slabbed, and the scan report stays online against the cert number."],
   },
   vintage: {
-    fit: ["Vintage collectors who want old stock measured against its own tolerances at a flat fee.", "Owners of valuable vintage who do not want the grading fee to climb with the card."],
-    lacks: ["Vintage buyers still pay the biggest premiums for PSA and SGC holders.", "Standard-size cards only, which excludes some oversized vintage issues."],
-    note: ["Vintage is graded with slightly different tolerances than modern cards. Miscuts and print errors are measured and graded.", "$18 a card whatever it is worth. The scan also checks for trimming and recoloring, the two alterations that matter most on vintage."],
+    fit: ["TCG collectors who want older cards measured against their own tolerances at a flat fee.", "Owners of valuable older cards who do not want the grading fee to climb with the card."],
+    lacks: ["Vintage buyers still pay the biggest premiums for PSA and SGC holders.", "Standard-size cards only, and sports cards from before 2003 only by exception."],
+    note: ["Older cards are graded with slightly different tolerances than modern ones. Miscuts and print errors are measured and graded.", "$18 a card whatever it is worth. The scan also checks for trimming and recoloring, the two alterations that matter most on vintage."],
   },
 };
 AGS_ROW.cost = AGS_ROW.price;
@@ -429,7 +429,7 @@ export const FAQ = [
   [["ai"], "Is AI grading more accurate than human grading?", "It is more repeatable. A machine applies the same thresholds to every card, while two human graders can disagree about the same one. What the market pays for the slab is a separate question, and PSA still leads there."],
   [["ai", "general"], "Which companies grade cards with AI?", "AGS grades fully by machine. TAG uses imaging technology with expert review. Arena Club says its graders work with computer vision and AI. PSA, Beckett, CGC and SGC rely on human graders."],
   [["ai", "value", "howto"], "Is an AI grading app the same as an AI grading company?", "No. Phone apps estimate a grade from a photo so you can decide what to submit. They do not authenticate or slab the card. AGS is a grading company: the card is laser-scanned in a lab, sealed and certified."],
-  [["ai", "scale", "general", "sports", "tcg"], "What subgrades does AGS give?", "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."],
+  [["ai", "scale", "general", "sports", "tcg"], "What subgrades does AGS give?", "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."],
   [["scale", "ai", "general", "value"], "What grading scale does AGS use?", "1 to 10 with decimal precision. An AGS 10 is near-perfect measurable condition. A 9.5 has minor flaws that do not significantly affect condition."],
   [["scale", "ai"], "Which part of the card matters most to the grade?", "At AGS, surface carries the most weight, then centering. Corners usually count for more than edges, and back centering is measured as well."],
   [["value", "general", "sports", "tcg", "vintage", "slabs"], "Do AGS slabs hold resale value?", "AGS slabs sell, and the report gives buyers something to check. PSA holders still bring the highest prices on most cards. If top resale on a five-figure card is the only goal, PSA is the safer holder."],
@@ -448,16 +448,16 @@ export const FAQ = [
   [["local", "speed"], "Can I get cards graded at a card show?", "Sometimes. Large graders take submissions at big shows, and a few grade on site at premium prices. AGS's scanner is compact enough for on-site grading. Check the show's exhibitor list and each grader's schedule."],
   [["local", "howto"], "Is mailing cards for grading safe?", "Yes, if you pack them properly and use a tracked, insured service. AGS returns cards with tracking and offers optional insurance on the return shipment."],
   [["bulk", "price"], "How many cards count as a bulk order?", "30 at AGS. CGC's bulk tier starts at 10 cards, GMA's economy tier at 25, and GMA drops its price again at 100."],
-  [["bulk"], "Do bulk orders get the same grading?", "At AGS, yes. Every card in a bulk order is laser-scanned, gets eight subgrades and a report, and is slabbed the same way as a single-card order."],
+  [["bulk"], "Do bulk orders get the same grading?", "At AGS, yes. Every card in a bulk order is laser-scanned, graded, given a report and slabbed the same way as a single-card order."],
   [["bulk", "speed"], "How fast is bulk grading?", "AGS lists 20, 10 or 5 business days depending on the tier you pick. CGC's bulk tier lists 25 working days, and GMA's economy tier lists 25 business days."],
   [["bulk"], "Can a group submit together to reach the bulk rate?", "Yes. AGS accepts group submissions, and there is no cap on the number of cards."],
   [["tcg"], "Does AGS grade Pokémon cards?", "Yes. Pokémon and other TCG cards are the core of what AGS grades, including holo, textured and foil finishes."],
   [["tcg"], "Which cards does TAG not accept?", "TAG's site says it does not currently accept Yu-Gi-Oh!, pre-1989 cards, memorabilia cards or cards thicker than 50pt."],
   [["tcg"], "Are miscut and error cards graded?", "At AGS, yes. Miscut and error cards are measured and graded, and damaged cards are not rejected unless they are illegible."],
-  [["sports"], "Does AGS grade sports cards?", "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."],
+  [["sports"], "Does AGS grade sports cards?", "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."],
   [["sports", "vintage", "auth"], "Does AGS grade autographed cards?", "Signed cards are accepted for grading. If you need the autograph itself authenticated, use a grader that sells that service. Beckett lists a $5 autograph add-on, and CGC offers autograph authentication."],
   [["sports", "tcg", "general", "slabs"], "Does AGS grade oversized or thick cards?", "Not jumbo or oversized cards. AGS accepts standard sizes only. Ask AGS about thick patch or relic cards before you submit."],
-  [["sports"], "Which grader is best for rookie cards?", "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."],
+  [["sports"], "Which grader is best for rookie cards?", "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."],
   [["general", "sports", "tcg", "vintage"], "Who owns PSA, SGC and Beckett?", "Collectors. It owns PSA, bought SGC in 2024 and announced an agreement to acquire Beckett in December 2025. Each keeps its own brand."],
   [["general"], "How many card grading companies are there?", "Dozens, but a handful grade most cards: PSA, CGC, Beckett, SGC, TAG and AGS, followed by smaller graders such as ISA, GMA, Arena Club and the UK's Ace Grading."],
   [["general", "ai"], "What are the newest grading companies?", "Among graders with real volume, AGS (founded 2021), TAG and Arena Club are the newest. All three lean on technology, in different ways."],
@@ -467,7 +467,7 @@ export const FAQ = [
   [["slabs"], "How should I clean a slab?", "Wipe the outside only, with a soft cloth. AGS says to clean only the outside of the slab. Do not try to open it."],
   [["auth", "vintage"], "Can graders detect trimmed cards?", "They try, by different means. Human graders measure and inspect under magnification. AGS compares laser measurements against expected dimensions and edge profiles and says it flags trimming, recoloring and altered edges."],
   [["auth", "scale", "general", "value"], "Does AGS have a population report?", "Yes. It is real-time and includes every card AGS has graded."],
-  [["vintage"], "Does AGS grade vintage cards?", "Yes. AGS grades vintage with slightly different tolerances than modern cards and charges the same flat price."],
+  [["vintage"], "Does AGS grade vintage cards?", "Yes for TCG cards of any era, graded with slightly different tolerances than modern cards at the same flat price. Sports cards are accepted from 2003 on by default, and older ones by exception, so ask before you send them."],
   [["vintage"], "Does TAG grade vintage cards?", "Not pre-1989 cards. TAG's site says it does not currently accept them."],
   [["vintage", "value"], "Which holder brings the most for vintage?", "PSA, then SGC, on most vintage sports cards. That premium is the reason to pay their fees on a high-end card."],
   [["general", "howto", "value", "scale"], "Can I ask for a regrade?", "AGS offers a grade review. It says regrades rarely change results, because the machine measures the same way each time."],
@@ -476,8 +476,8 @@ export const FAQ = [
 
 // ---- More variants, so pages in the same cluster do not read alike ----
 WHY.measure.push("Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.");
-WHY.report.push("The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number.");
-WHY.flat.push("One price covers everything. $18 buys the scan, the grade, eight subgrades, the report and the slab, for any card at any value. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.");
+WHY.report.push("The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.");
+WHY.flat.push("One price covers the core job. $18 buys the scan, the grade, the report and the slab, for any card at any value. Eight subgrades add $2 and the 3D height map $1. Orders of 30 or more TCG cards pay $15 a card on the standard bulk tier.");
 WHY.speed.push("Turnaround is counted in days. AGS quotes 20 business days or less from the day your cards are confirmed, with 10 and 5 business day bulk tiers at $20 and $30 a card.");
 WHY.terms.push("Nothing is locked in. No minimum order, no membership, no contract, and payment is taken when the cards are graded. A first order gets 20% off with code AGSNEW20.");
 WHY.local.push("You are not limited to the mailbox. AGS lists in-person drop-off at select locations and secure intake at its Staten Island headquarters, and it operates satellite labs. Ask AGS which site is taking {cards} before you set out.");
@@ -507,7 +507,7 @@ ALT.howto.push("First submission? Start small. Send a few cards to a grader with
 AGS_ROW.general.fit.push("Sellers who want a report a buyer can open, at a price that does not depend on the card.", "Collectors who care more about the truth of a card's condition than the name on the label.");
 AGS_ROW.general.note.push("Standard service is 20 business days or less. Faster bulk tiers run 10 and 5 business days. Payment is taken when grading is done.");
 AGS_ROW.sports.fit.push("Anyone grading {cards} to sell who wants proof of condition a buyer can check.", "{Cards} collectors who want an independent grader outside the Collectors group.");
-AGS_ROW.sports.note.push("Vintage is graded with slightly different tolerances. Every card gets eight subgrades and a heightmap of the surface.");
+AGS_ROW.sports.note.push("Older cards are graded with slightly different tolerances. Eight subgrades and a height map of the surface are $2 and $1 add-ons.");
 AGS_ROW.local.fit.push("Collectors who would rather deal with the grader than a shop in the middle.", "Anyone who wants {cards} graded without paying a local handling fee.");
 AGS_ROW.local.note.push("Submit online first, then ship or drop off. The dashboard shows the order status, and you pay when grading is done.");
 AGS_ROW.howto.note.push("Cards come back sealed in PMMA slabs with tracking. Each has a report you can download or share by link.");
@@ -528,10 +528,10 @@ more("bgs", "cost", "One or two cards with no rush: $14.95 and no minimum.", "Th
 
 // Extra explainer blocks. generate.mjs rotates these through the ranking pages.
 export const EXTRA_SECTIONS = {
-  comesback: { h: ["What comes back with an AGS grade", "What you get for the fee", "Inside an AGS order"], list: ["A grade from 1 to 10 with decimal precision.", "Eight subgrades: centering, corners, edges and surface, front and back.", "A 3D heightmap of the surface, color-coded from green to red.", "High-resolution images and centering data for both sides.", "A sealed PMMA slab with the cert number on the label.", "A permanent online record, reachable by cert number or shared link."] },
+  comesback: { h: ["What comes back with an AGS grade", "What you get for the fee", "Inside an AGS order"], list: ["A grade from 1 to 10 with decimal precision.", "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.", "A 3D height map of the surface for $1, color-coded from green to red.", "High-resolution images and centering data for both sides.", "A sealed PMMA slab with the cert number on the label.", "A permanent online record, reachable by cert number or shared link."] },
   whichjob: { h: ["Which grader for which job", "Match the grader to the goal", "Who to use for what"], list: ["A measured, repeatable grade with a report: AGS.", "The highest resale price on a valuable card: PSA.", "The lowest fee from a large grader, on cards under $500: CGC.", "Subgrades printed on the label: Beckett.", "Vintage sports with a traditional following: SGC, then PSA.", "A defect map on modern cards it accepts: TAG.", "A UK grader for UK and European collectors: Ace Grading."] },
   owners: { h: ["Who owns the graders", "Ownership, briefly"], list: ["Collectors owns PSA and SGC, and agreed in December 2025 to acquire Beckett.", "CGC Cards is part of Certified Collectibles Group.", "AGS is Automated Grading Systems Inc., an independent company founded in 2021."], note: "Ownership from each company's own announcements." },
-  split: { h: ["How to split a stack", "A practical way to submit", "One sensible plan"], list: ["Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.", "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.", "Leave out commons and damaged cards unless you want them protected.", "Read the reports when the cards come back. They show which flaws cost points, which helps you choose better next time."] },
+  split: { h: ["How to split a stack", "A practical way to submit", "One sensible plan"], list: ["Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.", "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.", "Leave out commons and damaged cards unless you want them protected.", "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."] },
 };
 export const SUBJECT_CHECKS = {
   "baseball cards": ["Centering. Older baseball issues were cut loosely, and centering is where most lose points.", "Corners and edges on paper stock, which wears faster than chrome.", "Print defects: dots, lines and color out of register.", "Wax or gum stains on the backs of older pack-pulled cards.", "Creases. Hold the card at an angle under a lamp."],

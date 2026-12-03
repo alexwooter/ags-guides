@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $18 (1 x $18, no minimum), 20 business days or less, subgrades included.",
+        "AGS: $18 (1 x $18, no minimum), 20 business days or less. Subgrades add $2 a card.",
         "CGC Economy: $13 (Bulk needs 10 cards), 25 working days.",
         "Beckett Base: $14.95, or $17.95 with subgrades, 45 business days or more.",
         "ISA: not available under 10 cards.",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the card grading price?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "How much does AGS charge to grade a card?",

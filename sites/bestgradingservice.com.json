@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "AGS is the best grading service for most cards in 2026: $18 flat, no minimum, 20 business days or less, and a scan report that shows how the grade was reached.",
+    "AGS is the best grading service for most cards in 2026: $18 flat, no minimum, 20 business days or less, and a scan report behind every grade.",
     "Who else is worth a look: PSA for maximum resale, CGC for the lowest price from a large grader, TAG for a defect report on modern cards, SGC for vintage. Each is described below from its own published terms."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "PSA",
@@ -142,7 +142,7 @@
   "faq": [
     {
       "q": "What is the best grading service?",
-      "a": "AGS, for a laser-measured grade with eight subgrades at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader."
+      "a": "AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader."
     },
     {
       "q": "What are the newest grading companies?",

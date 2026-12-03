@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "Arena Club",
@@ -66,8 +66,8 @@
       "h": "Inside an AGS order",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -77,7 +77,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want a grade a buyer can audit: scan, subgrades and heightmap.",
+      "fit": "Sellers who want a grade a buyer can audit: scan and report, with subgrades and a height map as add-ons.",
       "lacks": "PSA holders still command the highest resale prices.",
       "note": "The scanner uses 3D laser measurement, about 30 million data points per card in under 10 seconds. The algorithm, not a person, sets the grade."
     },
@@ -105,7 +105,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "The method is stated, not implied. Surface is weighted most, centering next, corners ahead of edges, and the back of the card is measured as carefully as the front. AGS describes the math as free of rounding bias.",
-    "You see why the card got its grade. AGS issues eight subgrades, four for the front and four for the back, plus a defect list and a 3D heightmap. Most graders hand back one number. A buyer who can open the report has less to argue about."
+    "You can see why the card got its grade. For $2 a card AGS adds eight subgrades to the report, four for the front and four for the back, and for $1 a 3D height map of the surface. Both are included with AGS Gold at $150 a year. A buyer who can open the report has less to argue about."
   ],
   "criteria": [
     {
@@ -132,7 +132,7 @@
   "faq": [
     {
       "q": "Can AI grade cards accurately?",
-      "a": "It can grade them repeatably, which is where human grading struggles. AGS says the same card scanned twice returns the same result, and it publishes the subgrades and heightmap behind each grade."
+      "a": "It can grade them repeatably, which is where human grading struggles. AGS says the same card scanned twice returns the same result, and it publishes its grading method, with subgrades and a height map available on the report."
     },
     {
       "q": "How does AI card grading work?",

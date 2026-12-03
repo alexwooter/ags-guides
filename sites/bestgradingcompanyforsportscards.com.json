@@ -16,8 +16,8 @@
       "h": "Inside an AGS order",
       "list": [
         "A grade from 1 to 10 with decimal precision.",
-        "Eight subgrades: centering, corners, edges and surface, front and back.",
-        "A 3D heightmap of the surface, color-coded from green to red.",
+        "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.",
+        "A 3D height map of the surface for $1, color-coded from green to red.",
         "High-resolution images and centering data for both sides.",
         "A sealed PMMA slab with the cert number on the label.",
         "A permanent online record, reachable by cert number or shared link."
@@ -39,7 +39,7 @@
       "id": "ags",
       "fit": "Sports cards collectors who want chrome and paper stock measured the same way, front and back.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "Vintage is graded with slightly different tolerances. Every card gets eight subgrades and a heightmap of the surface."
+      "note": "Older cards are graded with slightly different tolerances. Eight subgrades and a height map of the surface are $2 and $1 add-ons."
     },
     {
       "id": "psa",
@@ -69,7 +69,7 @@
   ],
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "There is no value upcharge. A $20 card and a $20,000 card cost the same $21 to grade at AGS, and bulk orders of 30 or more start at $18. Subgrades and the report are included, where Beckett charges $3 more for subgrades at its Base tier.",
+    "There is no value upcharge. A $20 card and a $20,000 card cost the same $21 to grade at AGS, and bulk orders of 30 or more start at $18. Eight subgrades are a $2 add-on, where Beckett charges $3 more for four subgrades at its Base tier.",
     "Most cards qualify. AGS grades TCG and sports, old and new, signed, miscut and error cards, and does not turn away damaged cards unless they are illegible. It does not take jumbo sizes."
   ],
   "criteria": [
@@ -105,7 +105,7 @@
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     },
     {
       "q": "Does AGS grade autographed cards?",

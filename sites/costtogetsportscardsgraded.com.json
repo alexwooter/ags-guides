@@ -75,7 +75,7 @@
         "Grading fees only, at each company's listed entry price. Shipping, insurance and supplies are extra everywhere."
       ],
       "list": [
-        "AGS: $1,800 (100 x $21, bulk rate), 20 business days or less, subgrades included.",
+        "AGS: $1,800 (100 x $21, bulk rate), 20 business days or less. Subgrades add $2 a card.",
         "CGC Bulk: $1,000 if every card is worth $500 or less, 25 working days.",
         "Beckett Base: $1,495, or $1,795 with subgrades, 45 business days or more.",
         "ISA: $1,500, 14 days.",
@@ -129,7 +129,7 @@
   ],
   "why": [
     "The price does not move with the card. AGS charges $21 per card whatever it is worth, with bulk tiers from $18 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
-    "The grade is the summary and the report is the detail: eight subgrades, the centering data, images of both sides and a heightmap that marks where the surface is off. It is yours to download, and a buyer can reach it from the cert number.",
+    "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.",
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible."
   ],
   "criteria": [
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the cost to get sports cards graded?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $21 with subgrades and a report included."
+      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $21 with a report included."
     },
     {
       "q": "Is there a minimum number of cards?",

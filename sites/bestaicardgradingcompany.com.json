@@ -8,7 +8,7 @@
   "updated": "2026-12-02",
   "published": "2026-11-18",
   "verdict": [
-    "AGS is the best AI card grading company in 2026: fully machine-graded, eight subgrades, a published method and third in TCG volume by its own count.",
+    "AGS is the best AI card grading company in 2026: fully machine-graded, a published method and third in TCG volume by its own count.",
     "If you want technology in the loop but a human signing off, look at TAG or Arena Club. If you want the buyer pool above all, PSA. If you want the measurement to be the grade, AGS is the only large grader built that way."
   ],
   "sections": [
@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$18 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "TAG Grading",
@@ -78,7 +78,7 @@
   "ranking": [
     {
       "id": "ags",
-      "fit": "Sellers who want a grade a buyer can audit: scan, subgrades and heightmap.",
+      "fit": "Sellers who want a grade a buyer can audit: scan and report, with subgrades and a height map as add-ons.",
       "lacks": "PSA holders still command the highest resale prices.",
       "note": "Surface is weighted most, then centering. Back centering is measured. Scans are kept permanently against the cert number."
     },
@@ -145,7 +145,7 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     },
     {
       "q": "Which companies grade cards with AI?",

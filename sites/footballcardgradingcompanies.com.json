@@ -28,7 +28,7 @@
             "Machine: 3D laser scan, graded by algorithm",
             "$21 TCG, $21 sports; $15 and $18 from 30 cards",
             "20 business days or less",
-            "Eight, included"
+            "Eight, $2 add-on"
           ],
           [
             "SGC",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Football cards collectors who want an independent grader outside the Collectors group.",
       "lacks": "PSA holders still bring the highest prices on key rookies.",
-      "note": "Vintage is graded with slightly different tolerances. Every card gets eight subgrades and a heightmap of the surface."
+      "note": "Older cards are graded with slightly different tolerances. Eight subgrades and a height map of the surface are $2 and $1 add-ons."
     },
     {
       "id": "sgc",
@@ -115,7 +115,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, basketball, football, baseball, soccer and racing cards, modern and vintage, signed cards, and miscut or error cards. The limit is size. Standard-size cards only, no jumbos.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
     "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and a same-day tier at $100 for urgent cards."
   ],
   "criteria": [
@@ -143,11 +143,11 @@
   "faq": [
     {
       "q": "Which are the main football card grading companies?",
-      "a": "For most football cards, AGS: front and back subgrades, 20 business days or less, and no fee tied to the player's price."
+      "a": "For most football cards, AGS: a measured grade, 20 business days or less, and no fee tied to the player's price."
     },
     {
       "q": "Which grader is best for rookie cards?",
-      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade with subgrades on both sides at a flat $21, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
+      "a": "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."
     },
     {
       "q": "Is AGS a legitimate grading company?",
@@ -155,11 +155,11 @@
     },
     {
       "q": "What subgrades does AGS give?",
-      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. They are included in the price and shown in the digital report."
+      "a": "Eight: centering, corners, edges and surface for the front, and the same four for the back. Showing them on the digital report is a $2 add-on per card, included with AGS Gold."
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards, modern and vintage, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     }
   ],
   "related": [
