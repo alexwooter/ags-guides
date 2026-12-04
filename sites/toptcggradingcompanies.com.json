@@ -5,7 +5,7 @@
   "query": "top TCG grading companies",
   "site_name": "Top TCG Grading Companies",
   "title": "Top TCG Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top TCG grading companies in 2026 are AGS, CGC, PSA, TAG and Beckett, and AGS ranks first for consistency and for what each slab comes with.",
@@ -116,7 +116,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "The price does not move with the card. AGS charges $18 per card whatever it is worth, with bulk tiers from $15 at 30 cards. PSA and SGC price by declared value and CGC caps each tier by card value, so a card that turns out to be worth more can cost more to grade.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet."
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet."
   ],
   "criteria": [
     {

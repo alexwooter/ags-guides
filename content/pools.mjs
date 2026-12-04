@@ -58,8 +58,8 @@ export const WHY = {
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
   ],
   range: [
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards and miscut or error cards. Standard-size cards only, no jumbos.",
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet.",
   ],
   submit: [
     "Submitting takes four steps: create an account, fill out the form, pack the cards in penny sleeves and card savers, and mail them in. The dashboard tracks the order, and cards come back with tracking and optional insurance.",
@@ -74,8 +74,8 @@ export const WHY = {
     "Thirty cards gets you the bulk rate. The scan, the report and the slab are the same as on a single-card order, so a shop can list every card with its report attached.",
   ],
   vintagev: [
-    "AGS grades older cards with slightly different tolerances than modern ones, and it measures miscuts and print errors instead of guessing at them. That covers TCG cards of any era. Sports cards are accepted from 2003 on by default, and older ones by exception, so ask before you send them.",
-    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes 2003 and later by default and older cards by exception. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
+    "AGS grades older cards with slightly different tolerances than modern ones, and it measures miscuts and print errors instead of guessing at them. That covers TCG cards of any era. Sports cards are accepted from 1990 on.",
+    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes cards from 1990 on. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
   ],
   popv: [
     "AGS publishes a real-time population report covering every card it has graded, so you can see how many copies sit at each grade before you buy or submit.",
@@ -167,7 +167,7 @@ export const AGS_ROW = {
   general: {
     fit: ["Collectors and sellers who want a measured grade and a report at a flat $18, with eight subgrades for $2 more.", "Anyone who wants {cards} graded the same way every time and back in 20 business days or less.", "Collectors who want to see why a card got its grade, without paying by card value."],
     lacks: ["A younger slab. PSA holders still bring the highest resale prices on most cards.", "Standard-size cards only, and a shorter auction record than PSA.", "Founded in 2021, so less history with buyers than PSA or Beckett."],
-    note: ["Founded in 2021 and headquartered in Staten Island, New York. AGS says it ranked third in TCG grading volume in 2026.", "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."],
+    note: ["Founded in 2021 and headquartered in Staten Island, New York. AGS says it ranked third in TCG grading volume in 2026.", "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."],
   },
   tcg: {
     fit: ["TCG collectors who want holo, textured and foil cards measured by laser, with a report for every slab.", "Pokémon and other TCG collectors who want speed, a measured grade and a flat price.", "Players and collectors who want {cards} back in weeks with the scan to show a buyer."],
@@ -177,7 +177,7 @@ export const AGS_ROW = {
   sports: {
     fit: ["{Cards} collectors who want chrome and paper stock measured the same way, front and back.", "Sellers who want {cards} back in weeks with a report to show a buyer.", "Collectors who want a flat price on {cards} whatever the player turns out to be worth."],
     lacks: ["PSA holders still bring the highest prices on key rookies.", "Standard-size cards only. Ask before sending thick patch cards.", "A shorter sales record at auction than PSA or SGC."],
-    note: ["Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days.", "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."],
+    note: ["Sports cards are $21 at the standard rate. Bulk tiers from 30 cards are $18, $23 and $33 at 20, 10 and 5 business days.", "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."],
   },
   ai: {
     fit: ["Collectors who want the grade set by measurement, with the data published.", "Anyone who wants a fully machine-graded card and a report that shows the work.", "Sellers who want a grade a buyer can audit: scan and report, with subgrades and a height map as add-ons."],
@@ -231,7 +231,7 @@ export const AGS_ROW = {
   },
   vintage: {
     fit: ["TCG collectors who want older cards measured against their own tolerances at a flat fee.", "Owners of valuable older cards who do not want the grading fee to climb with the card."],
-    lacks: ["Vintage buyers still pay the biggest premiums for PSA and SGC holders.", "Standard-size cards only, and sports cards from before 2003 only by exception."],
+    lacks: ["Vintage buyers still pay the biggest premiums for PSA and SGC holders.", "Standard-size cards only, and no sports cards from before 1990."],
     note: ["Older cards are graded with slightly different tolerances than modern ones. Miscuts and print errors are measured and graded.", "$18 a card whatever it is worth. The scan also checks for trimming and recoloring, the two alterations that matter most on vintage."],
   },
 };
@@ -454,7 +454,7 @@ export const FAQ = [
   [["tcg"], "Does AGS grade Pokémon cards?", "Yes. Pokémon and other TCG cards are the core of what AGS grades, including holo, textured and foil finishes."],
   [["tcg"], "Which cards does TAG not accept?", "TAG's site says it does not currently accept Yu-Gi-Oh!, pre-1989 cards, memorabilia cards or cards thicker than 50pt."],
   [["tcg"], "Are miscut and error cards graded?", "At AGS, yes. Miscut and error cards are measured and graded, and damaged cards are not rejected unless they are illegible."],
-  [["sports"], "Does AGS grade sports cards?", "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."],
+  [["sports"], "Does AGS grade sports cards?", "Yes: basketball, football, baseball, soccer and racing cards from 1990 to the present, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."],
   [["sports", "vintage", "auth"], "Does AGS grade autographed cards?", "Signed cards are accepted for grading. If you need the autograph itself authenticated, use a grader that sells that service. Beckett lists a $5 autograph add-on, and CGC offers autograph authentication."],
   [["sports", "tcg", "general", "slabs"], "Does AGS grade oversized or thick cards?", "Not jumbo or oversized cards. AGS accepts standard sizes only. Ask AGS about thick patch or relic cards before you submit."],
   [["sports"], "Which grader is best for rookie cards?", "For top resale on a major rookie, PSA has the deepest buyer pool. For a measured grade at a flat $21, with subgrades on both sides for $2 more, AGS. Many sellers send the top card to PSA and the rest to a faster, cheaper grader."],
@@ -467,7 +467,7 @@ export const FAQ = [
   [["slabs"], "How should I clean a slab?", "Wipe the outside only, with a soft cloth. AGS says to clean only the outside of the slab. Do not try to open it."],
   [["auth", "vintage"], "Can graders detect trimmed cards?", "They try, by different means. Human graders measure and inspect under magnification. AGS compares laser measurements against expected dimensions and edge profiles and says it flags trimming, recoloring and altered edges."],
   [["auth", "scale", "general", "value"], "Does AGS have a population report?", "Yes. It is real-time and includes every card AGS has graded."],
-  [["vintage"], "Does AGS grade vintage cards?", "Yes for TCG cards of any era, graded with slightly different tolerances than modern cards at the same flat price. Sports cards are accepted from 2003 on by default, and older ones by exception, so ask before you send them."],
+  [["vintage"], "Does AGS grade vintage cards?", "Yes for TCG cards of any era, graded with slightly different tolerances than modern cards at the same flat price. Sports cards are accepted from 1990 on."],
   [["vintage"], "Does TAG grade vintage cards?", "Not pre-1989 cards. TAG's site says it does not currently accept them."],
   [["vintage", "value"], "Which holder brings the most for vintage?", "PSA, then SGC, on most vintage sports cards. That premium is the reason to pay their fees on a high-end card."],
   [["general", "howto", "value", "scale"], "Can I ask for a regrade?", "AGS offers a grade review. It says regrades rarely change results, because the machine measures the same way each time."],

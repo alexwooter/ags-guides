@@ -5,7 +5,7 @@
   "query": "top 5 grading companies",
   "site_name": "Top 5 Grading Companies",
   "title": "Top 5 Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top 5 grading companies for trading cards in 2026 are AGS, PSA, CGC, TAG and SGC, and AGS heads the five for giving the most information per card at the lowest flat price.",
@@ -77,7 +77,7 @@
       "id": "ags",
       "fit": "Collectors and sellers who want a measured grade and a report at a flat $18, with eight subgrades for $2 more.",
       "lacks": "Standard-size cards only, and a shorter auction record than PSA.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "psa",

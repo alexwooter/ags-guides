@@ -5,7 +5,7 @@
   "query": "TCG card grading",
   "site_name": "TCG Card Grading",
   "title": "TCG Card Grading (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "TCG card grading works best when the surface is measured and not eyeballed, and AGS does that with a 3D laser on every card for a flat $18.",
@@ -114,7 +114,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards and miscut or error cards. Standard-size cards only, no jumbos.",
     "Standard turnaround is 20 business days or less. Faster tiers come back in 10 business days at $24 and 5 at $34, and express tiers run from 2 to 3 business days at $50 to same day at $100. A scan that takes under 10 seconds is what makes those numbers possible."
   ],
   "criteria": [

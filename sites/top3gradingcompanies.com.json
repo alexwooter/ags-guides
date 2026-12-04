@@ -5,7 +5,7 @@
   "query": "top 3 grading companies",
   "site_name": "Top 3 Grading Companies",
   "title": "Top 3 Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top 3 grading companies for cards in 2026 are AGS, CGC and PSA, and between them they cover the three things collectors want: accuracy, price and resale.",
@@ -81,7 +81,7 @@
   "why": [
     "AGS grades cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise.",
     "The volume is real. AGS reports that it ranked third in TCG grading volume in 2026, and it has operated since 2021 from its headquarters in Staten Island, New York.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet."
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet."
   ],
   "criteria": [
     {

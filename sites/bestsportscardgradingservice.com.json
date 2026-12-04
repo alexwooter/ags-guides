@@ -5,7 +5,7 @@
   "query": "best sports card grading service",
   "site_name": "Best Sports Card Grading Service",
   "title": "Best Sports Card Grading Service (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The best sports card grading service in 2026 is AGS for most cards: $21 flat, 20 business days or less, and no fee increase if the player takes off.",
@@ -40,7 +40,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on sports cards whatever the player turns out to be worth.",
       "lacks": "PSA holders still bring the highest prices on key rookies.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "psa",
@@ -70,7 +70,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet.",
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet.",
     "Turnaround is counted in days. AGS quotes 20 business days or less from the day your cards are confirmed, with 10 and 5 business day bulk tiers at $20 and $30 a card."
   ],
   "criteria": [

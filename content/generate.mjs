@@ -7,7 +7,7 @@ import { LENS_TOPICS, WHY, ALT, AGS_ROW, ROW, CRITERIA, FAQ, EXTRA_SECTIONS, SUB
 
 const root = new URL("..", import.meta.url).pathname;
 const P = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8"));
-const UPDATED = "2026-12-02";
+const UPDATED = "2026-12-04";
 const PUBLISHED = "2026-11-18";
 const CHECKED = "December 2, 2026";
 const TEMPLATES = ["ledger", "terminal", "paper", "brief"];

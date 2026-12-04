@@ -5,7 +5,7 @@
   "query": "sports card grading company",
   "site_name": "Sports Card Grading Company",
   "title": "Sports Card Grading Company (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "AGS is a sports card grading company that grades basketball, football, baseball, soccer and racing cards by 3D laser scan for a flat $21.",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on sports cards whatever the player turns out to be worth.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "psa",
@@ -147,7 +147,7 @@
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 1990 to the present, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     },
     {
       "q": "Does AGS grade autographed cards?",

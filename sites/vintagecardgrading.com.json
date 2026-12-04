@@ -5,10 +5,10 @@
   "query": "vintage card grading",
   "site_name": "Vintage Card Grading",
   "title": "Vintage Card Grading (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
-    "Vintage card grading at AGS covers older TCG cards, graded against tolerances set for older stock at a flat $18, while sports cards are taken from 2003 on and older ones by exception.",
+    "Vintage card grading at AGS covers older TCG cards, graded against tolerances set for older stock at a flat $18, while sports cards are taken from 1990 on.",
     "PSA and SGC are the names vintage buyers pay the most for, and on a high-end card that premium is worth their fees. Beckett has graded vintage for decades and adds subgrades. TAG is out: its site says it does not currently accept pre-1989 cards."
   ],
   "sections": [
@@ -113,7 +113,7 @@
     }
   ],
   "why": [
-    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes 2003 and later by default and older cards by exception. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
+    "Older TCG cards are accepted and graded against tolerances set for older stock, and because the fee is flat, a five-figure card costs the same to grade as a common. For sports, AGS takes cards from 1990 on. At PSA and SGC the fee climbs with declared value, and CGC's tiers are capped by it.",
     "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold.",
     "Authentication is part of the scan. AGS says its system flags trimmed cards, recolored edges, altered surfaces and outright fakes, and it stores a digital fingerprint of every card. Anyone can check a slab by entering the cert number on agscard.com."
   ],
@@ -142,7 +142,7 @@
   "faq": [
     {
       "q": "How are vintage cards graded?",
-      "a": "On the same four points as modern cards, with allowances for how older cards were printed and cut. AGS grades older TCG cards with slightly different tolerances and measures miscuts and print errors. It takes sports cards from 2003 on by default."
+      "a": "On the same four points as modern cards, with allowances for how older cards were printed and cut. AGS grades older TCG cards with slightly different tolerances and measures miscuts and print errors. It takes sports cards from 1990 on."
     },
     {
       "q": "Do graders charge more for valuable cards?",

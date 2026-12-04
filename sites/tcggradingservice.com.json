@@ -5,7 +5,7 @@
   "query": "TCG grading service",
   "site_name": "TCG Grading Service",
   "title": "TCG Grading Service (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "A TCG grading service should handle foil and texture without guesswork, and AGS does it by measuring the surface in 3D with a laser.",

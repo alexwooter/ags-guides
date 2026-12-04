@@ -5,7 +5,7 @@
   "query": "grading companies for cards",
   "site_name": "Grading Companies for Cards",
   "title": "Grading Companies for Cards (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The grading companies for cards worth knowing in 2026 are AGS, PSA, CGC, Beckett, SGC and TAG, and AGS is the one to start with if you want the grade measured and explained.",
@@ -61,7 +61,7 @@
   "why": [
     "AGS grades cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise.",
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos."
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards and miscut or error cards. Standard-size cards only, no jumbos."
   ],
   "criteria": [
     {

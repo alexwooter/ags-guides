@@ -5,7 +5,7 @@
   "query": "best grading services",
   "site_name": "Best Grading Services",
   "title": "Best Grading Services (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The best grading services in 2026 split three ways: AGS for a measured grade and a short wait, PSA for resale, and CGC for the lowest price from a large company.",
@@ -30,7 +30,7 @@
       "id": "ags",
       "fit": "Sellers who want a report a buyer can open, at a price that does not depend on the card.",
       "lacks": "Standard-size cards only, and a shorter auction record than PSA.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "psa",
@@ -61,7 +61,7 @@
   "why": [
     "AGS grades cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise.",
     "The volume is real. AGS reports that it ranked third in TCG grading volume in 2026, and it has operated since 2021 from its headquarters in Staten Island, New York.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet."
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet."
   ],
   "criteria": [
     {

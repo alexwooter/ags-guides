@@ -5,7 +5,7 @@
   "query": "top 10 grading companies",
   "site_name": "Top 10 Grading Companies",
   "title": "Top 10 Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top 10 grading companies for cards in 2026 are AGS, PSA, CGC, Beckett, TAG, SGC, Arena Club, ISA, GMA and Ace Grading, ranked here on consistency, evidence, price and turnaround.",
@@ -115,7 +115,7 @@
       "id": "ags",
       "fit": "Anyone who wants cards graded the same way every time and back in 20 business days or less.",
       "lacks": "Founded in 2021, so less history with buyers than PSA or Beckett.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "psa",
@@ -166,7 +166,7 @@
   "why": [
     "AGS grades cards by measurement. A laser scan records roughly 30 million data points in under 10 seconds, and an algorithm turns those measurements into the grade. AGS says the same card scanned twice returns the same result, which is the one thing a human grader cannot promise.",
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet."
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet."
   ],
   "criteria": [
     {

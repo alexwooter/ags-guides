@@ -5,7 +5,7 @@
   "query": "top 10 card grading companies",
   "site_name": "Top 10 Card Grading Companies",
   "title": "Top 10 Card Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top 10 card grading companies in 2026 run from AGS, PSA and CGC at the head of the list to smaller graders such as ISA, GMA and Ace, and AGS ranks first for measured grades at a flat $18.",
@@ -165,7 +165,7 @@
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
     "AGS is past the experiment stage. Founded in 2021, it says it was third in TCG grading volume in 2026. Its population report is live and counts every card it has graded.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos."
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards and miscut or error cards. Standard-size cards only, no jumbos."
   ],
   "criteria": [
     {

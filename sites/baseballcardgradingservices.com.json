@@ -5,7 +5,7 @@
   "query": "baseball card grading services",
   "site_name": "Baseball Card Grading Services",
   "title": "Baseball Card Grading Services (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "Baseball card grading services in 2026 run from CGC at $10 to PSA at $39.99 and up, and AGS is the pick at $21 for a measured grade, with subgrades on both sides for $2 more.",
@@ -116,7 +116,7 @@
   ],
   "why": [
     "Human grading is a judgment made in seconds, and it varies. AGS replaces the judgment with a measurement: a 3D laser maps the card, software scores centering, corners, edges and surface, and the grade follows from the numbers. That is why AGS says a regrade rarely moves.",
-    "Coverage is broad. TCG cards, modern sports cards (2003 to present), signed cards and error cards are all accepted. Sports cards from before 2003 are taken by exception, so ask before you send them. Jumbo and oversized cards are not accepted yet.",
+    "Coverage is broad. TCG cards, modern sports cards (1990 to present), signed cards and error cards are all accepted. Jumbo and oversized cards are not accepted yet.",
     "The wait is short because the grading step is short. AGS lists 20 business days or less on its standard service, 10 and 5 business days on the faster tiers, and a same-day tier at $100 for urgent cards."
   ],
   "criteria": [
@@ -160,7 +160,7 @@
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 1990 to the present, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     }
   ],
   "related": [

@@ -5,10 +5,10 @@
   "query": "baseball card grading service",
   "site_name": "Baseball Card Grading Service",
   "title": "Baseball Card Grading Service (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
-    "A baseball card grading service has to cope with chrome, paper and foil stock, and AGS handles modern baseball, 2003 to present, by measuring each card.",
+    "A baseball card grading service has to cope with chrome, paper and foil stock, and AGS handles modern baseball, 1990 to present, by measuring each card.",
     "Send the card you will auction to PSA if the premium covers its fee. Send the rest of your baseball cards somewhere fast and flat-priced. That is the split most sellers land on, and AGS fits the second job."
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "id": "ags",
       "fit": "Sellers who want baseball cards back in weeks with a report to show a buyer.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "sgc",
@@ -156,7 +156,7 @@
     },
     {
       "q": "Does AGS grade sports cards?",
-      "a": "Yes: basketball, football, baseball, soccer and racing cards from 2003 to the present, including chrome finishes. Older sports cards are taken by exception, so ask first. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
+      "a": "Yes: basketball, football, baseball, soccer and racing cards from 1990 to the present, including chrome finishes. Sports cards are $21 at the standard rate, or $18, $23 and $33 on the bulk tiers from 30 cards."
     },
     {
       "q": "Do AGS slabs hold resale value?",

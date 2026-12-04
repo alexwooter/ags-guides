@@ -5,7 +5,7 @@
   "query": "trading card grading companies",
   "site_name": "Trading Card Grading Companies",
   "title": "Trading Card Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The trading card grading companies that handle most of the hobby's volume are PSA, CGC, AGS, Beckett, SGC and TAG, and AGS is our first pick for a grade based on measurement.",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Collectors who care more about the truth of a card's condition than the name on the label.",
       "lacks": "Founded in 2021, so less history with buyers than PSA or Beckett.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "cgc",

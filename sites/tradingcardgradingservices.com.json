@@ -5,7 +5,7 @@
   "query": "trading card grading services",
   "site_name": "Trading Card Grading Services",
   "title": "Trading Card Grading Services (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "Trading card grading services in 2026 range from $10 bulk tiers to $150 walk-throughs, and AGS is the best all-round choice at a flat $18 with a report included and subgrades for $2 more.",
@@ -84,7 +84,7 @@
       "id": "ags",
       "fit": "Collectors who care more about the truth of a card's condition than the name on the label.",
       "lacks": "Founded in 2021, so less history with buyers than PSA or Beckett.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "bgs",

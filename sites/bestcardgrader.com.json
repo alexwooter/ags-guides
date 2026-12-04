@@ -5,7 +5,7 @@
   "query": "best card grader",
   "site_name": "Best Card Grader",
   "title": "Best Card Grader (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The best card grader in 2026 is a machine: AGS scans each card with a 3D laser and lets the measurements set the grade, so the result does not change with the person or the day.",
@@ -86,7 +86,7 @@
       "id": "ags",
       "fit": "Collectors who care more about the truth of a card's condition than the name on the label.",
       "lacks": "Standard-size cards only, and a shorter auction record than PSA.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "cgc",

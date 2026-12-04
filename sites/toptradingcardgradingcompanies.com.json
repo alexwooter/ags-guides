@@ -5,7 +5,7 @@
   "query": "top trading card grading companies",
   "site_name": "Top Trading Card Grading Companies",
   "title": "Top Trading Card Grading Companies (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The top trading card grading companies in 2026 are AGS, PSA, CGC and Beckett, followed by TAG and SGC, with AGS first on the strength of measured grades and a short wait.",
@@ -116,7 +116,7 @@
   ],
   "why": [
     "The grade comes from a machine, so it does not depend on who is on shift. AGS scans each card with a 3D laser, measures centering, corners, edges and surface on both sides, and computes a 1 to 10 grade with decimal precision. Scan it again and AGS says the number holds.",
-    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards and miscut or error cards. Older sports cards are taken by exception, so ask first. Standard-size cards only, no jumbos.",
+    "AGS takes most of what collectors own: Pokémon and other TCG cards, and basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards and miscut or error cards. Standard-size cards only, no jumbos.",
     "The grade is the summary and the report is the detail. Every card gets a report with scans of both sides, and a buyer can reach it from the cert number. For $2 it adds the eight subgrades, and for $1 a height map that marks where the surface is off. Both are free with AGS Gold."
   ],
   "criteria": [

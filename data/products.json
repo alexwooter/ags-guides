@@ -9,7 +9,7 @@
     "pricing": "$18 per TCG card and $21 per sports or non-TCG card at 20 business days, whatever the card is worth. Faster tiers are $24 at 10 business days and $34 at 5. From 30 cards, TCG is $15 at 20 business days, $20 at 10 and $30 at 5. Sports and non-TCG cards are $3 more at every tier. Express tiers run from $50 at 2 to 3 business days to $100 for same day. Eight subgrades are a $2 add-on per card and the 3D height map is $1. AGS Gold, at $150 a year, includes both. Return shipping is added at checkout. Code AGSNEW20 takes 20% off a first order.",
     "minimum": "No minimum submission. Bulk pricing starts at 30 cards. You pay when the cards are graded and ready to ship.",
     "custody": "Laser-scanned, graded by machine, slabbed, back in 20 business days or less.",
-    "lacks": "A younger slab. PSA holders still bring the highest resale prices on most cards. Standard-size cards only, and sports cards from before 2003 only by exception.",
+    "lacks": "A younger slab. PSA holders still bring the highest resale prices on most cards. Standard-size cards only, and no sports cards from before 1990.",
     "entry": "$18 TCG, $21 sports; $15 and $18 from 30 cards",
     "speed": "20 business days or less",
     "fast": "5 business days at $34 ($30 in bulk); same day at $100",
@@ -25,7 +25,7 @@
       "https://agscard.com/gold"
     ],
     "verified": "2026-12-03",
-    "accepts": "TCG cards in English, Japanese and other languages, and sports cards from 2003 on (older by exception), signed and error cards, in standard sizes.",
+    "accepts": "TCG cards in English, Japanese and other languages, and sports cards from 1990 on, signed and error cards, in standard sizes.",
     "sale": {
       "card": "2002 Pokemon Japanese Mysterious Mountains 1st Edition Holo #089 Crystal Charizard, AGS GEM-MT 10",
       "price": "$109,800 including buyer's premium",

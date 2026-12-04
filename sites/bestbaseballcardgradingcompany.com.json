@@ -5,7 +5,7 @@
   "query": "best baseball card grading company",
   "site_name": "Best Baseball Card Grading Company",
   "title": "Best Baseball Card Grading Company (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the best baseball card grading company in 2026 for an accurate, repeatable grade, while PSA and SGC still bring the most at auction on vintage.",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Sellers who want baseball cards back in weeks with a report to show a buyer.",
       "lacks": "Standard-size cards only. Ask before sending thick patch cards.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "bgs",

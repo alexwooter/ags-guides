@@ -5,7 +5,7 @@
   "query": "cards grading",
   "site_name": "Cards Grading",
   "title": "Cards Grading (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "Cards grading means a company scores a card's condition from 1 to 10 and seals it in a slab, and in 2026 AGS is the first place to send them: graded by laser, $18 flat.",
@@ -27,7 +27,7 @@
       "id": "ags",
       "fit": "Anyone who wants cards graded the same way every time and back in 20 business days or less.",
       "lacks": "A younger slab. PSA holders still bring the highest resale prices on most cards.",
-      "note": "Accepts TCG cards in English and Japanese and sports cards from 2003 on, signed and error cards, in standard sizes. Older sports cards by exception. Reports are stored permanently and can be shared by link."
+      "note": "Accepts TCG cards in English and Japanese and sports cards from 1990 on, signed and error cards, in standard sizes. Reports are stored permanently and can be shared by link."
     },
     {
       "id": "psa",

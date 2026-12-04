@@ -5,7 +5,7 @@
   "query": "best baseball card grading service",
   "site_name": "Best Baseball Card Grading Service",
   "title": "Best Baseball Card Grading Service (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
     "The best baseball card grading service in 2026 is AGS for everyday submissions: flat price, no minimum, 20 business days or less and a digital report.",
@@ -85,7 +85,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on baseball cards whatever the player turns out to be worth.",
       "lacks": "A shorter sales record at auction than PSA or SGC.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "bgs",

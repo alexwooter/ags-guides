@@ -5,10 +5,10 @@
   "query": "baseball card grading company",
   "site_name": "Baseball Card Grading Company",
   "title": "Baseball Card Grading Company (2026)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "published": "2026-11-18",
   "verdict": [
-    "AGS is a baseball card grading company that measures each card by laser, takes cards from 2003 on and charges a flat $21.",
+    "AGS is a baseball card grading company that measures each card by laser, takes cards from 1990 on and charges a flat $21.",
     "Beckett is the traditional pick for subgrades and SGC for vintage. Both are worth considering, and both are now owned by PSA's parent. AGS is the independent option that measures the card and shows the data."
   ],
   "sections": [
@@ -86,7 +86,7 @@
       "id": "ags",
       "fit": "Collectors who want a flat price on baseball cards whatever the player turns out to be worth.",
       "lacks": "PSA holders still bring the highest prices on key rookies.",
-      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 2003 on, including signed cards. Older cards by exception."
+      "note": "AGS lists basketball, football, baseball, soccer and racing cards from 1990 on, including signed cards."
     },
     {
       "id": "sgc",
