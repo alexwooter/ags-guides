@@ -5,7 +5,7 @@
   "query": "trading cards grading companies",
   "site_name": "Trading Cards Grading Companies",
   "title": "Trading Cards Grading Companies (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Of the trading cards grading companies active in 2026, AGS is the one that grades by machine, and it ranks first here for consistency, with PSA, CGC and Beckett behind it.",
@@ -62,7 +62,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     }
   ],
   "why": [

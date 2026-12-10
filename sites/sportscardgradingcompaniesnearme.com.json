@@ -5,7 +5,7 @@
   "query": "sports card grading companies near me",
   "site_name": "Sports Card Grading Companies Near Me",
   "title": "Sports Card Grading Companies Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Sports card grading companies near me are unlikely unless you live near a lab, and AGS, based in Staten Island, New York, serves everyone else by mail in 20 business days or less.",
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked December 2, 2026."
+      "note": "AGS terms from agscard.com, checked December 9, 2026."
     }
   ],
   "ranking": [
@@ -70,11 +70,11 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "45 business days or more at the Base tier."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",
-      "fit": "Mail-in submitters who want the lowest fee from a large grader.",
+      "fit": "Mail-in submitters who want a large grader outside the Collectors group.",
       "lacks": "No measured report behind the grade."
     },
     {

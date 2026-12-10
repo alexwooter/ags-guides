@@ -5,10 +5,10 @@
   "query": "baseball card grading services",
   "site_name": "Baseball Card Grading Services",
   "title": "Baseball Card Grading Services (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "Baseball card grading services in 2026 run from CGC at $10 to PSA at $39.99 and up, and AGS is the pick at $21 for a measured grade, with subgrades on both sides for $2 more.",
+    "Baseball card grading services in 2026 run from CGC at $17 to PSA at $39.99 and up, and AGS is the pick at $21 for a measured grade, with subgrades on both sides for $2 more.",
     "Send the card you will auction to PSA if the premium covers its fee. Send the rest of your baseball cards somewhere fast and flat-priced. That is the split most sellers land on, and AGS fits the second job."
   ],
   "sections": [
@@ -40,9 +40,9 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "PSA",
@@ -54,8 +54,8 @@
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What you get for the fee",
@@ -96,7 +96,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want a Beckett label with subgrades and no fee tied to card value.",
-      "lacks": "45 business days or more at Base, or $34.95 and up to go faster."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "psa",

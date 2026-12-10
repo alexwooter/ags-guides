@@ -5,7 +5,7 @@
   "query": "get trading cards graded",
   "site_name": "Get Trading Cards Graded",
   "title": "Get Trading Cards Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The easiest way to get trading cards graded in 2026 is to submit them to AGS online and mail them in: no minimum, $18 a card, and you pay when the grades are ready.",
@@ -66,7 +66,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",

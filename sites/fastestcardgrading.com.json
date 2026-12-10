@@ -5,11 +5,11 @@
   "query": "fastest card grading",
   "site_name": "Fastest Card Grading",
   "title": "Fastest Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The fastest card grading you can book in 2026 is at AGS, which lists a same-day tier at $100, next day at $75 and 5 business days at $34.",
-    "Speed usually costs more. Beckett charges $79.95 for 7 to 10 business days and $124.95 for 2 to 3. CGC charges $50 for 5 working days. AGS's 5 business day tier is $34, or $30 in bulk, and its standard service is 20 business days or less at $18."
+    "Speed usually costs more. Beckett charges $79.95 for 15 business days. CGC charges $100 for 5 working days and $55 for 10. AGS's 5 business day tier is $34, or $30 in bulk, and its standard service is 20 business days or less at $18."
   ],
   "sections": [
     {
@@ -33,13 +33,13 @@
           ],
           [
             "CGC Cards",
-            "25 working days at Bulk and Economy ($10 Bulk (10+ cards, cards up to $500))",
-            "5 working days at $50"
+            "90 working days at Economy, 150 at Bulk ($20 Economy; $17 Bulk (25+ cards, cards up to $500))",
+            "5 working days at $100; 2 days at $300"
           ],
           [
             "BGS (Beckett)",
-            "45+ business days at Base ($14.95 Base ($17.95 with subgrades))",
-            "2 to 3 business days at $124.95"
+            "15 business days at Express ($79.95 Express (lower tiers sold out))",
+            "None open. Priority ($124.95, 5 business days) is sold out"
           ],
           [
             "PSA",
@@ -53,7 +53,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
     }
   ],
   "ranking": [
@@ -70,13 +70,13 @@
     },
     {
       "id": "cgc",
-      "fit": "Submitters who want 5 working days and will pay $50 a card.",
-      "lacks": "The cheap tiers list 25 working days."
+      "fit": "Submitters who want 5 working days and will pay $100 a card.",
+      "lacks": "The cheap tiers list 90 and 150 working days."
     },
     {
       "id": "bgs",
-      "fit": "Anyone who needs a card back in 2 to 3 business days and will pay $124.95.",
-      "lacks": "Speed is expensive, and the cheap tier is the slowest listed here."
+      "fit": "Collectors happy with 15 business days at $79.95.",
+      "lacks": "The 5 business day Priority tier is sold out."
     },
     {
       "id": "psa",

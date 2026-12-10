@@ -5,7 +5,7 @@
   "query": "cheapest card grading service near me",
   "site_name": "Cheapest Card Grading Service Near Me",
   "title": "Cheapest Card Grading Service Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The cheapest card grading service near me is whichever one you submit to directly, and AGS charges $18 a card with no minimum, or $15 from 30 cards.",
@@ -46,7 +46,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",
@@ -89,7 +89,7 @@
   "faq": [
     {
       "q": "What is the cheapest card grading service near me?",
-      "a": "Distance does not change the fee, so the cheapest local option is a direct submission. CGC lists $10 a card from 10 cards, Beckett $14.95 with a long wait, and AGS $18 with no minimum."
+      "a": "Distance does not change the fee, so the cheapest local option is a direct submission. AGS is $18 a card with no minimum, CGC is $20, or $17 from 25 cards, and Beckett's open tier is $79.95."
     },
     {
       "q": "Can I get a card graded the same day?",

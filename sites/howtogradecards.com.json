@@ -5,7 +5,7 @@
   "query": "how to grade cards",
   "site_name": "How to Grade Cards",
   "title": "How to Grade Cards (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "To grade cards yourself, check centering, corners, edges and surface under good light, and to grade them officially, send them to a company such as AGS that measures all four by laser.",
@@ -89,7 +89,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     }
   ],
   "why": [
@@ -138,7 +138,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."
     }
   ],
   "related": [

@@ -5,7 +5,7 @@
   "query": "card graders near me",
   "site_name": "Card Graders Near Me",
   "title": "Card Graders Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Card graders near me are rare, because grading happens in a few labs, and AGS is one of the few graders that takes in-person drop-offs at select locations.",
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked December 2, 2026."
+      "note": "AGS terms from agscard.com, checked December 9, 2026."
     }
   ],
   "ranking": [
@@ -69,8 +69,8 @@
     },
     {
       "id": "cgc",
-      "fit": "Mail-in submitters who want the lowest fee from a large grader.",
-      "lacks": "No in-person drop-off listed. 25 working days on the cheap tiers."
+      "fit": "Mail-in submitters who want a large grader outside the Collectors group.",
+      "lacks": "No in-person drop-off listed. 90 to 150 working days on the cheap tiers."
     },
     {
       "id": "psa",
@@ -84,8 +84,8 @@
     },
     {
       "id": "bgs",
-      "fit": "Patient mail-in submitters who want subgrades on the label.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "fit": "Mail-in submitters who want subgrades on the label.",
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     }
   ],
   "why": [

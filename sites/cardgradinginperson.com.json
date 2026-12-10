@@ -5,7 +5,7 @@
   "query": "card grading in person",
   "site_name": "Card Grading in Person",
   "title": "Card Grading in Person (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Card grading in person is possible with AGS, which accepts drop-offs at select locations including its Staten Island headquarters, so confirm intake before you go.",
@@ -41,7 +41,7 @@
     {
       "id": "cgc",
       "fit": "TCG collectors and volume submitters who want a low price from a large grader outside Collectors.",
-      "lacks": "No in-person drop-off listed. 25 working days on the cheap tiers."
+      "lacks": "No in-person drop-off listed. 90 to 150 working days on the cheap tiers."
     },
     {
       "id": "psa",
@@ -51,7 +51,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "isa",

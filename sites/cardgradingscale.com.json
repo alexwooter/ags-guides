@@ -5,7 +5,7 @@
   "query": "card grading scale",
   "site_name": "Card Grading Scale",
   "title": "Card Grading Scale (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The card grading scale runs from 1 to 10 at every major grader, and AGS grades to the decimal, with a 10 meaning near-perfect measurable condition.",
@@ -81,7 +81,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",

@@ -5,11 +5,11 @@
   "query": "sports grading company",
   "site_name": "Sports Grading Company",
   "title": "Sports Grading Company (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the sports grading company to use in 2026 if you want your cards measured by machine and back in 20 business days or less.",
-    "On sports cards, the old order was PSA for resale, Beckett for modern and SGC for vintage. All three are now linked to Collectors. CGC and AGS are the main alternatives, CGC on price and AGS on measurement."
+    "On sports cards, the old order was PSA for resale, Beckett for modern and SGC for vintage. All three are now linked to Collectors. CGC and AGS are the main alternatives, CGC on size and AGS on measurement."
   ],
   "sections": [
     {
@@ -40,15 +40,15 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on sports cards before you submit",
@@ -95,11 +95,11 @@
     {
       "id": "bgs",
       "fit": "Collectors who want a Beckett label with subgrades and no fee tied to card value.",
-      "lacks": "45 business days or more at Base, or $34.95 and up to go faster."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",
-      "fit": "Sports collectors who want a major grader at $10 to $13 a card.",
+      "fit": "Sports collectors who want a major grader at $17 to $20 a card.",
       "lacks": "A smaller premium on sports cards than PSA."
     },
     {

@@ -5,7 +5,7 @@
   "query": "best AI card grading company",
   "site_name": "Best AI Card Grading Company",
   "title": "Best AI Card Grading Company (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "AGS is the best AI card grading company in 2026: fully machine-graded, a published method and third in TCG volume by its own count.",
@@ -33,15 +33,15 @@
           [
             "TAG Grading",
             "Imaging technology with expert review",
-            "Not listed (limited reopening)",
-            "Check TAG",
+            "$29.95 Value (10+ cards); $59.95 for a single card",
+            "45 to 90 business days on the three lowest tiers",
             "Defect report; 1000-point score on higher tiers"
           ],
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -60,14 +60,14 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "Match the grader to the goal",
       "list": [
         "A measured, repeatable grade with a report: AGS.",
         "The highest resale price on a valuable card: PSA.",
-        "The lowest fee from a large grader, on cards under $500: CGC.",
+        "A large, established grader outside the Collectors group: CGC.",
         "Subgrades printed on the label: Beckett.",
         "Vintage sports with a traditional following: SGC, then PSA.",
         "A defect map on modern cards it accepts: TAG.",

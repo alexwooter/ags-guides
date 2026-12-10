@@ -5,7 +5,7 @@
   "query": "is card grading worth it",
   "site_name": "Is Card Grading Worth It",
   "title": "Is Card Grading Worth It? (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Card grading is worth it when the graded card will sell for more than the raw card plus the fee, and AGS's flat $18 makes that true for more cards than a $50 fee does.",
@@ -69,7 +69,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "isa",

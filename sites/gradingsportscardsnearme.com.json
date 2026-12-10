@@ -5,7 +5,7 @@
   "query": "grading sports cards near me",
   "site_name": "Grading Sports Cards Near Me",
   "title": "Grading Sports Cards Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Grading sports cards near me usually means a shop that ships to PSA, and sending them to AGS yourself is faster: 20 business days or less, $21 a card.",
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked December 2, 2026."
+      "note": "AGS terms from agscard.com, checked December 9, 2026."
     }
   ],
   "ranking": [
@@ -70,7 +70,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "cgc",

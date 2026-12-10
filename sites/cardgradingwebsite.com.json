@@ -5,7 +5,7 @@
   "query": "card grading website",
   "site_name": "Card Grading Website",
   "title": "Card Grading Website (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The card grading website to submit through in 2026 is agscard.com: you enter cards online, ship them, follow the order in a dashboard and get a scan report for every slab.",
@@ -71,7 +71,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "sgc",

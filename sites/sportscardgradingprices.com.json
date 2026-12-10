@@ -5,11 +5,11 @@
   "query": "sports card grading prices",
   "site_name": "Sports Card Grading Prices",
   "title": "Sports Card Grading Prices (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "Sports card grading prices in 2026 start at $10 at CGC and $14.95 at Beckett, and AGS charges $21 with a return in 20 business days or less.",
-    "Most graders now charge between $10 and $50 a card on their entry tiers, and the spread comes from speed, minimums and whether the fee rises with the card's value. AGS sits at the low end with no minimum and no value upcharge."
+    "Sports card grading prices in 2026 start at $17 at CGC with a 25-card minimum and a 150 working day wait, and AGS charges $21 with a return in 20 business days or less.",
+    "Most graders now charge between $15 and $80 a card on their entry tiers, and the spread comes from speed, minimums and whether the fee rises with the card's value. AGS sits at the low end with no minimum and no value upcharge."
   ],
   "sections": [
     {
@@ -32,9 +32,9 @@
           ],
           [
             "BGS (Beckett)",
-            "$14.95 Base ($17.95 with subgrades)",
+            "$79.95 Express (lower tiers sold out)",
             "None",
-            "45+ business days at Base",
+            "15 business days at Express",
             "None by card value"
           ],
           [
@@ -46,9 +46,9 @@
           ],
           [
             "CGC Cards",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "10 for Bulk",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "25 for Bulk",
+            "90 working days at Economy, 150 at Bulk",
             "Yes, tiers capped by card value"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "What 35 sports cards cost to grade",
@@ -76,13 +76,13 @@
       ],
       "list": [
         "AGS: $630 (35 x $21, bulk rate), 20 business days or less. Subgrades add $2 a card.",
-        "CGC Bulk: $350 if every card is worth $500 or less, 25 working days.",
-        "Beckett Base: $523.25, or $628.25 with subgrades, 45 business days or more.",
+        "CGC Bulk: $595 if every card is worth $500 or less, 150 working days.",
+        "Beckett Express: $2,798.25, subgrades included, 15 business days. Its lower tiers are sold out.",
         "ISA: $525, 14 days.",
         "GMA Economy: $420, 25 business days.",
         "PSA Value: $1,399.65 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked December 2, 2026."
+      "note": "Listed prices checked December 9, 2026."
     },
     {
       "h": "Costs beyond the fee",
@@ -98,13 +98,13 @@
     {
       "id": "ags",
       "fit": "Collectors who want a low flat price with a measured grade and a report.",
-      "lacks": "GMA at $9 to $12 and CGC at $10 are cheaper on low-value bulk.",
+      "lacks": "GMA at $9 to $12 is cheaper on low-value bulk.",
       "note": "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."
     },
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "isa",
@@ -113,7 +113,7 @@
     },
     {
       "id": "cgc",
-      "fit": "Stacks of low-value cards: $10 each from 10 cards.",
+      "fit": "Stacks of low-value cards, if you can wait: $17 each from 25 cards.",
       "lacks": "No measured report behind the grade."
     },
     {
@@ -161,7 +161,7 @@
     },
     {
       "q": "Which card grader has the lowest listed price?",
-      "a": "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
+      "a": "As of December 9, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. ISA is $15 with a 10-card minimum and AGS bulk is $15 from 30 cards. CGC is $17 from 25 cards and $20 for one card. Beckett's only open tier is $79.95."
     },
     {
       "q": "Is there a discount on a first AGS order?",

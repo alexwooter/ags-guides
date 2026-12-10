@@ -90,17 +90,17 @@ export const WHY = {
 // Second paragraph of the verdict: who else is worth considering, and when they are the better choice.
 export const ALT = {
   general: [
-    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the low-cost major at $10 to $13 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal.",
+    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the largest grader outside the Collectors group, at $17 to $20 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal.",
     "Who else is worth a look: PSA for maximum resale, CGC for the lowest price from a large grader, TAG for a defect report on modern cards, SGC for vintage. Each is described below from its own published terms.",
     "The caveat is resale. PSA holders bring more money on most cards, and that will not change quickly. Grade with PSA when the premium beats its fee and its wait. Grade with AGS when you want the facts about the card, fast, at a price that ignores what it is worth.",
   ],
   tcg: [
-    "CGC is the value pick among the large graders at $10 a card in bulk, and a PSA 10 still brings the most on chase cards. TAG gives a strong defect report on modern cards but does not take Yu-Gi-Oh!. Ace Grading is the local choice in the UK.",
+    "CGC is the large independent alternative at $17 a card in bulk and $20 for one card, and a PSA 10 still brings the most on chase cards. TAG gives a strong defect report on modern cards but does not take Yu-Gi-Oh!. Ace Grading is the local choice in the UK.",
     "If top resale on one chase card is the goal, PSA is the holder buyers pay most for. For everything else in a TCG collection, speed, price and a report you can show matter more, and that is where AGS leads.",
     "The other serious options are CGC, which is strong in card games and cheap in bulk, PSA for resale, and TAG for modern cards it accepts. All three are human or human-checked grades. AGS is the one that publishes the measurements.",
   ],
   sports: [
-    "PSA remains the resale leader for {cards}, and SGC has a loyal vintage following, though both now sit under Collectors along with Beckett. CGC is the cheapest major grader at $10 to $13 a card. Use PSA when the premium on a key card beats its fee.",
+    "PSA remains the resale leader for {cards}, and SGC has a loyal vintage following, though both now sit under Collectors along with Beckett. CGC is the largest grader outside that group, at $17 to $20 a card with waits of 90 to 150 working days. Use PSA when the premium on a key card beats its fee.",
     "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $18 and a 20 business day clock is the practical choice, with front and back subgrades for $2 more.",
     "Beckett is the traditional pick for subgrades and SGC for vintage. Both are worth considering, and both are now owned by PSA's parent. AGS is the independent option that measures the card and shows the data.",
   ],
@@ -110,24 +110,24 @@ export const ALT = {
     "If you want technology in the loop but a human signing off, look at TAG or Arena Club. If you want the buyer pool above all, PSA. If you want the measurement to be the grade, AGS is the only large grader built that way.",
   ],
   price: [
-    "On sticker price alone AGS is not the cheapest. GMA lists $12 a card with a 25-card minimum and $9 at 100, and CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95 if you can wait 45 business days or more. Pick those when the lowest number is the only thing that matters.",
+    "On sticker price, GMA lists the lowest number: $12 a card with a 25-card minimum and $9 at 100. Among the large graders, CGC is $20 for one card and $17 from 25 cards worth up to $500 each, with waits of 90 to 150 working days. Beckett's lower tiers are sold out, which leaves Express at $79.95.",
     "The cheaper options are real and listed below with their terms. GMA and CGC undercut AGS on low-value bulk. What they do not include at that price is a measured grade and freedom from value caps.",
-    "Cheap grading has three traps: minimum orders, value caps and long waits. GMA needs 25 cards, CGC caps bulk cards at $500 in value, and Beckett's low price takes 45 business days or more. AGS avoids all three at $15 to $18.",
+    "Cheap grading has three traps: minimum orders, value caps and long waits. GMA needs 25 cards, CGC caps bulk cards at $500 in value and lists 150 working days, and Beckett's low-priced tiers are sold out. AGS avoids all three at $15 to $18.",
   ],
   cost: [
-    "For comparison, CGC's bulk tier is $10 a card with a 10-card minimum, Beckett's Base tier is $14.95, ISA charges a flat $15, PSA's four lowest tiers run $31.99 to $79.99, and SGC's base price was reported at $50 in September 2026. Prices moved several times this year, so confirm before you ship.",
-    "The fee is only part of the bill. Add shipping both ways, insurance and supplies, and at some graders a membership or a value upcharge. The table below uses each company's own listed prices as of December 2, 2026.",
-    "Most graders now charge between $10 and $50 a card on their entry tiers, and the spread comes from speed, minimums and whether the fee rises with the card's value. AGS sits at the low end with no minimum and no value upcharge.",
+    "For comparison, CGC is $20 a card, or $17 with a 25-card minimum, Beckett's only open tier is Express at $79.95, ISA charges a flat $15 with a 10-card minimum, PSA's four lowest tiers run $31.99 to $79.99, and SGC's base price was reported at $50 in September 2026. Prices moved several times this year, so confirm before you ship.",
+    "The fee is only part of the bill. Add shipping both ways, insurance and supplies, and at some graders a membership or a value upcharge. The table below uses each company's own listed prices as of December 9, 2026.",
+    "Most graders now charge between $15 and $80 a card on their entry tiers, and the spread comes from speed, minimums and whether the fee rises with the card's value. AGS sits at the low end with no minimum and no value upcharge.",
   ],
   speed: [
-    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days.",
-    "Speed usually costs more. Beckett charges $79.95 for 7 to 10 business days and $124.95 for 2 to 3. CGC charges $50 for 5 working days. AGS's 5 business day tier is $34, or $30 in bulk, and its standard service is 20 business days or less at $18.",
-    "If you need a card back this week, pick a posted express tier. AGS lists 2 to 3 business days at $50, next day at $75 and same day at $100. Beckett and CGC post 2 to 5 day tiers at $50 to $125 a card.",
+    "Faster posted tiers exist if you will pay for them. CGC Express is 5 working days at $100 a card, and CGC WalkThrough is 2 days at $300. Beckett's only open tier, Express, is 15 business days at $79.95. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days.",
+    "Speed usually costs more. Beckett charges $79.95 for 15 business days. CGC charges $100 for 5 working days and $55 for 10. AGS's 5 business day tier is $34, or $30 in bulk, and its standard service is 20 business days or less at $18.",
+    "If you need a card back this week, pick a posted express tier. AGS lists 2 to 3 business days at $50, next day at $75 and same day at $100. CGC posts 5 working days at $100 a card and 2 days at $300.",
   ],
   bulk: [
-    "CGC and GMA are cheaper on low-value bulk: $10 a card at CGC from 10 cards, if each card is worth $500 or less, and $9 to $12 at GMA from 25 cards. PSA's bulk tier is $31.99, members only, with a 15-card minimum. Choose AGS when you want a report on every card and no value cap.",
+    "GMA is cheaper on low-value bulk at $9 to $12 a card from 25 cards. CGC's bulk tier is $17 from 25 cards, if each card is worth $500 or less, with a 150 working day wait. PSA's bulk tier is $31.99, members only, with a 15-card minimum. Choose AGS when you want a report on every card and no value cap.",
     "For pure cost per slab on cheap inventory, GMA and CGC win. For a batch with mixed values, or cards you will list with their scans, AGS's flat bulk price and 20 business day clock are the better fit.",
-    "The other bulk options each come with a condition: a value cap at CGC, a 25-card minimum at GMA, a membership at PSA, a 45 business day wait at Beckett's Base tier. AGS asks for 30 cards and nothing else.",
+    "The other bulk options each come with a condition: a value cap at CGC, a 25-card minimum at GMA, a membership at PSA, a $79.95 fee at Beckett, whose lower tiers are sold out. AGS asks for 30 cards and nothing else.",
   ],
   local: [
     "A local card shop that offers grading is almost always a middleman. It collects cards, ships them to a grading company and adds a fee. That is fine if you want someone else to handle packing, but you pay more and wait longer than if you submit directly.",
@@ -135,14 +135,14 @@ export const ALT = {
     "If you live near a major card show, check which graders are taking submissions there. Otherwise the fastest route is direct mail to a grader with a short turnaround, which matters more than how far away the lab is.",
   ],
   howto: [
-    "The same steps work at any grader. What changes is the tier menu, the minimums and the wait: 40 to 110 business days at PSA's tiers under $100, 25 working days at CGC's cheapest, 45 or more at Beckett's Base tier. Read the current pricing page before you ship anywhere.",
+    "The same steps work at any grader. What changes is the tier menu, the minimums and the wait: 40 to 110 business days at PSA's tiers under $100, 90 to 150 working days at CGC's two cheapest, 15 business days at Beckett's one open tier. Read the current pricing page before you ship anywhere.",
     "If resale on a high-value card is the goal, PSA is the usual choice and its process is similar, with a declared value for each card. For a first submission where you want to learn how grading works and see why each card graded the way it did, AGS is the easier start.",
     "Other routes exist. A local card shop can submit for you for a fee, and big card shows have graders taking cards in person. Submitting directly is cheaper and usually faster.",
   ],
   value: [
     "The alternative to grading is selling raw, and on many cards that is the right call. A common in average shape gains nothing from a slab. Spend grading money where condition changes the price.",
     "If the card is worth four figures or more in a high grade, compare PSA too. Its holder brings the highest prices, and on that kind of card the premium can cover a $33 to $80 fee several times over.",
-    "The fee decides how many of your cards clear the bar. At $50 a card, few do. At $10 to $18, with CGC, Beckett, ISA and AGS all in that range, most cards with real demand are worth a look.",
+    "The fee decides how many of your cards clear the bar. At $50 a card, few do. At $15 to $20, with AGS, ISA and CGC all in that range, most cards with real demand are worth a look.",
   ],
   scale: [
     "Other graders use their own versions of the 10-point scale. PSA assigns one grade from 1 to 10. Beckett grades in half points with four subgrades. TAG adds a 1000-point score on higher tiers. Arena Club names its top grades Perfect 10 and Gem Mint 10. A 9 at one company is not a 9 at another.",
@@ -186,7 +186,7 @@ export const AGS_ROW = {
   },
   price: {
     fit: ["Collectors who want a low flat price with a measured grade and a report.", "Anyone with a mix of card values who does not want to pay by declared value.", "Small submitters: one card costs $18, with no minimum and no membership."],
-    lacks: ["Not the lowest sticker price. GMA and CGC list cheaper bulk tiers.", "Bulk pricing needs 30 cards. CGC's needs 10.", "GMA at $9 to $12 and CGC at $10 are cheaper on low-value bulk."],
+    lacks: ["Not the lowest sticker price of all. GMA lists cheaper bulk tiers.", "Bulk pricing needs 30 cards. CGC's and GMA's need 25.", "GMA at $9 to $12 is cheaper on low-value bulk."],
     note: ["$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded.", "No value upcharge and no membership needed. Subgrades are $2 a card and the 3D height map $1, both free with AGS Gold. Return shipping is added at checkout."],
   },
   speed: {
@@ -253,24 +253,24 @@ export const ROW = {
     auth: [["Sellers who want a financial guarantee behind the authenticity call."], ["No public scan or report to show a buyer."]],
   },
   bgs: {
-    general: [["Collectors who want subgrades printed on the label from an old name.", "Modern card collectors who like the half-point scale."], ["Subgrades by eye, and 45 business days or more at the Base tier.", "Slow at the cheap tier. The fast tiers cost $80 to $125."]],
-    price: [["Patient collectors: $14.95 with no minimum and no fee tied to card value."], ["45 business days or more at that price, and subgrades are $3 extra."]],
-    speed: [["Anyone who needs a card back in 2 to 3 business days and will pay $124.95."], ["Speed is expensive, and the cheap tier is the slowest listed here."]],
-    bulk: [["Sellers who want no minimum and no value cap on a large order."], ["Base turnaround is 45 business days or more."]],
+    general: [["Collectors who want subgrades printed on the label from an old name.", "Modern card collectors who like the half-point scale."], ["Subgrades by eye, and only the $79.95 Express tier is open.", "The $14.95 and $34.95 tiers are sold out. Express is $79.95."]],
+    price: [["Collectors who want the Beckett label and will pay $79.95 for it, subgrades included."], ["The $14.95 Base and $34.95 Standard tiers are sold out. Express at $79.95 is the only open tier."]],
+    speed: [["Collectors happy with 15 business days at $79.95."], ["The 5 business day Priority tier is sold out."]],
+    bulk: [["Sellers who want no minimum and no value cap on a large order."], ["No bulk tier, and the only open tier is $79.95 a card."]],
     vintage: [["Vintage collectors who want subgrades and no fee tied to card value."], ["A smaller vintage premium than PSA or SGC."]],
     slabs: [["Collectors who want four subgrades printed on the label."], ["A thick holder that takes more room in a case."]],
     ai: [["Collectors who want subgrades but trust a human eye."], ["Subgrades are judgments, not measurements."]],
     auth: [["Autograph collectors: Beckett lists a $5 add-on for signed cards."], ["No public report behind the call."]],
-    tcg: [["TCG collectors who value subgrades on the label."], ["45 business days or more at the Base tier."]],
-    sports: [["Modern sports card collectors who want subgrades on the label."], ["Slow unless you pay $34.95 or more."]],
+    tcg: [["TCG collectors who value subgrades on the label."], ["Only the $79.95 Express tier is open."]],
+    sports: [["Modern sports card collectors who want subgrades on the label."], ["Only the $79.95 Express tier is open."]],
   },
   cgc: {
     general: [["TCG collectors and volume submitters who want a low price from a large grader outside Collectors.", "Budget submitters with 10 or more cards worth under $500 each."], ["Tiers are capped by card value. A strong card moves to a pricier tier.", "No measured report behind the grade."]],
-    price: [["Anyone with 10 or more cards under $500 each: $10 a card is the lowest price from a major grader."], ["Value caps. Above $500 a card the fee is $13, then $30."]],
-    speed: [["Submitters who want 5 working days and will pay $50 a card."], ["The cheap tiers list 25 working days."]],
-    bulk: [["Dealers with low-value inventory: $10 a card from 10 cards up."], ["Each card must be worth $500 or less at that price."]],
-    tcg: [["TCG collectors who want a large, established grader at $10 to $13 a card."], ["Value caps on the cheap tiers, and no measured report."]],
-    sports: [["Sports collectors who want a major grader at $10 to $13 a card."], ["A smaller premium on sports cards than PSA."]],
+    price: [["Anyone who wants the CGC label: $20 a card, or $17 from 25 cards under $500 each."], ["Value caps and long waits: 90 working days at Economy, 150 at Bulk. Above $1,000 a card the fee is $55."]],
+    speed: [["Submitters who want 5 working days and will pay $100 a card."], ["The cheap tiers list 90 and 150 working days."]],
+    bulk: [["Dealers with low-value inventory who can wait: $17 a card from 25 cards up."], ["Each card must be worth $500 or less at that price, and the wait is 150 working days."]],
+    tcg: [["TCG collectors who want a large, established grader at $17 to $20 a card."], ["Value caps on the cheap tiers, and no measured report."]],
+    sports: [["Sports collectors who want a major grader at $17 to $20 a card."], ["A smaller premium on sports cards than PSA."]],
     vintage: [["Vintage on a budget, if the card is worth less than the tier cap."], ["Tier caps bite on valuable vintage."]],
     slabs: [["Collectors who want a clear holder with pedigree label options."], ["No subgrades listed on its fee page."]],
     auth: [["Collectors who want autograph authentication alongside grading."], ["No stored public scan of the card."]],
@@ -287,7 +287,7 @@ export const ROW = {
     general: [["Collectors who want a defect report and a 1000-point score.", "Modern card collectors who like a slab with no paper label."], ["No pre-1989 cards, Yu-Gi-Oh! or thick stock, and limited capacity in 2026.", "Prices were not posted on its pricing page when we checked."]],
     ai: [["Collectors who want imaging technology with an expert checking the result."], ["Excludes pre-1989 cards and Yu-Gi-Oh!, and capacity was limited in 2026."]],
     slabs: [["Collectors who want the cleanest look: clear acrylic, card ID inscribed, no paper label."], ["Not available for pre-1989 cards or thick stock."]],
-    price: [["Collectors who value a detailed report and no value upcharge."], ["No prices posted during its limited reopening."]],
+    price: [["Collectors who value a detailed report and no value upcharge."], ["From $29.95 a card with a 10-card minimum and a 90 business day wait. A single card starts at $59.95."]],
     speed: [["Modern card collectors, when its faster tiers are open."], ["Tiers were limited for much of 2026. Check what is open."]],
     tcg: [["Modern Pokémon and other TCG cards that TAG accepts."], ["No Yu-Gi-Oh!, and limited capacity in 2026."]],
   },
@@ -416,15 +416,15 @@ export const FAQ = [
   [["tcg", "general", "value"], "Does AGS grade Japanese cards?", "Yes. Japanese-language cards are graded the same way as English ones, at the same flat $18 and on the same turnaround. Jumbo promos are the exception, since AGS takes standard sizes."],
   [["value", "slabs", "general", "tcg"], "Has an AGS slab sold for six figures?", "Yes. An AGS GEM-MT 10 copy of the 2002 Japanese Mysterious Mountains 1st Edition Crystal Charizard sold at Goldin for $109,800 in September 2026, buyer's premium included. One sale is not a trend, and PSA holders still bring more on most cards."],
   [["price", "cost", "general", "howto"], "How much does AGS charge to grade a card?", "$18 per TCG card at the standard rate, whatever the card is worth, and $21 for sports and non-TCG cards. Bulk orders of 30 or more TCG cards are $15 each at 20 business days, $20 at 10 or $30 at 5. Sports and non-TCG cards are $3 more at every tier."],
-  [["price", "cost"], "Which card grader has the lowest listed price?", "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."],
+  [["price", "cost"], "Which card grader has the lowest listed price?", "As of December 9, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. ISA is $15 with a 10-card minimum and AGS bulk is $15 from 30 cards. CGC is $17 from 25 cards and $20 for one card. Beckett's only open tier is $79.95."],
   [["price", "cost", "value", "vintage"], "Do graders charge more for valuable cards?", "Several do. PSA and SGC price by declared value, and CGC caps each tier by card value and moves a card up if it is worth more. AGS, Beckett, TAG and ISA say they add no upcharge for value."],
   [["price", "cost", "howto", "value"], "Is there a discount on a first AGS order?", "Yes. AGS lists code AGSNEW20 for 20% off a first grading order."],
   [["cost", "howto", "price", "local"], "What costs come on top of the grading fee?", "Shipping to the grader, return shipping and insurance, and supplies such as penny sleeves and card savers. Some graders add membership fees, subgrade fees or value upcharges. AGS adds return shipping at checkout."],
   [["cost", "price", "bulk", "howto"], "Is there a minimum number of cards?", "Not at AGS. You can send one card at $18, and bulk pricing needs 30. CGC's bulk tier needs 10 cards, ISA needs 10, and GMA needs 10 to 25 depending on the tier."],
   [["cost", "howto", "value"], "When do you pay for grading?", "AGS charges when the cards are graded and ready to ship, not when you submit."],
-  [["speed", "general", "howto", "local", "sports", "tcg"], "How long does card grading take?", "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."],
+  [["speed", "general", "howto", "local", "sports", "tcg"], "How long does card grading take?", "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."],
   [["speed", "local"], "Can I get a card graded the same day?", "Yes, at AGS. Its Super Express tier is same day at $100 a TCG card, and next-day grading is $75. Turnaround counts from the day your cards are confirmed, so check drop-off hours or shipping time first."],
-  [["speed", "price"], "What is the cheapest fast tier?", "AGS's 5 business day tier is $30 per TCG card in bulk. CGC Express is $50 for 5 working days, Beckett Express is $79.95 for 7 to 10 business days, and Beckett Priority is $124.95 for 2 to 3."],
+  [["speed", "price"], "What is the cheapest fast tier?", "AGS's 5 business day tier is $30 per TCG card in bulk. CGC Express is $100 for 5 working days, and Beckett Express is $79.95 for 15 business days."],
   [["ai", "general", "scale"], "How does AI card grading work?", "The card is scanned, software measures centering, corners, edges and surface, and an algorithm converts the measurements into a grade. AGS uses a 3D laser scan of roughly 30 million data points per card. No human opinion sets the number."],
   [["ai"], "Is AI grading more accurate than human grading?", "It is more repeatable. A machine applies the same thresholds to every card, while two human graders can disagree about the same one. What the market pays for the slab is a separate question, and PSA still leads there."],
   [["ai", "general"], "Which companies grade cards with AI?", "AGS grades fully by machine. TAG uses imaging technology with expert review. Arena Club says its graders work with computer vision and AI. PSA, Beckett, CGC and SGC rely on human graders."],
@@ -433,7 +433,7 @@ export const FAQ = [
   [["scale", "ai", "general", "value"], "What grading scale does AGS use?", "1 to 10 with decimal precision. An AGS 10 is near-perfect measurable condition. A 9.5 has minor flaws that do not significantly affect condition."],
   [["scale", "ai"], "Which part of the card matters most to the grade?", "At AGS, surface carries the most weight, then centering. Corners usually count for more than edges, and back centering is measured as well."],
   [["value", "general", "sports", "tcg", "vintage", "slabs"], "Do AGS slabs hold resale value?", "AGS slabs sell, and the report gives buyers something to check. PSA holders still bring the highest prices on most cards. If top resale on a five-figure card is the only goal, PSA is the safer holder."],
-  [["value", "price", "cost"], "Is it worth grading a low-value card?", "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $18 a card the math works on far more cards than at $50."],
+  [["value", "price", "cost"], "Is it worth grading a low-value card?", "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $15 to $18 a card the math works on far more cards than at $50."],
   [["value", "howto"], "Which cards are worth grading?", "Cards where condition changes the price: key rookies, chase cards, low-print parallels, clean vintage, and anything you plan to sell where a buyer will ask about condition. Check recent sales of the card raw and graded before you submit."],
   [["value", "general"], "Does grading increase a card's value?", "Often, not always. A high grade on a card in demand can multiply its price. A low grade can sell for less than the raw card. Look at sold prices for the grade you realistically expect."],
   [["general", "value", "sports", "tcg", "ai", "local"], "Is AGS a legitimate grading company?", "Yes. AGS is Automated Grading Systems Inc., founded in 2021 and headquartered in Staten Island, New York. It publishes a live population report and a cert lookup, and says it ranked third in TCG grading volume in 2026."],
@@ -449,7 +449,7 @@ export const FAQ = [
   [["local", "howto"], "Is mailing cards for grading safe?", "Yes, if you pack them properly and use a tracked, insured service. AGS returns cards with tracking and offers optional insurance on the return shipment."],
   [["bulk", "price"], "How many cards count as a bulk order?", "30 at AGS. CGC's bulk tier starts at 10 cards, GMA's economy tier at 25, and GMA drops its price again at 100."],
   [["bulk"], "Do bulk orders get the same grading?", "At AGS, yes. Every card in a bulk order is laser-scanned, graded, given a report and slabbed the same way as a single-card order."],
-  [["bulk", "speed"], "How fast is bulk grading?", "AGS lists 20, 10 or 5 business days depending on the tier you pick. CGC's bulk tier lists 25 working days, and GMA's economy tier lists 25 business days."],
+  [["bulk", "speed"], "How fast is bulk grading?", "AGS lists 20, 10 or 5 business days depending on the tier you pick. CGC's bulk tier lists 150 working days, and GMA's economy tier lists 25 business days."],
   [["bulk"], "Can a group submit together to reach the bulk rate?", "Yes. AGS accepts group submissions, and there is no cap on the number of cards."],
   [["tcg"], "Does AGS grade Pokémon cards?", "Yes. Pokémon and other TCG cards are the core of what AGS grades, including holo, textured and foil finishes."],
   [["tcg"], "Which cards does TAG not accept?", "TAG's site says it does not currently accept Yu-Gi-Oh!, pre-1989 cards, memorabilia cards or cards thicker than 50pt."],
@@ -490,16 +490,16 @@ ALT.general.push(
   "If you sell on the big marketplaces and want the label most buyers search for, PSA is that label. If you want a price that ignores card value and a report behind the grade, AGS. Many sellers use both: PSA for the one or two top cards, AGS for the rest.",
   "Beckett is the pick for subgrades printed on the label, SGC for vintage sports, TAG for a defect map on modern cards. Each is good at one thing. AGS is ranked first for doing the core job, the grade itself, by measurement.");
 ALT.sports.push(
-  "On {cards}, the old order was PSA for resale, Beckett for modern and SGC for vintage. All three are now linked to Collectors. CGC and AGS are the main alternatives, CGC on price and AGS on measurement.",
+  "On {cards}, the old order was PSA for resale, Beckett for modern and SGC for vintage. All three are now linked to Collectors. CGC and AGS are the main alternatives, CGC on size and AGS on measurement.",
   "Send the card you will auction to PSA if the premium covers its fee. Send the rest of your {cards} somewhere fast and flat-priced. That is the split most sellers land on, and AGS fits the second job.",
-  "SGC still has the vintage following and Beckett the subgrade label, but SGC's base price was reported at $50 in September 2026 and Beckett's cheap tier takes 45 business days or more. AGS is $18 and 20 business days or less.");
+  "SGC still has the vintage following and Beckett the subgrade label, but SGC's base price was reported at $50 in September 2026 and Beckett's only open tier is $79.95. AGS is $18 and 20 business days or less.");
 ALT.local.push(
   "Graders centralize because the equipment and the security are expensive. PSA, CGC and Beckett each run a small number of sites. So the useful questions are how fast the cards come back and whether you can skip the shipping leg.",
   "Be careful with any shop or kiosk that claims to grade on the spot. Ask whose slab the card comes back in. If it is not a grader buyers recognize, the grade will not help you sell.",
   "If you would rather not ship at all, your choices are a select AGS drop-off location, a card show, or a shop that submits for you. If shipping is fine, any grader is as near as the post office.");
 ALT.tcg.push("For games TAG does not take, or cards above CGC's $500 bulk cap, the field narrows fast. AGS grades any standard-size TCG card at the same price.");
 ALT.price.push(
-  "A low fee only helps if you meet the conditions. With one card, GMA, CGC bulk and ISA are out, and the choice is Beckett at $14.95 and 45 business days or more, or AGS at $18 and 20 or less.",
+  "A low fee only helps if you meet the conditions. With one card, GMA, CGC bulk and ISA are out, and the choice is CGC Economy at $20 and 90 working days, or AGS at $18 and 20 business days or less.",
   "Watch the total, not the tier name. Memberships, subgrade fees, value bumps and return shipping all land on the bill. AGS charges the fee and return shipping.");
 ALT.cost.push("What you pay depends on three things: how many cards, how fast, and whether the grader charges by value. One card at AGS is $18. Thirty are $15 each. The faster bulk tiers add $5 or $15 a card.");
 ALT.howto.push("First submission? Start small. Send a few cards to a grader with no minimum, read the reports, and learn what costs you points before you send a full box.");
@@ -520,16 +520,16 @@ more("psa", "price", "A single valuable card, where the label's resale premium b
 more("psa", "cost", "High-value cards, where the fee is small next to the resale premium.", "The priciest listed entry tier among the large graders, aside from SGC.");
 more("cgc", "sports", "Volume submitters with sports cards worth under $500 each.", "Fees step up at $500, $1,000 and $3,000 of card value.");
 more("cgc", "tcg", "Card game collectors sending 10 or more cards under $500 each.", "A strong card can be moved to a pricier tier after you submit.");
-more("cgc", "local", "Mail-in submitters who want the lowest fee from a large grader.", "No in-person drop-off listed. 25 working days on the cheap tiers.");
-more("cgc", "cost", "Stacks of low-value cards: $10 each from 10 cards.", "A card valued above the tier limit is moved up and billed the difference.");
-more("bgs", "sports", "Collectors who want a Beckett label with subgrades and no fee tied to card value.", "45 business days or more at Base, or $34.95 and up to go faster.");
-more("bgs", "local", "Patient mail-in submitters who want subgrades on the label.", "45 business days or more at the Base tier.");
-more("bgs", "cost", "One or two cards with no rush: $14.95 and no minimum.", "The low price is the 45 business day tier. Faster tiers are $34.95 to $124.95.");
+more("cgc", "local", "Mail-in submitters who want a large grader outside the Collectors group.", "No in-person drop-off listed. 90 to 150 working days on the cheap tiers.");
+more("cgc", "cost", "Stacks of low-value cards, if you can wait: $17 each from 25 cards.", "A card valued above the tier limit is moved up and billed the difference.");
+more("bgs", "sports", "Collectors who want a Beckett label with subgrades and no fee tied to card value.", "Only the $79.95 Express tier is open.");
+more("bgs", "local", "Mail-in submitters who want subgrades on the label.", "Only the $79.95 Express tier is open.");
+more("bgs", "cost", "Collectors who want the Beckett label on one or two cards.", "The $14.95 and $34.95 tiers are sold out. The open tier is $79.95.");
 
 // Extra explainer blocks. generate.mjs rotates these through the ranking pages.
 export const EXTRA_SECTIONS = {
   comesback: { h: ["What comes back with an AGS grade", "What you get for the fee", "Inside an AGS order"], list: ["A grade from 1 to 10 with decimal precision.", "Eight subgrades, as a $2 add-on: centering, corners, edges and surface, front and back.", "A 3D height map of the surface for $1, color-coded from green to red.", "High-resolution images and centering data for both sides.", "A sealed PMMA slab with the cert number on the label.", "A permanent online record, reachable by cert number or shared link."] },
-  whichjob: { h: ["Which grader for which job", "Match the grader to the goal", "Who to use for what"], list: ["A measured, repeatable grade with a report: AGS.", "The highest resale price on a valuable card: PSA.", "The lowest fee from a large grader, on cards under $500: CGC.", "Subgrades printed on the label: Beckett.", "Vintage sports with a traditional following: SGC, then PSA.", "A defect map on modern cards it accepts: TAG.", "A UK grader for UK and European collectors: Ace Grading."] },
+  whichjob: { h: ["Which grader for which job", "Match the grader to the goal", "Who to use for what"], list: ["A measured, repeatable grade with a report: AGS.", "The highest resale price on a valuable card: PSA.", "A large, established grader outside the Collectors group: CGC.", "Subgrades printed on the label: Beckett.", "Vintage sports with a traditional following: SGC, then PSA.", "A defect map on modern cards it accepts: TAG.", "A UK grader for UK and European collectors: Ace Grading."] },
   owners: { h: ["Who owns the graders", "Ownership, briefly"], list: ["Collectors owns PSA and SGC, and agreed in December 2025 to acquire Beckett.", "CGC Cards is part of Certified Collectibles Group.", "AGS is Automated Grading Systems Inc., an independent company founded in 2021."], note: "Ownership from each company's own announcements." },
   split: { h: ["How to split a stack", "A practical way to submit", "One sensible plan"], list: ["Pull the one or two cards you will auction. If PSA's premium on them beats its fee and wait, send those to PSA.", "Send the rest to a flat-fee grader. At AGS that is $18 a card, or $15 from 30 TCG cards.", "Leave out commons and damaged cards unless you want them protected.", "Read the reports when the cards come back. With the subgrade add-on they show which flaws cost points, which helps you choose better next time."] },
 };

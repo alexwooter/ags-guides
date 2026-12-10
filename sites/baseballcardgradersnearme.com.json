@@ -5,7 +5,7 @@
   "query": "baseball card graders near me",
   "site_name": "Baseball Card Graders Near Me",
   "title": "Baseball Card Graders Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Baseball card graders near me are hard to find because graders work from central labs, and AGS takes baseball cards by mail or at select drop-off locations.",
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked December 2, 2026."
+      "note": "AGS terms from agscard.com, checked December 9, 2026."
     }
   ],
   "ranking": [
@@ -79,8 +79,8 @@
     },
     {
       "id": "bgs",
-      "fit": "Patient mail-in submitters who want subgrades on the label.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "fit": "Mail-in submitters who want subgrades on the label.",
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "tag",

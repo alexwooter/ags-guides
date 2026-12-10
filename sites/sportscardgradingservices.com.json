@@ -5,10 +5,10 @@
   "query": "sports card grading services",
   "site_name": "Sports Card Grading Services",
   "title": "Sports Card Grading Services (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "Sports card grading services in 2026 cost from $10 to $80 on standard tiers, and AGS is the best value at $21 with a scan report.",
+    "Sports card grading services in 2026 cost from $17 to $80 on standard tiers, and AGS is the best value at $21 with a scan report.",
     "For a big rookie you plan to auction, PSA's buyer pool is hard to beat. For the rest of the box, a flat $21 and a 20 business day clock is the practical choice, with front and back subgrades for $2 more."
   ],
   "sections": [
@@ -40,9 +40,9 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "SGC",
@@ -61,13 +61,13 @@
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on sports cards before you submit",
@@ -95,7 +95,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want a Beckett label with subgrades and no fee tied to card value.",
-      "lacks": "Slow unless you pay $34.95 or more."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",
@@ -109,7 +109,7 @@
     },
     {
       "id": "cgc",
-      "fit": "Sports collectors who want a major grader at $10 to $13 a card.",
+      "fit": "Sports collectors who want a major grader at $17 to $20 a card.",
       "lacks": "Fees step up at $500, $1,000 and $3,000 of card value."
     }
   ],
@@ -147,7 +147,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "What subgrades does AGS give?",

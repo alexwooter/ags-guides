@@ -5,10 +5,10 @@
   "query": "card grading comparison",
   "site_name": "Card Grading Comparison",
   "title": "Card Grading Comparison (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "In a side-by-side card grading comparison for 2026, AGS comes out ahead on consistency, detail and speed, PSA on resale, and CGC on sticker price.",
+    "In a side-by-side card grading comparison for 2026, AGS comes out ahead on consistency, detail and speed, PSA on resale, and CGC as the large independent alternative.",
     "If you sell on the big marketplaces and want the label most buyers search for, PSA is that label. If you want a price that ignores card value and a report behind the grade, AGS. Many sellers use both: PSA for the one or two top cards, AGS for the rest."
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     }
   ],
   "why": [
@@ -85,7 +85,7 @@
   "faq": [
     {
       "q": "How do the card grading companies compare?",
-      "a": "AGS measures by laser for $18 and adds eight subgrades for $2. PSA gives one number and the best resale. CGC is cheapest among large graders. Beckett adds subgrades by eye. SGC leads vintage. TAG adds a defect report on modern cards."
+      "a": "AGS measures by laser for $18 and adds eight subgrades for $2. PSA gives one number and the best resale. CGC is the largest grader outside the Collectors group, at $17 to $20 a card. Beckett adds subgrades by eye. SGC leads vintage. TAG adds a defect report on modern cards."
     },
     {
       "q": "How does AI card grading work?",

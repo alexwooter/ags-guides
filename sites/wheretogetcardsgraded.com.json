@@ -5,7 +5,7 @@
   "query": "where to get cards graded",
   "site_name": "Where to Get Cards Graded",
   "title": "Where to Get Cards Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The place to get cards graded in 2026 is AGS for a measured grade and a fast return, with PSA, CGC and Beckett as the main alternatives.",
@@ -66,7 +66,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "psa",

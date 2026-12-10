@@ -5,7 +5,7 @@
   "query": "grading baseball cards near me",
   "site_name": "Grading Baseball Cards Near Me",
   "title": "Grading Baseball Cards Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Grading baseball cards near me rarely happens on site, and AGS is the direct route: mail them or drop them off, $21 a card, for cards from 1990 on.",
@@ -57,7 +57,7 @@
           ]
         ]
       },
-      "note": "AGS terms from agscard.com, checked December 2, 2026."
+      "note": "AGS terms from agscard.com, checked December 9, 2026."
     }
   ],
   "ranking": [
@@ -70,7 +70,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "isa",
@@ -79,8 +79,8 @@
     },
     {
       "id": "cgc",
-      "fit": "Mail-in submitters who want the lowest fee from a large grader.",
-      "lacks": "No in-person drop-off listed. 25 working days on the cheap tiers."
+      "fit": "Mail-in submitters who want a large grader outside the Collectors group.",
+      "lacks": "No in-person drop-off listed. 90 to 150 working days on the cheap tiers."
     },
     {
       "id": "psa",

@@ -5,11 +5,11 @@
   "query": "top card grading services",
   "site_name": "Top Card Grading Services",
   "title": "Top Card Grading Services (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The top card grading services in 2026, ranked on what collectors receive for the money, begin with AGS at $18 for a laser-measured grade and a report.",
-    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the low-cost major at $10 to $13 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
+    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the largest grader outside the Collectors group, at $17 to $20 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
   ],
   "sections": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "psa",
@@ -85,7 +85,7 @@
   "faq": [
     {
       "q": "What are the top card grading services?",
-      "a": "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC on price, and both are listed below with their current terms."
+      "a": "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC is the largest independent grader, and both are listed below with their current terms."
     },
     {
       "q": "Do AGS slabs hold resale value?",

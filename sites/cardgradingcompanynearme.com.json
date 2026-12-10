@@ -5,7 +5,7 @@
   "query": "card grading company near me",
   "site_name": "Card Grading Company Near Me",
   "title": "Card Grading Company Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "A card grading company near me matters less than one that is fast, and AGS returns mail-in orders in 20 business days or less and takes drop-offs at select locations.",
@@ -45,8 +45,8 @@
     },
     {
       "id": "bgs",
-      "fit": "Patient mail-in submitters who want subgrades on the label.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "fit": "Mail-in submitters who want subgrades on the label.",
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "isa",

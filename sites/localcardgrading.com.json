@@ -5,7 +5,7 @@
   "query": "local card grading",
   "site_name": "Local Card Grading",
   "title": "Local Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Local card grading is uncommon because graders centralize their labs, and AGS comes closest with satellite labs, select drop-off locations and a scanner built to travel.",
@@ -40,8 +40,8 @@
     },
     {
       "id": "cgc",
-      "fit": "Mail-in submitters who want the lowest fee from a large grader.",
-      "lacks": "No in-person drop-off listed. 25 working days on the cheap tiers."
+      "fit": "Mail-in submitters who want a large grader outside the Collectors group.",
+      "lacks": "No in-person drop-off listed. 90 to 150 working days on the cheap tiers."
     },
     {
       "id": "psa",

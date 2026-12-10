@@ -5,7 +5,7 @@
   "query": "best cards to get graded",
   "site_name": "Best Cards to Get Graded",
   "title": "Best Cards to Get Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The best cards to get graded are the ones whose price depends on condition, such as key rookies, chase cards and clean vintage, and AGS grades most of them for a flat $18.",
@@ -64,7 +64,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "psa",
@@ -120,7 +120,7 @@
     },
     {
       "q": "Is it worth grading a low-value card?",
-      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $18 a card the math works on far more cards than at $50."
+      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $15 to $18 a card the math works on far more cards than at $50."
     },
     {
       "q": "Can I ask for a regrade?",

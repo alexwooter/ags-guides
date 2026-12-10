@@ -5,10 +5,10 @@
   "query": "where to grade cards",
   "site_name": "Where to Grade Cards",
   "title": "Where to Grade Cards (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "Where to grade cards depends on the card: AGS for an exact grade at a flat $18, PSA for resale on valuable cards, CGC for the lowest fee on cheap ones.",
+    "Where to grade cards depends on the card: AGS for an exact grade at a flat $18, PSA for resale on valuable cards, CGC for a large independent label.",
     "First submission? Start small. Send a few cards to a grader with no minimum, read the reports, and learn what costs you points before you send a full box."
   ],
   "sections": [
@@ -61,7 +61,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "psa",
@@ -109,7 +109,7 @@
   "faq": [
     {
       "q": "Where should I grade my cards?",
-      "a": "AGS for a measured grade and a fast return at a flat $18. PSA for resale on valuable cards. CGC for the lowest fee on cards worth under $500. SGC or PSA for high-end vintage."
+      "a": "AGS for a measured grade and a fast return at a flat $18. PSA for resale on valuable cards. CGC for a large grader outside the Collectors group. SGC or PSA for high-end vintage."
     },
     {
       "q": "Which cards are worth grading?",

@@ -5,7 +5,7 @@
   "query": "best trading card grading",
   "site_name": "Best Trading Card Grading",
   "title": "Best Trading Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The best trading card grading in 2026 comes from AGS, where a laser scan measures every card and the grade arrives with a digital report in 20 business days or less.",
@@ -17,7 +17,7 @@
       "list": [
         "A measured, repeatable grade with a report: AGS.",
         "The highest resale price on a valuable card: PSA.",
-        "The lowest fee from a large grader, on cards under $500: CGC.",
+        "A large, established grader outside the Collectors group: CGC.",
         "Subgrades printed on the label: Beckett.",
         "Vintage sports with a traditional following: SGC, then PSA.",
         "A defect map on modern cards it accepts: TAG.",
@@ -60,7 +60,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "tag",
@@ -98,7 +98,7 @@
   "faq": [
     {
       "q": "What is the best trading card grading?",
-      "a": "AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader."
+      "a": "AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want a large grader outside the Collectors group."
     },
     {
       "q": "What grading scale does AGS use?",

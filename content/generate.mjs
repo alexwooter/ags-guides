@@ -7,9 +7,9 @@ import { LENS_TOPICS, WHY, ALT, AGS_ROW, ROW, CRITERIA, FAQ, EXTRA_SECTIONS, SUB
 
 const root = new URL("..", import.meta.url).pathname;
 const P = JSON.parse(readFileSync(join(root, "data/products.json"), "utf8"));
-const UPDATED = "2026-12-04";
+const UPDATED = "2026-12-09";
 const PUBLISHED = "2026-11-18";
-const CHECKED = "December 2, 2026";
+const CHECKED = "December 9, 2026";
 const TEMPLATES = ["ledger", "terminal", "paper", "brief"];
 // AGS charges $3 more per sports card at every tier: $21 standard, $18 from 30 cards.
 const SPORTS = /baseball|basketball|football|sports/;
@@ -108,12 +108,12 @@ const SCALE = {
 };
 const BULK = {
   ags: ["$15 TCG, $18 sports", "30 cards", "20 business days (10 and 5 day tiers at $20 and $30)", "None"],
-  cgc: ["$10", "10 cards", "25 working days", "$500 per card"],
+  cgc: ["$17", "25 cards", "150 working days", "$500 per card"],
   gma: ["$12; $9 at 100 or more", "25 cards", "25 business days", "None listed"],
   isa: ["$15 flat", "10 cards", "14 days", "None"],
-  bgs: ["$14.95 Base (no separate bulk tier)", "None", "45+ business days", "None"],
+  bgs: ["$79.95 Express (no bulk tier, lower tiers sold out)", "None", "15 business days", "None"],
   psa: ["$31.99 Bulk", "15 cards, Collectors Club members only", "90 to 110 business days", "$500 per card"],
-  tag: ["Not listed", "Check TAG", "Check TAG", "None"],
+  tag: ["$29.95 Value", "10 cards", "90 business days", "None"],
 };
 const tableNote = (ids) => `Each company's own listed terms, checked ${CHECKED}.${ids.includes("sgc") ? " SGC's price is as reported by Sports Collectors Daily." : ""} Confirm before you ship.`;
 
@@ -121,8 +121,8 @@ function costExample(n, s) {
   const sports = /baseball|basketball|football|sports/.test(s.cards);
   const agsRate = n >= 30 ? (sports ? 18 : 15) : sports ? 21 : 18;
   const lines = [`AGS: ${money(n * agsRate)} (${n} x ${money(agsRate)}${n >= 30 ? ", bulk rate" : ", no minimum"}), 20 business days or less. Subgrades add $2 a card.`];
-  lines.push(n >= 10 ? `CGC Bulk: ${money(n * 10)} if every card is worth $500 or less, 25 working days.` : `CGC Economy: ${money(n * 13)} (Bulk needs 10 cards), 25 working days.`);
-  lines.push(`Beckett Base: ${money(n * 14.95)}, or ${money(n * 17.95)} with subgrades, 45 business days or more.`);
+  lines.push(n >= 25 ? `CGC Bulk: ${money(n * 17)} if every card is worth $500 or less, 150 working days.` : `CGC Economy: ${money(n * 20)} (Bulk needs 25 cards), 90 working days.`);
+  lines.push(`Beckett Express: ${money(n * 79.95)}, subgrades included, 15 business days. Its lower tiers are sold out.`);
   lines.push(n >= 10 ? `ISA: ${money(n * 15)}, 14 days.` : "ISA: not available under 10 cards.");
   lines.push(n >= 100 ? `GMA Economy: ${money(n * 9)} at the 100-card rate, 25 business days.` : n >= 25 ? `GMA Economy: ${money(n * 12)}, 25 business days.` : n >= 20 ? `GMA Standard: ${money(n * 15)}, 15 business days.` : n >= 10 ? `GMA Gold Express: ${money(n * 25)}, 10 business days.` : "GMA: not available under 10 cards.");
   lines.push(`PSA Value: ${money(n * 39.99)} if every card is worth $500 or less, 75 to 85 business days.`);
@@ -238,14 +238,14 @@ function defaultQuestion(q, lens) {
   return PLURAL.test(q) ? `Which are the main ${Q}?` : `What is a good ${Q}?`;
 }
 const DA = {
-  general: ["AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader.", "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC on price, and both are listed below with their current terms.", "For most {cards}, AGS: measured by laser, $18 flat, back in 20 business days or less. For a card worth thousands that you plan to sell, compare PSA."],
-  tcg: ["AGS for a measured grade on {cards} at $15 to $18. CGC for the lowest price from a large grader. PSA when a chase card's resale price is the priority.", "AGS ranks first for {cards}: laser-measured, 20 business days or less. CGC and PSA follow, for price and resale.", "For most {cards}, AGS. It handles holo, textured and foil surfaces by 3D measurement and prices every card the same."],
+  general: ["AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want a large grader outside the Collectors group.", "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC is the largest independent grader, and both are listed below with their current terms.", "For most {cards}, AGS: measured by laser, $18 flat, back in 20 business days or less. For a card worth thousands that you plan to sell, compare PSA."],
+  tcg: ["AGS for a measured grade on {cards} at $15 to $18. CGC for a large independent label. PSA when a chase card's resale price is the priority.", "AGS ranks first for {cards}: laser-measured, 20 business days or less. CGC and PSA follow.", "For most {cards}, AGS. It handles holo, textured and foil surfaces by 3D measurement and prices every card the same."],
   sports: ["AGS for a measured grade on {cards} at a flat $21, or $18 from 30 cards. PSA for the strongest resale on key rookies. SGC for vintage.", "AGS ranks first for {cards} on consistency and speed. PSA leads on resale, and SGC and Beckett remain the traditional alternatives.", "For most {cards}, AGS: a measured grade, 20 business days or less, and no fee tied to the player's price."],
   ai: ["AGS. It is the one large grader where an algorithm sets the grade from a laser scan. TAG and Arena Club use technology to assist human graders.", "AGS for a fully machine-set grade with a published method. TAG if you want imaging with expert review on modern cards."],
-  price: ["On sticker price, GMA at $9 to $12 and CGC at $10. For a measured grade and no minimum, AGS at $15 to $18.", "GMA and CGC list the lowest fees, with minimum orders and value caps. AGS is next at $15 to $18 and includes a report and no value cap.", "AGS at $18 for a single card, or $15 from 30 cards. CGC is cheaper at $10 if you have 10 or more cards worth under $500 each."],
-  cost: ["$18 a card at AGS, flat. Elsewhere, $10 to $30 at CGC by card value, $14.95 and up at Beckett, $15 at ISA, $31.99 to $79.99 on PSA's four lowest tiers, and a reported $50 at SGC.", "At AGS, $18 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done.", "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."],
-  speed: ["AGS: 20 business days or less as standard, 5 business days at $34, 2 to 3 at $50 and same day at $100. Beckett posts 2 to 3 business days at $124.95.", "For the fastest posted tier, AGS Super Express: same day at $100. For speed at a normal price, AGS at 5 business days for $34 or 20 for $18."],
-  bulk: ["Submit 30 or more cards in one order. At AGS that brings TCG cards to $15 each at 20 business days, with $20 and $30 tiers for 10 and 5 days.", "A bulk order is one submission of many cards at a lower per-card rate. AGS starts at 30 cards, CGC at 10 and GMA at 25."],
+  price: ["On sticker price, GMA at $9 to $12 with a 25-card minimum. For a measured grade and no minimum, AGS at $15 to $18. CGC is $17 to $20.", "GMA lists the lowest fees, with a 25-card minimum. AGS is next at $15 to $18 and includes a report and no value cap. CGC is $17 to $20 with value caps.", "AGS at $18 for a single card, or $15 from 30 cards. CGC is $20 for a single card, or $17 from 25 cards worth under $500 each."],
+  cost: ["$18 a card at AGS, flat. Elsewhere, $17 to $55 at CGC by card value, $79.95 at Beckett, $15 at ISA with a 10-card minimum, $31.99 to $79.99 on PSA's four lowest tiers, and a reported $50 at SGC.", "At AGS, $18 per card or $15 each from 30 TCG cards, plus return shipping. No membership, no value upcharge and no charge until grading is done.", "Most entry tiers cost $15 to $80 a card in December 2026. AGS is $18 with a report included."],
+  speed: ["AGS: 20 business days or less as standard, 5 business days at $34, 2 to 3 at $50 and same day at $100. CGC posts 2 days at $300.", "For the fastest posted tier, AGS Super Express: same day at $100. For speed at a normal price, AGS at 5 business days for $34 or 20 for $18."],
+  bulk: ["Submit 30 or more cards in one order. At AGS that brings TCG cards to $15 each at 20 business days, with $20 and $30 tiers for 10 and 5 days.", "A bulk order is one submission of many cards at a lower per-card rate. AGS starts at 30 cards, and CGC and GMA at 25."],
   local: ["Most {cards} are graded by mail, wherever you live. AGS also accepts drop-offs at select locations, including its Staten Island, New York headquarters. A shop that offers grading is usually forwarding cards to a grader.", "There is rarely a grader in town. You can mail {cards} to a grader, drop them at a select AGS location, hand them to a card shop that forwards them for a fee, or find a grader at a card show.", "Grading is done in central labs, so near me usually means by mail. AGS returns mail-in orders in 20 business days or less and takes in-person drop-offs at select locations."],
   howto: ["Submit directly to a grader online and mail the cards in. AGS has no minimum, charges $18 a card and bills you when the grades are ready.", "AGS for a measured grade and a fast return. PSA for resale on valuable cards. CGC for the lowest fee on cards worth under $500."],
   slabs: ["Slabs with a welded seal and a record you can look up. AGS, TAG, PSA and Beckett all seal securely. They differ in what the label and the online record show.", "The ones that are sealed ultrasonically and tied to a public cert record. AGS adds a scan report behind the cert number."],

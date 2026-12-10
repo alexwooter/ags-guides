@@ -5,7 +5,7 @@
   "query": "trading card grading companies",
   "site_name": "Trading Card Grading Companies",
   "title": "Trading Card Grading Companies (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The trading card grading companies that handle most of the hobby's volume are PSA, CGC, AGS, Beckett, SGC and TAG, and AGS is our first pick for a grade based on measurement.",
@@ -33,15 +33,15 @@
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
             "TAG Grading",
             "Imaging technology with expert review",
-            "Not listed (limited reopening)",
-            "Check TAG",
+            "$29.95 Value (10+ cards); $59.95 for a single card",
+            "45 to 90 business days on the three lowest tiers",
             "Defect report; 1000-point score on higher tiers"
           ],
           [
@@ -54,9 +54,9 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "SGC",
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on trading cards before you submit",
@@ -105,7 +105,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",
@@ -143,7 +143,7 @@
   "faq": [
     {
       "q": "Which are the main trading card grading companies?",
-      "a": "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC on price, and both are listed below with their current terms."
+      "a": "AGS ranks first here on consistency, evidence and turnaround. PSA leads on resale and CGC is the largest independent grader, and both are listed below with their current terms."
     },
     {
       "q": "Does grading increase a card's value?",

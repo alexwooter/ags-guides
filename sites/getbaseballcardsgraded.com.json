@@ -5,7 +5,7 @@
   "query": "get baseball cards graded",
   "site_name": "Get Baseball Cards Graded",
   "title": "Get Baseball Cards Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "To get baseball cards graded in 2026, submit them to AGS online, pack them in sleeves and card savers, and mail them in: $21 a card, no minimum.",
@@ -66,7 +66,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",

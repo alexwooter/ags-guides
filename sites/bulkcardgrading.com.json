@@ -5,11 +5,11 @@
   "query": "bulk card grading",
   "site_name": "Bulk Card Grading",
   "title": "Bulk Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Bulk card grading at AGS starts at 30 cards and costs $15 per TCG card at 20 business days, with every card laser-scanned and reported like a single submission.",
-    "CGC and GMA are cheaper on low-value bulk: $10 a card at CGC from 10 cards, if each card is worth $500 or less, and $9 to $12 at GMA from 25 cards. PSA's bulk tier is $31.99, members only, with a 15-card minimum. Choose AGS when you want a report on every card and no value cap."
+    "GMA is cheaper on low-value bulk at $9 to $12 a card from 25 cards. CGC's bulk tier is $17 from 25 cards, if each card is worth $500 or less, with a 150 working day wait. PSA's bulk tier is $31.99, members only, with a 15-card minimum. Choose AGS when you want a report on every card and no value cap."
   ],
   "sections": [
     {
@@ -32,9 +32,9 @@
           ],
           [
             "CGC Cards",
-            "$10",
-            "10 cards",
-            "25 working days",
+            "$17",
+            "25 cards",
+            "150 working days",
             "$500 per card"
           ],
           [
@@ -60,14 +60,14 @@
           ],
           [
             "BGS (Beckett)",
-            "$14.95 Base (no separate bulk tier)",
+            "$79.95 Express (no bulk tier, lower tiers sold out)",
             "None",
-            "45+ business days",
+            "15 business days",
             "None"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "Before you send a bulk order",
@@ -88,8 +88,8 @@
     },
     {
       "id": "cgc",
-      "fit": "Dealers with low-value inventory: $10 a card from 10 cards up.",
-      "lacks": "Each card must be worth $500 or less at that price."
+      "fit": "Dealers with low-value inventory who can wait: $17 a card from 25 cards up.",
+      "lacks": "Each card must be worth $500 or less at that price, and the wait is 150 working days."
     },
     {
       "id": "isa",
@@ -109,7 +109,7 @@
     {
       "id": "bgs",
       "fit": "Sellers who want no minimum and no value cap on a large order.",
-      "lacks": "Base turnaround is 45 business days or more."
+      "lacks": "No bulk tier, and the only open tier is $79.95 a card."
     }
   ],
   "why": [
@@ -142,7 +142,7 @@
   "faq": [
     {
       "q": "How does bulk card grading work?",
-      "a": "A bulk order is one submission of many cards at a lower per-card rate. AGS starts at 30 cards, CGC at 10 and GMA at 25."
+      "a": "A bulk order is one submission of many cards at a lower per-card rate. AGS starts at 30 cards, and CGC and GMA at 25."
     },
     {
       "q": "Is there a minimum number of cards?",

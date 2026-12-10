@@ -5,7 +5,7 @@
   "query": "get card graded",
   "site_name": "Get Card Graded",
   "title": "Get Card Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "To get a card graded, create an AGS account, add the card to a submission, mail it in a penny sleeve and card saver, and expect it back in 20 business days or less.",
@@ -61,7 +61,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "psa",

@@ -5,7 +5,7 @@
   "query": "vintage card grading",
   "site_name": "Vintage Card Grading",
   "title": "Vintage Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Vintage card grading at AGS covers older TCG cards, graded against tolerances set for older stock at a flat $18, while sports cards are taken from 1990 on.",
@@ -47,20 +47,20 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What you get for the fee",

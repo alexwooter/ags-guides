@@ -5,11 +5,11 @@
   "query": "trading card grading service",
   "site_name": "Trading Card Grading Service",
   "title": "Trading Card Grading Service (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "A trading card grading service should tell you what is wrong with the card, and AGS does: a report with every $18 grade, eight subgrades for $2 more and a surface height map for $1.",
-    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the low-cost major at $10 to $13 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
+    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the largest grader outside the Collectors group, at $17 to $20 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
   ],
   "sections": [
     {
@@ -33,9 +33,9 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "PSA",
@@ -47,15 +47,15 @@
           [
             "TAG Grading",
             "Imaging technology with expert review",
-            "Not listed (limited reopening)",
-            "Check TAG",
+            "$29.95 Value (10+ cards); $59.95 for a single card",
+            "45 to 90 business days on the three lowest tiers",
             "Defect report; 1000-point score on higher tiers"
           ],
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What you get for the fee",
@@ -91,7 +91,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "psa",
@@ -144,7 +144,7 @@
   "faq": [
     {
       "q": "What is a good trading card grading service?",
-      "a": "AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want the lowest fee from a large grader."
+      "a": "AGS, for a laser-measured grade at a flat $18. PSA if resale price on a valuable card is the priority. CGC if you want a large grader outside the Collectors group."
     },
     {
       "q": "Can I ask for a regrade?",

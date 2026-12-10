@@ -5,7 +5,7 @@
   "query": "card grading price",
   "site_name": "Card Grading Price",
   "title": "Card Grading Price (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The card grading price at AGS is $18 per card, the same for every card, and bulk orders of 30 or more TCG cards drop to $15.",
@@ -32,16 +32,16 @@
           ],
           [
             "CGC Cards",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "10 for Bulk",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "25 for Bulk",
+            "90 working days at Economy, 150 at Bulk",
             "Yes, tiers capped by card value"
           ],
           [
             "BGS (Beckett)",
-            "$14.95 Base ($17.95 with subgrades)",
+            "$79.95 Express (lower tiers sold out)",
             "None",
-            "45+ business days at Base",
+            "15 business days at Express",
             "None by card value"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "What one card costs to grade",
@@ -76,13 +76,13 @@
       ],
       "list": [
         "AGS: $18 (1 x $18, no minimum), 20 business days or less. Subgrades add $2 a card.",
-        "CGC Economy: $13 (Bulk needs 10 cards), 25 working days.",
-        "Beckett Base: $14.95, or $17.95 with subgrades, 45 business days or more.",
+        "CGC Economy: $20 (Bulk needs 25 cards), 90 working days.",
+        "Beckett Express: $79.95, subgrades included, 15 business days. Its lower tiers are sold out.",
         "ISA: not available under 10 cards.",
         "GMA: not available under 10 cards.",
         "PSA Value: $39.99 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked December 2, 2026."
+      "note": "Listed prices checked December 9, 2026."
     },
     {
       "h": "What the fee does not cover",
@@ -98,7 +98,7 @@
     {
       "id": "ags",
       "fit": "Anyone with a mix of card values who does not want to pay by declared value.",
-      "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
+      "lacks": "Bulk pricing needs 30 cards. CGC's and GMA's need 25.",
       "note": "$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
     },
     {
@@ -109,7 +109,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "psa",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the card grading price?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
+      "a": "Most entry tiers cost $15 to $80 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "How much does AGS charge to grade a card?",
@@ -169,7 +169,7 @@
     },
     {
       "q": "Is it worth grading a low-value card?",
-      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $18 a card the math works on far more cards than at $50."
+      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $15 to $18 a card the math works on far more cards than at $50."
     },
     {
       "q": "Is there a discount on a first AGS order?",

@@ -5,11 +5,11 @@
   "query": "TCG grading services",
   "site_name": "TCG Grading Services",
   "title": "TCG Grading Services (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "TCG grading services in 2026 start at $10 a card at CGC and $15 at AGS, and AGS is our pick because the price includes a measured grade, a report and no value cap.",
-    "CGC is the value pick among the large graders at $10 a card in bulk, and a PSA 10 still brings the most on chase cards. TAG gives a strong defect report on modern cards but does not take Yu-Gi-Oh!. Ace Grading is the local choice in the UK."
+    "TCG grading services in 2026 start at $15 a card at AGS and $17 at CGC, and AGS is our pick because the price includes a measured grade, a report and no value cap.",
+    "CGC is the large independent alternative at $17 a card in bulk and $20 for one card, and a PSA 10 still brings the most on chase cards. TAG gives a strong defect report on modern cards but does not take Yu-Gi-Oh!. Ace Grading is the local choice in the UK."
   ],
   "sections": [
     {
@@ -33,8 +33,8 @@
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -54,20 +54,20 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "TAG Grading",
             "Imaging technology with expert review",
-            "Not listed (limited reopening)",
-            "Check TAG",
+            "$29.95 Value (10+ cards); $59.95 for a single card",
+            "45 to 90 business days on the three lowest tiers",
             "Defect report; 1000-point score on higher tiers"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "What to check on TCG cards before you submit",
@@ -105,7 +105,7 @@
     {
       "id": "bgs",
       "fit": "TCG collectors who value subgrades on the label.",
-      "lacks": "45 business days or more at the Base tier."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "tag",
@@ -143,7 +143,7 @@
   "faq": [
     {
       "q": "Which are the main TCG grading services?",
-      "a": "AGS for a measured grade on TCG cards at $15 to $18. CGC for the lowest price from a large grader. PSA when a chase card's resale price is the priority."
+      "a": "AGS for a measured grade on TCG cards at $15 to $18. CGC for a large independent label. PSA when a chase card's resale price is the priority."
     },
     {
       "q": "Which cards does TAG not accept?",

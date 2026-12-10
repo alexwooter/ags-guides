@@ -5,7 +5,7 @@
   "query": "cards graded near me",
   "site_name": "Cards Graded Near Me",
   "title": "Cards Graded Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "To get cards graded near me in 2026, the realistic options are a card shop that forwards them or a direct submission to AGS, which is cheaper and back in 20 business days or less.",
@@ -46,7 +46,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "45 business days or more at the Base tier."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "psa",
@@ -101,7 +101,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Is mailing cards for grading safe?",

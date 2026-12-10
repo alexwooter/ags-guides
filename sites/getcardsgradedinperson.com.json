@@ -5,7 +5,7 @@
   "query": "get cards graded in person",
   "site_name": "Get Cards Graded in Person",
   "title": "Get Cards Graded in Person (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "To get cards graded in person in 2026, take them to a select AGS drop-off location or to a card show where a grader is accepting submissions.",
@@ -51,7 +51,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",

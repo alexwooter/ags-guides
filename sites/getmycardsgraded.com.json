@@ -5,7 +5,7 @@
   "query": "get my cards graded",
   "site_name": "Get My Cards Graded",
   "title": "Get My Cards Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The quickest answer to how do I get my cards graded is AGS: one online form, any number of cards, $18 each and no payment until the grades are in.",
@@ -61,7 +61,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",

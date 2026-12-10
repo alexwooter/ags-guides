@@ -5,11 +5,11 @@
   "query": "top 5 card grading companies",
   "site_name": "Top 5 Card Grading Companies",
   "title": "Top 5 Card Grading Companies (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The top 5 card grading companies in 2026 are AGS, PSA, CGC, Beckett and TAG, with AGS first because it is the only one that grades entirely by measurement.",
-    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the low-cost major at $10 to $13 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
+    "PSA is still the name buyers pay the most for, and on a card worth thousands that premium can outweigh everything else. CGC is the largest grader outside the Collectors group, at $17 to $20 a card, and Beckett prints subgrades on the label. If none of those is your priority, a measured grade at a flat price is the better deal."
   ],
   "sections": [
     {
@@ -44,7 +44,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "tag",
@@ -86,7 +86,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Can I submit from outside the United States?",

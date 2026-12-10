@@ -5,7 +5,7 @@
   "query": "best grading company for sports cards",
   "site_name": "Best Grading Company for Sports Cards",
   "title": "Best Grading Company for Sports Cards (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The best grading company for sports cards in 2026 is AGS when you want an exact, documented grade, and PSA when the card is headed to auction.",
@@ -49,7 +49,7 @@
     {
       "id": "bgs",
       "fit": "Modern sports card collectors who want subgrades on the label.",
-      "lacks": "Slow unless you pay $34.95 or more."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",
@@ -58,7 +58,7 @@
     },
     {
       "id": "cgc",
-      "fit": "Sports collectors who want a major grader at $10 to $13 a card.",
+      "fit": "Sports collectors who want a major grader at $17 to $20 a card.",
       "lacks": "A smaller premium on sports cards than PSA."
     },
     {

@@ -5,7 +5,7 @@
   "query": "is grading cards worth it",
   "site_name": "Is Grading Cards Worth It",
   "title": "Is Grading Cards Worth It? (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Grading cards is worth it for cards where condition drives price, and at AGS the fee is $18 whatever the card turns out to be worth, so a good result costs nothing extra.",
@@ -74,7 +74,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "cgc",
@@ -112,7 +112,7 @@
   "faq": [
     {
       "q": "Is grading cards worth it in 2026?",
-      "a": "For the right cards, yes. Entry fees now run from $10 to $50 a card depending on the grader, so where you grade matters as much as whether you grade."
+      "a": "For the right cards, yes. Entry fees now run from $15 to $80 a card depending on the grader, so where you grade matters as much as whether you grade."
     },
     {
       "q": "Does AGS grade Japanese cards?",

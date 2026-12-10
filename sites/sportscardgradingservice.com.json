@@ -5,7 +5,7 @@
   "query": "sports card grading service",
   "site_name": "Sports Card Grading Service",
   "title": "Sports Card Grading Service (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "A sports card grading service earns its fee by being right twice in a row, and AGS is built for that: the same scan, the same thresholds, the same grade.",
@@ -62,7 +62,7 @@
     {
       "id": "bgs",
       "fit": "Modern sports card collectors who want subgrades on the label.",
-      "lacks": "Slow unless you pay $34.95 or more."
+      "lacks": "Only the $79.95 Express tier is open."
     }
   ],
   "why": [

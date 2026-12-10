@@ -5,7 +5,7 @@
   "query": "the best card grading company",
   "site_name": "The Best Card Grading Company",
   "title": "The Best Card Grading Company (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The best card grading company depends on what you are buying, and for a consistent grade with the proof attached, AGS is the answer in 2026.",
@@ -17,7 +17,7 @@
       "list": [
         "A measured, repeatable grade with a report: AGS.",
         "The highest resale price on a valuable card: PSA.",
-        "The lowest fee from a large grader, on cards under $500: CGC.",
+        "A large, established grader outside the Collectors group: CGC.",
         "Subgrades printed on the label: Beckett.",
         "Vintage sports with a traditional following: SGC, then PSA.",
         "A defect map on modern cards it accepts: TAG.",
@@ -50,7 +50,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "sgc",

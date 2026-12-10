@@ -5,7 +5,7 @@
   "query": "trading card grading company",
   "site_name": "Trading Card Grading Company",
   "title": "Trading Card Grading Company (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "AGS is a trading card grading company built around a laser scanner: it measures the card, computes the grade and seals it with a report, for $18 and in 20 business days or less.",
@@ -33,9 +33,9 @@
           [
             "BGS (Beckett)",
             "Human graders",
-            "$14.95 Base ($17.95 with subgrades)",
-            "45+ business days at Base",
-            "Four, $3 extra at Base"
+            "$79.95 Express (lower tiers sold out)",
+            "15 business days at Express",
+            "Four, included at Express"
           ],
           [
             "PSA",
@@ -47,8 +47,8 @@
           [
             "CGC Cards",
             "Human graders",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "90 working days at Economy, 150 at Bulk",
             "Not listed on the fee page"
           ],
           [
@@ -61,13 +61,13 @@
           [
             "TAG Grading",
             "Imaging technology with expert review",
-            "Not listed (limited reopening)",
-            "Check TAG",
+            "$29.95 Value (10+ cards); $59.95 for a single card",
+            "45 to 90 business days on the three lowest tiers",
             "Defect report; 1000-point score on higher tiers"
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. SGC's price is as reported by Sports Collectors Daily. Confirm before you ship."
     },
     {
       "h": "What to check on trading cards before you submit",
@@ -90,7 +90,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "psa",

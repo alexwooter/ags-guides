@@ -5,7 +5,7 @@
   "query": "baseball card grading services near me",
   "site_name": "Baseball Card Grading Services Near Me",
   "title": "Baseball Card Grading Services Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Baseball card grading services near me are mostly submission counters, and AGS lets you skip them: submit online, ship, and track the order yourself.",
@@ -41,7 +41,7 @@
     {
       "id": "cgc",
       "fit": "Budget submitters with 10 or more cards worth under $500 each.",
-      "lacks": "No in-person drop-off listed. 25 working days on the cheap tiers."
+      "lacks": "No in-person drop-off listed. 90 to 150 working days on the cheap tiers."
     },
     {
       "id": "psa",
@@ -51,7 +51,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "arena",

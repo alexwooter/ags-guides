@@ -5,7 +5,7 @@
   "query": "TCG grading near me",
   "site_name": "TCG Grading Near Me",
   "title": "TCG Grading Near Me (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "TCG grading near me is mostly mail-in, and AGS is the fast option: $15 to $18 a card and a return in 20 business days or less, or drop-off at select locations.",
@@ -41,7 +41,7 @@
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "psa",
@@ -50,7 +50,7 @@
     },
     {
       "id": "cgc",
-      "fit": "Mail-in submitters who want the lowest fee from a large grader.",
+      "fit": "Mail-in submitters who want a large grader outside the Collectors group.",
       "lacks": "No measured report behind the grade."
     }
   ],
@@ -96,7 +96,7 @@
     },
     {
       "q": "How long does card grading take?",
-      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 25 working days on its cheapest tiers, Beckett's Base tier is 45 business days or more, and PSA's tiers under $100 are listed at 40 to 110 business days."
+      "a": "It depends on the grader and the tier. AGS lists 20 business days or less, with 10 and 5 day tiers. CGC lists 90 to 150 working days on its cheapest tiers, Beckett's one open tier is 15 business days at $79.95, and PSA's tiers under $100 are listed at 40 to 110 business days."
     },
     {
       "q": "Can I submit from outside the United States?",

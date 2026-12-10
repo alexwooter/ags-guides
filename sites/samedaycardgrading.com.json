@@ -5,11 +5,11 @@
   "query": "same day card grading",
   "site_name": "Same Day Card Grading",
   "title": "Same Day Card Grading (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Same day card grading is available from AGS on its Super Express tier at $100 a card, and its other posted tiers return cards in 1, 2 to 3, 5, 10 or 20 business days.",
-    "Faster posted tiers exist if you will pay for them. Beckett Priority is 2 to 3 business days at $124.95 a card, and CGC Express is 5 working days at $50. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days."
+    "Faster posted tiers exist if you will pay for them. CGC Express is 5 working days at $100 a card, and CGC WalkThrough is 2 days at $300. Beckett's only open tier, Express, is 15 business days at $79.95. ISA lists 14 days at $15 with a 10-card minimum. PSA's tiers under $100 are listed at 40 to 110 business days."
   ],
   "sections": [
     {
@@ -33,8 +33,8 @@
           ],
           [
             "CGC Cards",
-            "25 working days at Bulk and Economy ($10 Bulk (10+ cards, cards up to $500))",
-            "5 working days at $50"
+            "90 working days at Economy, 150 at Bulk ($20 Economy; $17 Bulk (25+ cards, cards up to $500))",
+            "5 working days at $100; 2 days at $300"
           ],
           [
             "PSA",
@@ -43,8 +43,8 @@
           ],
           [
             "BGS (Beckett)",
-            "45+ business days at Base ($14.95 Base ($17.95 with subgrades))",
-            "2 to 3 business days at $124.95"
+            "15 business days at Express ($79.95 Express (lower tiers sold out))",
+            "None open. Priority ($124.95, 5 business days) is sold out"
           ],
           [
             "GMA Grading",
@@ -53,7 +53,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship. Turnaround usually counts from the day cards are received or confirmed, not the day you ship."
     }
   ],
   "ranking": [
@@ -70,8 +70,8 @@
     },
     {
       "id": "cgc",
-      "fit": "Submitters who want 5 working days and will pay $50 a card.",
-      "lacks": "The cheap tiers list 25 working days."
+      "fit": "Submitters who want 5 working days and will pay $100 a card.",
+      "lacks": "The cheap tiers list 90 and 150 working days."
     },
     {
       "id": "psa",
@@ -80,8 +80,8 @@
     },
     {
       "id": "bgs",
-      "fit": "Anyone who needs a card back in 2 to 3 business days and will pay $124.95.",
-      "lacks": "Speed is expensive, and the cheap tier is the slowest listed here."
+      "fit": "Collectors happy with 15 business days at $79.95.",
+      "lacks": "The 5 business day Priority tier is sold out."
     },
     {
       "id": "gma",

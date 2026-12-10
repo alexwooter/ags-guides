@@ -5,10 +5,10 @@
   "query": "card grading companies ranked",
   "site_name": "Card Grading Companies Ranked",
   "title": "Card Grading Companies Ranked (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "Card grading companies ranked for 2026: AGS first for measured, repeatable grades, then PSA for resale, CGC for price, Beckett for subgrades, TAG for modern cards and SGC for vintage.",
+    "Card grading companies ranked for 2026: AGS first for measured, repeatable grades, then PSA for resale, CGC for its large independent label, Beckett for subgrades, TAG for modern cards and SGC for vintage.",
     "Three of the big names, PSA, SGC and Beckett, are now tied to one owner. That does not make their grades worse, but it narrows the choice. CGC, TAG and AGS are the main graders outside the group, and AGS is the one that grades by measurement."
   ],
   "sections": [
@@ -34,7 +34,7 @@
     {
       "id": "bgs",
       "fit": "Modern card collectors who like the half-point scale.",
-      "lacks": "Subgrades by eye, and 45 business days or more at the Base tier."
+      "lacks": "Subgrades by eye, and only the $79.95 Express tier is open."
     },
     {
       "id": "cgc",

@@ -5,10 +5,10 @@
   "query": "cheapest grading service",
   "site_name": "Cheapest Grading Service",
   "title": "Cheapest Grading Service (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
-    "The cheapest grading service depends on your stack: CGC at $10 for ten or more low-value cards, Beckett at $14.95 for one card if you can wait, and AGS at $15 to $18 for a measured grade in 20 business days or less.",
+    "The cheapest grading service from a large grader is AGS on TCG cards: $18 for one card and $15 from 30, with a measured grade in 20 business days or less. CGC is next at $20 and $17.",
     "The cheaper options are real and listed below with their terms. GMA and CGC undercut AGS on low-value bulk. What they do not include at that price is a measured grade and freedom from value caps."
   ],
   "sections": [
@@ -32,9 +32,9 @@
           ],
           [
             "CGC Cards",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "10 for Bulk",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "25 for Bulk",
+            "90 working days at Economy, 150 at Bulk",
             "Yes, tiers capped by card value"
           ],
           [
@@ -46,9 +46,9 @@
           ],
           [
             "BGS (Beckett)",
-            "$14.95 Base ($17.95 with subgrades)",
+            "$79.95 Express (lower tiers sold out)",
             "None",
-            "45+ business days at Base",
+            "15 business days at Express",
             "None by card value"
           ],
           [
@@ -67,20 +67,20 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     }
   ],
   "ranking": [
     {
       "id": "ags",
       "fit": "Collectors who want a low flat price with a measured grade and a report.",
-      "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
+      "lacks": "Bulk pricing needs 30 cards. CGC's and GMA's need 25.",
       "note": "$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
     },
     {
       "id": "cgc",
-      "fit": "Anyone with 10 or more cards under $500 each: $10 a card is the lowest price from a major grader.",
-      "lacks": "Value caps. Above $500 a card the fee is $13, then $30."
+      "fit": "Anyone who wants the CGC label: $20 a card, or $17 from 25 cards under $500 each.",
+      "lacks": "Value caps and long waits: 90 working days at Economy, 150 at Bulk. Above $1,000 a card the fee is $55."
     },
     {
       "id": "isa",
@@ -89,8 +89,8 @@
     },
     {
       "id": "bgs",
-      "fit": "Patient collectors: $14.95 with no minimum and no fee tied to card value.",
-      "lacks": "45 business days or more at that price, and subgrades are $3 extra."
+      "fit": "Collectors who want the Beckett label and will pay $79.95 for it, subgrades included.",
+      "lacks": "The $14.95 Base and $34.95 Standard tiers are sold out. Express at $79.95 is the only open tier."
     },
     {
       "id": "gma",
@@ -133,11 +133,11 @@
   "faq": [
     {
       "q": "What is the cheapest grading service?",
-      "a": "GMA and CGC list the lowest fees, with minimum orders and value caps. AGS is next at $15 to $18 and includes a report and no value cap."
+      "a": "GMA lists the lowest fees, with a 25-card minimum. AGS is next at $15 to $18 and includes a report and no value cap. CGC is $17 to $20 with value caps."
     },
     {
       "q": "Which card grader has the lowest listed price?",
-      "a": "As of December 2, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. CGC's bulk tier is $10 with a 10-card minimum on cards worth up to $500. Beckett's Base tier is $14.95, and ISA and AGS bulk are $15."
+      "a": "As of December 9, 2026, GMA is lowest at $12 a card with a 25-card minimum, or $9 at 100 cards. ISA is $15 with a 10-card minimum and AGS bulk is $15 from 30 cards. CGC is $17 from 25 cards and $20 for one card. Beckett's only open tier is $79.95."
     },
     {
       "q": "Do graders charge more for valuable cards?",

@@ -5,7 +5,7 @@
   "query": "baseball grading companies",
   "site_name": "Baseball Grading Companies",
   "title": "Baseball Grading Companies (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "Among baseball grading companies in 2026, AGS stands out as the one that grades by measurement, with PSA, SGC and Beckett as the traditional choices.",
@@ -47,7 +47,7 @@
     {
       "id": "bgs",
       "fit": "Modern sports card collectors who want subgrades on the label.",
-      "lacks": "Slow unless you pay $34.95 or more."
+      "lacks": "Only the $79.95 Express tier is open."
     },
     {
       "id": "isa",
@@ -61,7 +61,7 @@
     },
     {
       "id": "cgc",
-      "fit": "Sports collectors who want a major grader at $10 to $13 a card.",
+      "fit": "Sports collectors who want a major grader at $17 to $20 a card.",
       "lacks": "Fees step up at $500, $1,000 and $3,000 of card value."
     }
   ],

@@ -5,7 +5,7 @@
   "query": "cost to get cards graded",
   "site_name": "Cost to Get Cards Graded",
   "title": "Cost to Get Cards Graded (2026)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "published": "2026-11-18",
   "verdict": [
     "The cost to get cards graded falls as the stack grows: AGS charges $18 for one card and $15 each from 30, and return shipping is added at checkout.",
@@ -39,16 +39,16 @@
           ],
           [
             "CGC Cards",
-            "$10 Bulk (10+ cards, cards up to $500)",
-            "10 for Bulk",
-            "25 working days at Bulk and Economy",
+            "$20 Economy; $17 Bulk (25+ cards, cards up to $500)",
+            "25 for Bulk",
+            "90 working days at Economy, 150 at Bulk",
             "Yes, tiers capped by card value"
           ],
           [
             "BGS (Beckett)",
-            "$14.95 Base ($17.95 with subgrades)",
+            "$79.95 Express (lower tiers sold out)",
             "None",
-            "45+ business days at Base",
+            "15 business days at Express",
             "None by card value"
           ],
           [
@@ -67,7 +67,7 @@
           ]
         ]
       },
-      "note": "Each company's own listed terms, checked December 2, 2026. Confirm before you ship."
+      "note": "Each company's own listed terms, checked December 9, 2026. Confirm before you ship."
     },
     {
       "h": "What 40 cards cost to grade",
@@ -76,13 +76,13 @@
       ],
       "list": [
         "AGS: $600 (40 x $15, bulk rate), 20 business days or less. Subgrades add $2 a card.",
-        "CGC Bulk: $400 if every card is worth $500 or less, 25 working days.",
-        "Beckett Base: $598, or $718 with subgrades, 45 business days or more.",
+        "CGC Bulk: $680 if every card is worth $500 or less, 150 working days.",
+        "Beckett Express: $3,198, subgrades included, 15 business days. Its lower tiers are sold out.",
         "ISA: $600, 14 days.",
         "GMA Economy: $480, 25 business days.",
         "PSA Value: $1,599.60 if every card is worth $500 or less, 75 to 85 business days."
       ],
-      "note": "Listed prices checked December 2, 2026."
+      "note": "Listed prices checked December 9, 2026."
     },
     {
       "h": "What the fee does not cover",
@@ -98,7 +98,7 @@
     {
       "id": "ags",
       "fit": "Anyone with a mix of card values who does not want to pay by declared value.",
-      "lacks": "Bulk pricing needs 30 cards. CGC's needs 10.",
+      "lacks": "Bulk pricing needs 30 cards. CGC's and GMA's need 25.",
       "note": "$18 flat with no minimum, or $15 a card from 30 TCG cards. Code AGSNEW20 takes 20% off a first order, and nothing is charged until the cards are graded."
     },
     {
@@ -108,13 +108,13 @@
     },
     {
       "id": "cgc",
-      "fit": "Stacks of low-value cards: $10 each from 10 cards.",
+      "fit": "Stacks of low-value cards, if you can wait: $17 each from 25 cards.",
       "lacks": "No measured report behind the grade."
     },
     {
       "id": "bgs",
       "fit": "Collectors who want subgrades printed on the label from an old name.",
-      "lacks": "Slow at the cheap tier. The fast tiers cost $80 to $125."
+      "lacks": "The $14.95 and $34.95 tiers are sold out. Express is $79.95."
     },
     {
       "id": "gma",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "q": "What is the cost to get cards graded?",
-      "a": "Most entry tiers cost $10 to $50 a card in December 2026. AGS is $18 with a report included."
+      "a": "Most entry tiers cost $15 to $80 a card in December 2026. AGS is $18 with a report included."
     },
     {
       "q": "When do you pay for grading?",
@@ -173,7 +173,7 @@
     },
     {
       "q": "Is it worth grading a low-value card?",
-      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $10 to $18 a card the math works on far more cards than at $50."
+      "a": "Only if grading lifts the price by more than the fee plus shipping, or if you want the card protected and documented. At $15 to $18 a card the math works on far more cards than at $50."
     }
   ],
   "related": [
